@@ -1,0 +1,395 @@
+variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
+1-115701358-C-T,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.1083G>A (p.Trp361Ter),not provided,1
+1-115701413-C-T,CASQ2,TRUE,FALSE,NM_001232.4(CASQ2):c.1028G>A (p.Trp343Ter),Cardiovascular phenotype|Catecholaminergic polymorphic ventricular tachycardia 1,2
+1-115701423-C-CA,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.1017dup (p.Asp340Ter),Catecholaminergic polymorphic ventricular tachycardia 1,2
+1-115702920-C-T,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.1014+1G>A,Catecholaminergic polymorphic ventricular tachycardia 1,1
+1-115702947-G-A,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.988C>T (p.Gln330Ter),Catecholaminergic polymorphic ventricular tachycardia 1,1
+1-115702951-CCTGAATAGGT-C,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.974_983del (p.Asp325fs),Catecholaminergic polymorphic ventricular tachycardia 1|not provided|CASQ2-related disorder,2
+1-115702996-C-A,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.940-1G>T,Catecholaminergic polymorphic ventricular tachycardia|Catecholaminergic polymorphic ventricular tachycardia 1|Catecholaminergic polymorphic ventricular tachycardia 2|Catecholaminergic polymorphic ventricular tachycardia 2;Catecholaminergic polymorphic ventricular tachycardia 1,2
+1-115705187-C-G,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.939+5G>C,Cardiovascular phenotype|Catecholaminergic polymorphic ventricular tachycardia 1|Catecholaminergic polymorphic ventricular tachycardia 2,2
+1-115705191-C-A,CASQ2,TRUE,FALSE,NM_001232.4(CASQ2):c.939+1G>T,Cardiovascular phenotype|not provided|Catecholaminergic polymorphic ventricular tachycardia 1;Catecholaminergic polymorphic ventricular tachycardia 2|Catecholaminergic polymorphic ventricular tachycardia 2|Catecholaminergic polymorphic ventricular tachycardia 1|Catecholaminergic polymorphic ventricular tachycardia|CASQ2-related disorder,2
+1-115705191-C-T,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.939+1G>A,Catecholaminergic polymorphic ventricular tachycardia 1,1
+1-115705205-TC-T,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.925del (p.Asp309fs),Cardiovascular phenotype|Catecholaminergic polymorphic ventricular tachycardia 1,2
+1-115705208-G-A,CASQ2,TRUE,FALSE,NM_001232.4(CASQ2):c.923C>T (p.Pro308Leu),not provided|Cardiovascular phenotype|Catecholaminergic polymorphic ventricular tachycardia 1|Catecholaminergic polymorphic ventricular tachycardia 2|CASQ2-related disorder,2
+1-115705212-C-G,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.919G>C (p.Asp307His),Catecholaminergic polymorphic ventricular tachycardia 2,0
+1-115705275-C-A,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.856G>T (p.Glu286Ter),Catecholaminergic polymorphic ventricular tachycardia 1,1
+1-115705285-G-T,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.846C>A (p.Tyr282Ter),Catecholaminergic polymorphic ventricular tachycardia 1,1
+1-115705293-C-G,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.839-1G>C,Catecholaminergic polymorphic ventricular tachycardia 1,1
+1-115705294-T-C,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.839-2A>G,Catecholaminergic polymorphic ventricular tachycardia 1,1
+1-115717895-C-T,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.784-1G>A,Catecholaminergic polymorphic ventricular tachycardia 1,1
+1-115725508-C-T,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.783G>A (p.Trp261Ter),Catecholaminergic polymorphic ventricular tachycardia 2|Catecholaminergic polymorphic ventricular tachycardia 1|not provided,2
+1-115725554-C-A,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.738-1G>T,Catecholaminergic polymorphic ventricular tachycardia 2|Catecholaminergic polymorphic ventricular tachycardia 1,2
+1-115726990-A-T,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.737+2T>A,Catecholaminergic polymorphic ventricular tachycardia 2|CASQ2-related disorder,2
+1-115726991-C-T,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.737+1G>A,Catecholaminergic polymorphic ventricular tachycardia 1|Catecholaminergic polymorphic ventricular tachycardia 2,2
+1-115726993-T-A,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.736A>T (p.Arg246Ter),Catecholaminergic polymorphic ventricular tachycardia 2,1
+1-115726996-G-A,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.733C>T (p.Gln245Ter),Catecholaminergic polymorphic ventricular tachycardia,1
+1-115727014-C-A,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.715G>T (p.Glu239Ter),Cardiovascular phenotype|Catecholaminergic polymorphic ventricular tachycardia 1|Catecholaminergic polymorphic ventricular tachycardia 2,2
+1-115727123-CTGTAACCATT-C,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.607-11_607-2del,Catecholaminergic polymorphic ventricular tachycardia 1,1
+1-115732900-C-A,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.606+1G>T,Cardiovascular phenotype,1
+1-115732931-G-T,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.576C>A (p.Tyr192Ter),Catecholaminergic polymorphic ventricular tachycardia 2;Catecholaminergic polymorphic ventricular tachycardia 1|Catecholaminergic polymorphic ventricular tachycardia 1|Catecholaminergic polymorphic ventricular tachycardia 2|Cardiovascular phenotype|not provided,2
+1-115732960-CA-C,CASQ2,TRUE,FALSE,NM_001232.4(CASQ2):c.546del (p.Phe182fs),Catecholaminergic polymorphic ventricular tachycardia 1|Cardiovascular phenotype|Catecholaminergic polymorphic ventricular tachycardia 2|CASQ2-related disorder,2
+1-115732970-G-T,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.537C>A (p.Tyr179Ter),Catecholaminergic polymorphic ventricular tachycardia 1,1
+1-115738222-A-G,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.532+2T>C,not provided|CASQ2-related disorder,2
+1-115738223-C-T,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.532+1G>A,Cardiovascular phenotype|Catecholaminergic polymorphic ventricular tachycardia 2,2
+1-115738256-A-T,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.500T>A (p.Leu167His),Catecholaminergic polymorphic ventricular tachycardia 2,0
+1-115738281-C-A,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.475G>T (p.Glu159Ter),Catecholaminergic polymorphic ventricular tachycardia 1|Catecholaminergic polymorphic ventricular tachycardia 2,2
+1-115738290-G-A,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.466C>T (p.Gln156Ter),Catecholaminergic polymorphic ventricular tachycardia 1,1
+1-115740727-C-T,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.420+1G>A,Catecholaminergic polymorphic ventricular tachycardia 1|Cardiovascular phenotype,2
+1-115740830-T-C,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.320-2A>G,Catecholaminergic polymorphic ventricular tachycardia 2|Catecholaminergic polymorphic ventricular tachycardia 1;Catecholaminergic polymorphic ventricular tachycardia 2,2
+1-115744827-C-G,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.319+1G>C,Catecholaminergic polymorphic ventricular tachycardia 1,1
+1-115744849-CTTCT-C,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.294_297del (p.Glu99fs),Catecholaminergic polymorphic ventricular tachycardia 2,1
+1-115744903-G-A,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.244C>T (p.Gln82Ter),Catecholaminergic polymorphic ventricular tachycardia 1,1
+1-115744914-T-C,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.235-2A>G,Cardiovascular phenotype|not provided|Catecholaminergic polymorphic ventricular tachycardia 2|Catecholaminergic polymorphic ventricular tachycardia 1,2
+1-115768328-GT-G,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.213del (p.Gln71fs),not provided|Catecholaminergic polymorphic ventricular tachycardia 2;Catecholaminergic polymorphic ventricular tachycardia 1|Catecholaminergic polymorphic ventricular tachycardia 2,2
+1-115768337-GT-G,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.204del (p.Lys68fs),not provided,1
+1-115768343-G-A,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.199C>T (p.Gln67Ter),Cardiovascular phenotype|Catecholaminergic polymorphic ventricular tachycardia 1,2
+1-115768378-T-C,CASQ2,TRUE,FALSE,NM_001232.4(CASQ2):c.164A>G (p.Tyr55Cys),Catecholaminergic polymorphic ventricular tachycardia 2|Cardiovascular phenotype|Catecholaminergic polymorphic ventricular tachycardia 1,2
+1-115768427-C-A,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.115G>T (p.Glu39Ter),not provided|Catecholaminergic polymorphic ventricular tachycardia 1|Catecholaminergic polymorphic ventricular tachycardia 2,2
+1-115768444-C-T,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.98G>A (p.Arg33Gln),Catecholaminergic polymorphic ventricular tachycardia 1|Catecholaminergic polymorphic ventricular tachycardia 2|Catecholaminergic polymorphic ventricular tachycardia|CASQ2-related disorder,2
+1-115768445-G-A,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.97C>T (p.Arg33Ter),Catecholaminergic polymorphic ventricular tachycardia 2|not provided|Catecholaminergic polymorphic ventricular tachycardia 1|Long QT syndrome|Catecholaminergic polymorphic ventricular tachycardia 2;Catecholaminergic polymorphic ventricular tachycardia 1|Cardiovascular phenotype,2
+1-115768539-C-T,CASQ2,FALSE,FALSE,NM_001232.4(CASQ2):c.3G>A (p.Met1Ile),Catecholaminergic polymorphic ventricular tachycardia 1,1
+11-2445099-A-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1A>G (p.Met1Val),Familial long QT syndrome|not provided|KCNQ1-related disorder,2
+11-2445099-A-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1A>T (p.Met1Leu),Long QT syndrome,1
+11-2445100-T-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.2T>A (p.Met1Lys),not provided,1
+11-2445101-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.3G>A (p.Met1Ile),Long QT syndrome 1,1
+11-2445103-C-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.5C>G (p.Ala2Gly),Long QT syndrome 1,1
+11-2445114-TC-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.20del (p.Pro7fs),not provided,1
+11-2445135-A-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.37A>T (p.Lys13Ter),not provided,1
+11-2445143-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.45G>A (p.Trp15Ter),Long QT syndrome 1,1
+11-2445144-GGT-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.47_48del (p.Gly16fs),Long QT syndrome,1
+11-2445149-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.51G>A (p.Trp17Ter),Long QT syndrome,1
+11-2445171-CG-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.77del (p.Gly26fs),Long QT syndrome 1,1
+11-2445200-C-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.102C>A (p.Cys34Ter),Long QT syndrome|Familial long QT syndrome,2
+11-2445203-CT-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.107del (p.Phe36fs),Cardiovascular phenotype,1
+11-2445213-G-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.115G>T (p.Glu39Ter),"Jervell and Lange-Nielsen syndrome 1|Short QT syndrome type 2;Jervell and Lange-Nielsen syndrome 1;Atrial fibrillation, familial, 3;Long QT syndrome 1",1
+11-2445222-G-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.124G>T (p.Glu42Ter),not provided,1
+11-2445251-C-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.153C>A (p.Tyr51Ter),Long QT syndrome|Cardiac arrhythmia,2
+11-2445251-C-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.153C>G (p.Tyr51Ter),Long QT syndrome|not provided|Cardiac arrhythmia|Cardiovascular phenotype|Familial long QT syndrome,2
+11-2445270-GC-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.176del (p.Pro59fs),not provided,1
+11-2445284-GC-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.191del (p.Pro64fs),Familial long QT syndrome,1
+11-2445294-TC-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.200del (p.Pro67fs),Long QT syndrome|Long QT syndrome 1,2
+11-2445294-TCCCCGGCCGCG-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.200_210del (p.Pro67fs),"not provided|Long QT syndrome|Cardiovascular phenotype|Beckwith-Wiedemann syndrome;Atrial fibrillation, familial, 3;Short QT syndrome type 2;Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1|Long QT syndrome 1|KCNQ1-related disorder",2
+11-2445314-G-GC,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.221dup (p.Val75fs),Cardiovascular phenotype,1
+11-2445417-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.319C>T (p.Gln107Ter),not provided|Long QT syndrome,2
+11-2445430-A-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.332A>G (p.Tyr111Cys),Familial long QT syndrome|not provided|Cardiovascular phenotype|Long QT syndrome|Long QT syndrome 1|KCNQ1-related disorder,2
+11-2445447-C-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.349C>A (p.Pro117Thr),Long QT syndrome,1
+11-2445447-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.349C>T (p.Pro117Ser),Long QT syndrome 1,1
+11-2445453-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.355G>A (p.Gly119Ser),Long QT syndrome,1
+11-2445461-A-AT,KCNQ1,TRUE,FALSE,NM_000218.3(KCNQ1):c.364dup (p.Cys122fs),not provided|Long QT syndrome 1|Long QT syndrome|Cardiovascular phenotype|KCNQ1-related disorder,2
+11-2527923-T-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.387-5T>A,Long QT syndrome|Familial long QT syndrome|Cardiac arrhythmia|Long QT syndrome 1|KCNQ1-related disorder,2
+11-2527942-TG-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.403del (p.Val135fs),not provided|Familial long QT syndrome;Jervell and Lange-Nielsen syndrome|Long QT syndrome|Long QT syndrome 1|KCNQ1-related disorder,2
+11-2528019-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.477+1G>A,not provided|Long QT syndrome|Long QT syndrome 1|Familial long QT syndrome|Cardiac arrhythmia|Cardiovascular phenotype|KCNQ1-related disorder,3
+11-2528023-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.477+5G>A,"Long QT syndrome|not provided|Long QT syndrome 1|Familial long QT syndrome|Cardiac arrhythmia|Cardiovascular phenotype|Atrial fibrillation, familial, 3;Jervell and Lange-Nielsen syndrome;Long QT syndrome 1;Short QT syndrome type 2|KCNQ1-related disorder",3
+11-2570637-CT-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.488del (p.Leu163fs),not provided|Jervell and Lange-Nielsen syndrome;Rare genetic deafness;Familial long QT syndrome|Cardiovascular phenotype|Long QT syndrome 1|Long QT syndrome|KCNQ1-related disorder,2
+11-2570651-CG-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.504del (p.Thr169fs),Long QT syndrome 1|not provided|Long QT syndrome|Cardiovascular phenotype,2
+11-2570652-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.502G>A (p.Gly168Arg),"Long QT syndrome|Familial long QT syndrome|not provided|Long QT syndrome 1|Cardiovascular phenotype|Cardiac arrhythmia|Atrial fibrillation, familial, 3;Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|KCNQ1-related disorder",2
+11-2570652-G-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.502G>C (p.Gly168Arg),Familial long QT syndrome|not provided|Cardiovascular phenotype|Long QT syndrome|KCNQ1-related disorder,2
+11-2570663-C-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.513C>A (p.Tyr171Ter),Long QT syndrome 1|Cardiovascular phenotype|Long QT syndrome|Cardiac arrhythmia|KCNQ1-related disorder,2
+11-2570663-C-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.513C>G (p.Tyr171Ter),"Long QT syndrome|Atrial fibrillation, familial, 3;Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1;Beckwith-Wiedemann syndrome;Short QT syndrome type 2|Cardiovascular phenotype|not provided",2
+11-2570664-G-GTGGTCCGCCTC,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.524_534dup (p.Gly179fs),Long QT syndrome 1|Cardiovascular phenotype|not provided,2
+11-2570664-GTGGTCCGCCTC-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.524_534del (p.Leu175fs),Cardiovascular phenotype|Long QT syndrome|not provided|Long QT syndrome 1|KCNQ1-related disorder,2
+11-2570670-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.520C>T (p.Arg174Cys),"Long QT syndrome|Familial long QT syndrome|not provided|Long QT syndrome 1|Cardiac arrhythmia|Cardiovascular phenotype|Atrial fibrillation, familial, 3;Long QT syndrome 1;Beckwith-Wiedemann syndrome;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|KCNQ1-related disorder",2
+11-2570671-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.521G>A (p.Arg174His),"Familial long QT syndrome|not provided|Long QT syndrome 1|Long QT syndrome|Cardiovascular phenotype|Atrial fibrillation, familial, 3;Long QT syndrome 1;Beckwith-Wiedemann syndrome;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|Cardiac arrhythmia|KCNQ1-related disorder",2
+11-2570671-G-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.521G>T (p.Arg174Leu),not provided|Long QT syndrome|Long QT syndrome 1,2
+11-2570682-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.532G>A (p.Ala178Thr),Familial long QT syndrome|Long QT syndrome|not provided|Cardiovascular phenotype|Long QT syndrome 1|Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1|Cardiac arrhythmia,2
+11-2570685-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.535G>A (p.Gly179Ser),Familial long QT syndrome|Long QT syndrome|Long QT syndrome 1|not provided|Cardiovascular phenotype|Cardiac arrhythmia|KCNQ1-related disorder,2
+11-2570686-G-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.536G>C (p.Gly179Ala),not provided,1
+11-2570707-G-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.557G>T (p.Gly186Val),not provided|KCNQ1-related disorder,2
+11-2570712-T-TG,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.567dup (p.Arg190fs),Jervell and Lange-Nielsen syndrome 1|Long QT syndrome|not provided|Cardiovascular phenotype|Long QT syndrome 1|KCNQ1-related disorder,2
+11-2570714-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.564G>A (p.Trp188Ter),Cardiovascular phenotype|Long QT syndrome|not provided|Long QT syndrome 1|Cardiac arrhythmia|KCNQ1-related disorder,2
+11-2570718-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.568C>T (p.Arg190Trp),"Familial long QT syndrome|Cardiovascular phenotype|Long QT syndrome|not provided|Long QT syndrome 1|Atrial fibrillation, familial, 3;Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|Cardiac arrhythmia",2
+11-2570719-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.569G>A (p.Arg190Gln),Long QT syndrome 1|Long QT syndrome|Familial long QT syndrome|not provided|Cardiovascular phenotype|Cardiac arrhythmia|KCNQ1-related disorder,2
+11-2570719-GGCTGC-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.573_577del (p.Arg192fs),Jervell and Lange-Nielsen syndrome 1|not provided|Long QT syndrome|Cardiovascular phenotype|Jervell and Lange-Nielsen syndrome;Familial long QT syndrome|Long QT syndrome 1|Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1|KCNQ1-related disorder|Cardiac arrhythmia,2
+11-2570754-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.604G>A (p.Asp202Asn),"Familial long QT syndrome|not provided|Cardiovascular phenotype|Long QT syndrome|Atrial fibrillation, familial, 3;Long QT syndrome 1;Beckwith-Wiedemann syndrome;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|Long QT syndrome 1|Jervell and Lange-Nielsen syndrome|Cardiac arrhythmia|KCNQ1-related disorder",2
+11-2570755-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.604+1G>A,Cardiac arrhythmia,1
+11-2571325-A-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.605A>G (p.Asp202Gly),not provided|Long QT syndrome,2
+11-2571333-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.613G>A (p.Val205Met),"Long QT syndrome 1|not provided|Familial long QT syndrome|Long QT syndrome|Cardiovascular phenotype|KCNQ1-related disorder|Cardiac arrhythmia|Atrial fibrillation, familial, 3;Long QT syndrome 1;Short QT syndrome type 2;Jervell and Lange-Nielsen syndrome 1",2
+11-2571362-C-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.642C>A (p.Cys214Ter),not specified|Long QT syndrome,2
+11-2571378-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.658C>T (p.Gln220Ter),not provided,1
+11-2571391-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.671C>T (p.Thr224Met),Familial long QT syndrome|Long QT syndrome|Cardiac arrhythmia|not provided|Cardiovascular phenotype,2
+11-2571394-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.674C>T (p.Ser225Leu),"Long QT syndrome|Familial long QT syndrome|not provided|Long QT syndrome 1|Cardiac arrhythmia|Cardiovascular phenotype|Atrial fibrillation, familial, 3;Long QT syndrome 1;Beckwith-Wiedemann syndrome;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|KCNQ1-related disorder",3
+11-2571404-G-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.683+1G>T,Cardiovascular phenotype|Long QT syndrome 1,2
+11-2572011-A-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.684-2A>C,Long QT syndrome,1
+11-2572015-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.686G>A (p.Gly229Asp),"Familial long QT syndrome|Atrial fibrillation, familial, 3|not provided|Long QT syndrome|KCNQ1-related disorder",2
+11-2572019-C-CCG,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.692_693dup (p.Phe232fs),not provided|Long QT syndrome,2
+11-2572020-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.691C>T (p.Arg231Cys),Familial long QT syndrome|not provided|Long QT syndrome 1|Long QT syndrome|Cardiovascular phenotype|Cardiac arrhythmia|Short QT syndrome type 1|KCNQ1-related disorder,2
+11-2572021-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.692G>A (p.Arg231His),"Long QT syndrome|Familial long QT syndrome|Atrial fibrillation, familial, 3|Long QT syndrome 1|not provided|Atrial fibrillation, familial, 3;Long QT syndrome 1;Beckwith-Wiedemann syndrome;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|Cardiovascular phenotype",2
+11-2572021-G-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.692G>T (p.Arg231Leu),Cardiovascular phenotype,1
+11-2572030-A-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.701A>C (p.Gln234Pro),not provided,2
+11-2572033-TC-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.706del (p.Ile235_Leu236insTer),Long QT syndrome|not provided|Cardiovascular phenotype|Cardiac arrhythmia,2
+11-2572053-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.724G>A (p.Asp242Asn),Long QT syndrome|Familial long QT syndrome|not provided|Wolff-Parkinson-White pattern|Cardiovascular phenotype|Long QT syndrome 1,2
+11-2572053-G-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.724G>T (p.Asp242Tyr),Familial long QT syndrome|not provided|Long QT syndrome,2
+11-2572056-C-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.727C>A (p.Arg243Ser),Familial long QT syndrome|Long QT syndrome|not provided|KCNQ1-related disorder,2
+11-2572056-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.727C>T (p.Arg243Cys),Long QT syndrome|Familial long QT syndrome|not provided|Cardiovascular phenotype|Cardiac arrhythmia|Long QT syndrome 1,2
+11-2572057-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.728G>A (p.Arg243His),Familial long QT syndrome|Long QT syndrome|Jervell and Lange-Nielsen syndrome 1|Cardiac arrhythmia|Cardiovascular phenotype|Jervell and Lange-Nielsen syndrome|KCNQ1-related disorder|Long QT syndrome 1,2
+11-2572057-G-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.728G>T (p.Arg243Leu),Long QT syndrome,1
+11-2572062-G-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.733G>T (p.Gly245Ter),Long QT syndrome,1
+11-2572072-G-GGA,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.745_746dup (p.Leu250fs),Long QT syndrome|Cardiac arrhythmia,2
+11-2572089-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.760G>A (p.Val254Met),"Long QT syndrome 1|Familial long QT syndrome|not provided|Long QT syndrome|Cardiovascular phenotype|Jervell and Lange-Nielsen syndrome;Atrial fibrillation, familial, 3;Long QT syndrome 1;Short QT syndrome type 2|KCNQ1-related disorder",3
+11-2572104-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.775C>T (p.Arg259Cys),Long QT syndrome|Familial long QT syndrome|not provided|Cardiovascular phenotype|Long QT syndrome 1|Monogenic hearing loss|KCNQ1-related disorder,2
+11-2572105-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.776G>A (p.Arg259His),"Long QT syndrome|Familial long QT syndrome|not provided|Long QT syndrome 1|KCNQ1-related disorder|Atrial fibrillation, familial, 3;Long QT syndrome 1;Short QT syndrome type 2|Cardiac arrhythmia|Short QT syndrome type 2|Cardiovascular phenotype",2
+11-2572105-G-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.776G>T (p.Arg259Leu),Familial long QT syndrome|not provided|Long QT syndrome|Cardiovascular phenotype,2
+11-2572110-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.780+1G>A,Long QT syndrome,1
+11-2572858-AC-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.796del (p.Leu266fs),"not provided|Long QT syndrome 1|Long QT syndrome|Cardiovascular phenotype|Atrial fibrillation, familial, 3;Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1;Beckwith-Wiedemann syndrome;Short QT syndrome type 2|Cardiac arrhythmia",2
+11-2572862-T-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.797T>C (p.Leu266Pro),"Long QT syndrome|Familial long QT syndrome|not provided|Cardiovascular phenotype|Atrial fibrillation, familial, 3;Long QT syndrome 1;Beckwith-Wiedemann syndrome;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|Long QT syndrome 1|Cardiac arrhythmia|KCNQ1-related disorder",2
+11-2572870-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.805G>A (p.Gly269Ser),"Long QT syndrome 1|Familial long QT syndrome|not provided|Long QT syndrome|Atrial fibrillation, familial, 3;Long QT syndrome 1;Short QT syndrome type 2;Jervell and Lange-Nielsen syndrome 1;Beckwith-Wiedemann syndrome|not specified|Cardiovascular phenotype|Cardiac arrhythmia|KCNQ1-related disorder",2
+11-2572871-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.806G>A (p.Gly269Asp),Long QT syndrome 1|Familial long QT syndrome|Long QT syndrome|not provided|Cardiovascular phenotype|KCNQ1-related disorder,2
+11-2572880-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.815G>A (p.Gly272Asp),"Long QT syndrome|Familial long QT syndrome|not provided|Cardiovascular phenotype|Atrial fibrillation, familial, 3;Long QT syndrome 1;Beckwith-Wiedemann syndrome;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2",2
+11-2572880-G-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.815G>T (p.Gly272Val),Familial long QT syndrome|Cardiovascular phenotype,1
+11-2572882-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.817C>T (p.Leu273Phe),Long QT syndrome 1|Familial long QT syndrome|not provided|Cardiovascular phenotype|Long QT syndrome|KCNQ1-related disorder,3
+11-2572890-CT-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.826del (p.Ser276fs),Familial long QT syndrome;Jervell and Lange-Nielsen syndrome|KCNQ1-related disorder,2
+11-2572895-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.830C>T (p.Ser277Leu),Long QT syndrome|Familial long QT syndrome|not provided|Cardiovascular phenotype|Long QT syndrome 1|Cardiac arrhythmia|KCNQ1-related disorder,2
+11-2572904-T-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.839T>A (p.Val280Glu),Long QT syndrome|Familial long QT syndrome|Cardiac arrhythmia,2
+11-2572904-T-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.839T>C (p.Val280Ala),Long QT syndrome,1
+11-2572922-ACGCGGTGAACGAGTCAGGC-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.862_880del (p.Val288fs),not provided|Long QT syndrome|Cardiac arrhythmia|Cardiovascular phenotype,2
+11-2572970-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.905C>T (p.Ala302Val),"Long QT syndrome|Familial long QT syndrome|Cardiovascular phenotype|Long QT syndrome 1|not provided|Cardiac arrhythmia|KCNQ1-related disorder|Incidental Discovery|Atrial fibrillation, familial, 3;Long QT syndrome 1",2
+11-2572978-TG-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.919del (p.Val307fs),Long QT syndrome|Cardiovascular phenotype|Familial long QT syndrome,2
+11-2572979-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.914G>A (p.Trp305Ter),"Long QT syndrome|not provided|Cardiovascular phenotype|Familial long QT syndrome|Cardiac arrhythmia|Atrial fibrillation, familial, 3;Long QT syndrome 1;Beckwith-Wiedemann syndrome;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|KCNQ1-related disorder|Long QT syndrome 1",2
+11-2572979-G-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.914G>C (p.Trp305Ser),Jervell and Lange-Nielsen syndrome 1|Familial long QT syndrome|not provided|Cardiovascular phenotype|Long QT syndrome,2
+11-2572980-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.915G>A (p.Trp305Ter),not provided,2
+11-2572981-GGGGTGGTAAGTC-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.919_921+9del,not provided,2
+11-2572986-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.921G>A (p.Val307=),not provided|Cardiovascular phenotype|Jervell and Lange-Nielsen syndrome 1|Long QT syndrome 1,2
+11-2583441-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.928G>A (p.Val310Ile),Familial long QT syndrome|not provided|Long QT syndrome|Cardiac arrhythmia,2
+11-2583457-A-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.944A>G (p.Tyr315Cys),Familial long QT syndrome|not provided|Cardiovascular phenotype|Long QT syndrome|Long QT syndrome 1|Cardiac arrhythmia|KCNQ1-related disorder,2
+11-2583457-A-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.944A>T (p.Tyr315Phe),Familial long QT syndrome|Long QT syndrome,1
+11-2583478-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.965C>T (p.Thr322Met),"Familial long QT syndrome|not provided|Long QT syndrome|Cardiovascular phenotype|Long QT syndrome 1|Atrial fibrillation, familial, 3;Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|Cardiac arrhythmia|KCNQ1-related disorder",2
+11-2583486-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.973G>A (p.Gly325Arg),Long QT syndrome|Familial long QT syndrome|not provided|Long QT syndrome 1|Cardiovascular phenotype|KCNQ1-related disorder,2
+11-2583507-TTC-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.998_999del (p.Ser333fs),"not provided|Long QT syndrome|Cardiovascular phenotype|Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1;Atrial fibrillation, familial, 3;Beckwith-Wiedemann syndrome;Short QT syndrome type 2|KCNQ1-related disorder",2
+11-2583509-CTCTG-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1000_1003del (p.Val334fs),Long QT syndrome,1
+11-2583515-CTT-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1004_1005del (p.Phe335fs),Long QT syndrome,1
+11-2583519-GC-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1008del (p.Ile337fs),not provided|Cardiovascular phenotype|KCNQ1-related disorder,2
+11-2583526-CCTT-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1014CTT[1] (p.Phe340del),"Long QT syndrome|not provided|Cardiovascular phenotype|Long QT syndrome 1;Short QT syndrome type 2;Atrial fibrillation, familial, 3;Beckwith-Wiedemann syndrome;Jervell and Lange-Nielsen syndrome 1|Cardiac arrhythmia|KCNQ1-related disorder",2
+11-2583535-C-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1022C>A (p.Ala341Glu),"Long QT syndrome 1/2, digenic|Long QT syndrome 1|Long QT syndrome|Familial long QT syndrome|not provided|Cardiovascular phenotype|Cardiac arrhythmia|KCNQ1-related disorder",2
+11-2583544-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1031C>T (p.Ala344Val),"Familial long QT syndrome|not provided|Long QT syndrome|Cardiovascular phenotype|Long QT syndrome 1|Cardiac arrhythmia|KCNQ1-related disorder|Atrial fibrillation, familial, 3;Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2",2
+11-2583545-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1032G>A (p.Ala344=),Long QT syndrome 1|Long QT syndrome|not provided|Long QT syndrome 2|Cardiovascular phenotype|Beckwith-Wiedemann syndrome|Familial long QT syndrome|KCNQ1-related disorder,3
+11-2583546-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1032+1G>A,not provided|Long QT syndrome|Cardiovascular phenotype|KCNQ1-related disorder,2
+11-2585213-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1034G>A (p.Gly345Glu),Long QT syndrome 1|Familial long QT syndrome|Long QT syndrome|not provided|Cardiac arrhythmia,2
+11-2585245-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1066C>T (p.Gln356Ter),Long QT syndrome|not provided|Long QT syndrome 1|Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1|Cardiovascular phenotype|Cardiac arrhythmia|Familial long QT syndrome|KCNQ1-related disorder,2
+11-2585248-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1069C>T (p.Gln357Ter),Long QT syndrome|KCNQ1-related disorder,2
+11-2585254-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1075C>T (p.Gln359Ter),"Long QT syndrome|not provided|Cardiovascular phenotype|Cardiac arrhythmia|Atrial fibrillation, familial, 3;Long QT syndrome 1;Beckwith-Wiedemann syndrome;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|Long QT syndrome 1|KCNQ1-related disorder",2
+11-2585260-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1081C>T (p.Gln361Ter),Long QT syndrome|Cardiovascular phenotype,2
+11-2585264-A-G,KCNQ1,TRUE,FALSE,NM_000218.3(KCNQ1):c.1085A>G (p.Lys362Arg),"Long QT syndrome|Familial long QT syndrome|not provided|Atrial fibrillation, familial, 3;Long QT syndrome 1;Beckwith-Wiedemann syndrome;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|Long QT syndrome 1|Cardiac arrhythmia|Cardiovascular phenotype|Atrial fibrillation, familial, 3;Long QT syndrome 1;Short QT syndrome type 2|KCNQ1-related disorder|Atrial fibrillation, familial, 3;Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1",2
+11-2585275-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1096C>T (p.Arg366Trp),Long QT syndrome|Familial long QT syndrome|not provided|Long QT syndrome 1|Cardiovascular phenotype|Jervell and Lange-Nielsen syndrome 1|KCNQ1-related disorder,3
+11-2585276-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1097G>A (p.Arg366Gln),Familial long QT syndrome|not provided|Long QT syndrome|Jervell and Lange-Nielsen syndrome 1|Long QT syndrome 1|Cardiac arrhythmia|KCNQ1-related disorder,2
+11-2585278-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1099C>T (p.Gln367Ter),Cardiovascular phenotype,1
+11-2585299-CTCAT-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1124_1127del (p.Ile375fs),not provided|Cardiovascular phenotype|Long QT syndrome 1|Long QT syndrome|Cardiac arrhythmia|KCNQ1-related disorder,2
+11-2585300-T-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1121T>A (p.Leu374His),Long QT syndrome|Familial long QT syndrome|Cardiovascular phenotype|not provided|Cardiac arrhythmia,2
+11-2587568-A-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1129-2A>G,KCNQ1-related disorder,1
+11-2587636-G-GC,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1201dup (p.Arg401fs),not provided|Cardiovascular phenotype|Long QT syndrome|Cardiac arrhythmia|Long QT syndrome 1,2
+11-2587636-GC-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1201del (p.Arg401fs),Long QT syndrome,1
+11-2587679-AG-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1239del (p.Lys414fs),Long QT syndrome|Cardiac arrhythmia,2
+11-2587694-T-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1251+2T>C,not provided|Cardiac arrhythmia,2
+11-2588712-G-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1252-1G>C,not provided|Long QT syndrome|KCNQ1-related disorder,2
+11-2588718-G-GA,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1265dup (p.Phe423fs),"not provided|Ear malformation|Cardiovascular phenotype|Long QT syndrome 1;Short QT syndrome type 2;Atrial fibrillation, familial, 3;Beckwith-Wiedemann syndrome;Jervell and Lange-Nielsen syndrome 1|Jervell and Lange-Nielsen syndrome|Long QT syndrome 1|Long QT syndrome|KCNQ1-related disorder",2
+11-2588718-GA-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1265del (p.Lys422fs),Long QT syndrome|not provided|Long QT syndrome 1|Cardiac arrhythmia|Cardiovascular phenotype,2
+11-2588748-T-TG,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1291dup (p.Val431fs),Long QT syndrome 1|Cardiac arrhythmia,1
+11-2588790-CA-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1330del (p.Thr444fs),Cardiac arrhythmia,1
+11-2588798-A-AC,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1343dup (p.Glu449fs),"Long QT syndrome|not provided|Familial long QT syndrome|Long QT syndrome 1|Cardiovascular phenotype|Atrial fibrillation, familial, 3;Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|KCNQ1-related disorder|Jervell and Lange-Nielsen syndrome 1",2
+11-2588798-AC-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1343del (p.Pro448fs),Long QT syndrome|Long QT syndrome 1|Cardiac arrhythmia|Cardiovascular phenotype,2
+11-2588804-C-CA,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1344dup (p.Glu449fs),Long QT syndrome|not provided,2
+11-2588844-T-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1383T>A (p.Tyr461Ter),not provided|Long QT syndrome|Cardiovascular phenotype,2
+11-2588855-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1393+1G>A,Cardiac arrhythmia|Long QT syndrome|KCNQ1-related disorder,2
+11-2661960-G-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1394-1G>T,not provided|Cardiovascular phenotype|Long QT syndrome|Cardiac arrhythmia|Long QT syndrome 1,2
+11-2662011-AC-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1446del (p.Asn483fs),not provided|Long QT syndrome,2
+11-2662047-G-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1480G>T (p.Glu494Ter),Cardiac arrhythmia|Long QT syndrome,2
+11-2662050-ACT-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1486_1487del (p.Leu496fs),"not provided|KCNQ1-related epilepsy|Long QT syndrome|Cardiac arrhythmia|Cardiovascular phenotype|Atrial fibrillation, familial, 3;Short QT syndrome type 2;Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1|Long QT syndrome 1|KCNQ1-related disorder",2
+11-2662080-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1513C>T (p.Gln505Ter),"Long QT syndrome 1|Familial long QT syndrome|Long QT syndrome|not provided|Cardiovascular phenotype|Atrial fibrillation, familial, 3",2
+11-2768842-A-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1515-2A>G,not provided,1
+11-2768851-GAACACCATCGGGCCACCATT-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1525_1544del (p.His509fs),Long QT syndrome,1
+11-2768881-C-T,KCNQ1,TRUE,FALSE,NM_000218.3(KCNQ1):c.1552C>T (p.Arg518Ter),"Long QT syndrome 1, recessive|Long QT syndrome|not provided|Cardiovascular phenotype|Long QT syndrome 1|Familial long QT syndrome|KCNQ1-related disorder|not specified|Cardiac arrhythmia|Jervell and Lange-Nielsen syndrome 1|Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1|Monogenic hearing loss",3
+11-2768900-T-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1571T>G (p.Val524Gly),Long QT syndrome|Familial long QT syndrome|not provided|Cardiovascular phenotype,2
+11-2768902-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1573G>A (p.Ala525Thr),"Long QT syndrome 1, recessive|Familial long QT syndrome|not provided|Cardiovascular phenotype|Long QT syndrome|KCNQ1-related disorder",2
+11-2768917-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1588C>T (p.Gln530Ter),"Long QT syndrome|not provided|Long QT syndrome 1;Short QT syndrome type 2;Atrial fibrillation, familial, 3;Beckwith-Wiedemann syndrome;Jervell and Lange-Nielsen syndrome 1|Cardiovascular phenotype|Long QT syndrome 1|Cardiac arrhythmia|Jervell and Lange-Nielsen syndrome 1|KCNQ1-related disorder",2
+11-2768920-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1590+1G>A,not provided|Long QT syndrome|Cardiac arrhythmia,2
+11-2775959-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1591-1G>A,Familial long QT syndrome|Long QT syndrome,2
+11-2775960-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1591C>T (p.Gln531Ter),Long QT syndrome,1
+11-2775977-C-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1608C>A (p.Tyr536Ter),not provided|Long QT syndrome|Cardiovascular phenotype,2
+11-2775984-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1615C>T (p.Arg539Trp),"Long QT syndrome|Familial long QT syndrome|not provided|Atrial fibrillation, familial, 3;Long QT syndrome 1;Beckwith-Wiedemann syndrome;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|Long QT syndrome 1|Cardiovascular phenotype|KCNQ1-related disorder",2
+11-2775985-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1616G>A (p.Arg539Gln),Familial long QT syndrome|not provided|Long QT syndrome|Long QT syndrome 1|Cardiovascular phenotype|Cardiac arrhythmia|KCNQ1-related disorder,2
+11-2776006-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1637C>T (p.Ser546Leu),Long QT syndrome|Familial long QT syndrome|not provided|Cardiovascular phenotype|Long QT syndrome 1|Cardiac arrhythmia|KCNQ1-related disorder,2
+11-2776032-C-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1663C>A (p.Arg555Ser),Familial long QT syndrome|not provided|Long QT syndrome|Cardiac arrhythmia|Long QT syndrome 1|KCNQ1-related disorder,2
+11-2776032-C-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1663C>G (p.Arg555Gly),KCNQ1-related disorder,1
+11-2776032-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1663C>T (p.Arg555Cys),Long QT syndrome 1|Long QT syndrome|Familial long QT syndrome|not provided|Cardiovascular phenotype|Cardiac arrhythmia|KCNQ1-related disorder,2
+11-2776033-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1664G>A (p.Arg555His),"Long QT syndrome|Familial long QT syndrome|not provided|Cardiovascular phenotype|Atrial fibrillation, familial, 3;Long QT syndrome 1;Beckwith-Wiedemann syndrome;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|Long QT syndrome 1|Cardiac arrhythmia|Atrial fibrillation, familial, 3;Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|KCNQ1-related disorder",2
+11-2776038-A-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1669A>G (p.Lys557Glu),Familial long QT syndrome|Cardiovascular phenotype|not provided|Long QT syndrome|KCNQ1-related disorder,2
+11-2776050-A-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1681A>G (p.Arg561Gly),KCNQ1-related disorder,1
+11-2776054-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1685G>A (p.Arg562Lys),KCNQ1-related disorder,1
+11-2776055-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1685+1G>A,not provided|Long QT syndrome|Long QT syndrome 1|Cardiovascular phenotype,2
+11-2776055-G-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1685+1G>T,Long QT syndrome 1,1
+11-2776056-T-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1685+2T>C,Long QT syndrome 1|not provided,1
+11-2776984-A-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1686-2A>C,Jervell and Lange-Nielsen syndrome,1
+11-2776984-A-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1686-2A>G,Long QT syndrome 1|Long QT syndrome|Cardiovascular phenotype|not provided|KCNQ1-related disorder,2
+11-2776984-AG-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1686del,not provided|Long QT syndrome|Familial long QT syndrome|Cardiovascular phenotype|Cardiac arrhythmia,2
+11-2776986-G-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1686G>T (p.Arg562Ser),not provided|Long QT syndrome,2
+11-2776997-C-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1697C>A (p.Ser566Tyr),Long QT syndrome|Familial long QT syndrome|not provided|Cardiac arrhythmia,2
+11-2776997-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1697C>T (p.Ser566Phe),"Long QT syndrome|Familial long QT syndrome|not provided|Long QT syndrome 1|not specified|Cardiovascular phenotype|Atrial fibrillation, familial, 3;Long QT syndrome 1;Beckwith-Wiedemann syndrome;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|KCQ1-related disorders|KCNQ1-related disorder",2
+11-2777000-T-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1700T>C (p.Ile567Thr),Long QT syndrome|Familial long QT syndrome|not provided|Long QT syndrome 1|Cardiac arrhythmia|Cardiovascular phenotype,2
+11-2777002-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1702G>A (p.Gly568Arg),"Familial long QT syndrome|Cardiovascular phenotype|not provided|not specified|Long QT syndrome|Atrial fibrillation, familial, 3;Long QT syndrome 1;Beckwith-Wiedemann syndrome;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2",2
+11-2777974-A-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1733-2A>G,Long QT syndrome,1
+11-2778003-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1760C>T (p.Thr587Met),Jervell and Lange-Nielsen syndrome 1|Familial long QT syndrome|Long QT syndrome|not provided|Cardiovascular phenotype|Long QT syndrome 1|KCNQ1-related disorder,2
+11-2778009-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1766G>A (p.Gly589Asp),Long QT syndrome 1|Jervell and Lange-Nielsen syndrome 1|Familial long QT syndrome|not provided|Cardiovascular phenotype|Long QT syndrome|Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1|Cardiac arrhythmia|KCNQ1-related disorder,3
+11-2778014-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1771C>T (p.Arg591Cys),Familial long QT syndrome|Cardiac arrhythmia|not provided|Long QT syndrome|Long QT syndrome 1|KCNQ1-related disorder,2
+11-2778015-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1772G>A (p.Arg591His),"Familial long QT syndrome|not provided|Long QT syndrome 1|Long QT syndrome|Cardiovascular phenotype|Cardiac arrhythmia|KCNQ1-related disorder|Atrial fibrillation, familial, 3;Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2",2
+11-2778015-G-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1772G>T (p.Arg591Leu),not provided|Long QT syndrome 1|Cardiac arrhythmia|KCNQ1-related disorder,2
+11-2778023-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1780C>T (p.Arg594Ter),not provided|Long QT syndrome|Long QT syndrome 1|Familial long QT syndrome|Cardiovascular phenotype|Cardiac arrhythmia|KCNQ1-related disorder,2
+11-2778024-G-A,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1781G>A (p.Arg594Gln),"Long QT syndrome|Familial long QT syndrome|not provided|Cardiovascular phenotype|Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1|Long QT syndrome 1|Atrial fibrillation, familial, 3;Long QT syndrome 1;Beckwith-Wiedemann syndrome;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|Atrial fibrillation, familial, 3;Long QT syndrome 1;Jervell and Lange-Nielsen syndrome 1;Short QT syndrome type 2|Cardiac arrhythmia|Jervell and Lange-Nielsen syndrome 1|KCNQ1-related disorder",2
+11-2778024-G-C,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1781G>C (p.Arg594Pro),Long QT syndrome|Familial long QT syndrome|not provided|Cardiovascular phenotype|Sudden unexplained death or survivors of a cardiac event,2
+11-2847773-C-T,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1801C>T (p.Gln601Ter),not provided|Long QT syndrome,2
+11-2847842-A-AC,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1875dup (p.Gly626fs),not provided|Long QT syndrome|Long QT syndrome 1,2
+11-2847858-G-GC,KCNQ1,TRUE,FALSE,NM_000218.3(KCNQ1):c.1893dup (p.Arg632fs),Long QT syndrome 1|Long QT syndrome|not provided|Cardiovascular phenotype|Familial long QT syndrome|Cardiac arrhythmia|KCNQ1-related disorder,2
+11-2847858-GC-G,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1893del (p.Arg632fs),Long QT syndrome|Cardiac arrhythmia|not provided|Long QT syndrome 1,2
+11-2847865-C-CA,KCNQ1,FALSE,FALSE,NM_000218.3(KCNQ1):c.1894dup (p.Arg632fs),Long QT syndrome|not provided|Cardiac arrhythmia,2
+15-84817502-CG-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.55del (p.Ala19fs),not provided,1
+15-84817508-CG-C,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.62del (p.Gly21fs),Cardiovascular phenotype|not provided|ALPK3-related disorder,2
+15-84817584-G-GC,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.135dup (p.Glu46fs),not provided|Cardiovascular phenotype,2
+15-84817584-GCCCGAGACCAGGTAAGTGGCA-G,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.135_143+12del,"Cardiovascular phenotype|not provided|Cardiomyopathy, familial hypertrophic 27",2
+15-84817596-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.143+1G>A,Cardiovascular phenotype|not provided,2
+15-84827554-TC-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.256del (p.Arg86fs),not provided,1
+15-84827597-TC-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.297del (p.Ile99fs),"Cardiomyopathy, familial hypertrophic 27|not provided|Cardiovascular phenotype|Primary familial hypertrophic cardiomyopathy|ALPK3-related disorder",2
+15-84839087-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.412C>T (p.Gln138Ter),"Hypertrophic cardiomyopathy|not provided|Cardiovascular phenotype|Cardiomyopathy, familial hypertrophic 27|ALPK3-related disorder",2
+15-84839091-TG-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.417del (p.Tyr140fs),Cardiovascular phenotype,1
+15-84839700-A-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.423-2A>G,not provided|ALPK3-related disorder,2
+15-84839706-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.427C>T (p.Arg143Ter),not provided|ALPK3-related disorder,2
+15-84839771-AGGGGTCCTGGAGGT-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.496_509del (p.Val166fs),not provided,1
+15-84839868-G-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.589G>T (p.Glu197Ter),"not provided|Cardiomyopathy, familial hypertrophic 27",2
+15-84839879-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.600G>A (p.Trp200Ter),ALPK3-related disorder,1
+15-84839943-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.664C>T (p.Gln222Ter),not provided,1
+15-84839943-CAGCGAAAGCGGCGATTG-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.669_685del (p.Lys224fs),not provided,1
+15-84839955-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.676C>T (p.Arg226Ter),not provided|Hypertrophic cardiomyopathy|Cardiovascular phenotype,2
+15-84839959-T-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.680T>A (p.Leu227Ter),not provided|Cardiovascular phenotype,2
+15-84839966-GGCTCAAGC-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.690_697del (p.Gln231fs),Cardiovascular phenotype|not provided,2
+15-84839970-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.691C>T (p.Gln231Ter),"Cardiomyopathy, familial hypertrophic 27|not provided",2
+15-84839980-GC-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.705del (p.Ser236fs),not provided|ALPK3-related disorder,2
+15-84839994-AC-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.717del (p.Arg240fs),not provided,1
+15-84840029-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.750G>A (p.Trp250Ter),not provided|Cardiovascular phenotype,2
+15-84840030-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.751C>T (p.Gln251Ter),Cardiovascular phenotype|not provided,2
+15-84840114-G-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.835G>T (p.Glu279Ter),not provided|Cardiovascular phenotype|Cardiomyopathy,2
+15-84840121-C-CT,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.842_843insT (p.Glu283fs),not provided,1
+15-84840164-C-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.885C>A (p.Tyr295Ter),not provided,1
+15-84840192-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.913C>T (p.Gln305Ter),"Cardiomyopathy, familial hypertrophic 27|ALPK3-related disorder",2
+15-84840252-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.973C>T (p.Gln325Ter),Cardiovascular phenotype|not provided,2
+15-84840351-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1072C>T (p.Gln358Ter),Cardiovascular phenotype|not provided,2
+15-84840372-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1093C>T (p.Gln365Ter),"not provided|Cardiomyopathy, familial hypertrophic 27",2
+15-84840405-CG-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1131del (p.Pro378fs),not provided,1
+15-84840481-AG-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1204del (p.Ala402fs),Hypertrophic cardiomyopathy,1
+15-84840578-AC-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1303del (p.Gln435fs),not provided,1
+15-84840596-CCG-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1318_1319del (p.Arg440fs),not provided|Cardiovascular phenotype,2
+15-84840690-A-AC,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1417dup (p.Gln473fs),not provided|Cardiovascular phenotype,2
+15-84840690-AC-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1417del (p.Gln473fs),Cardiomyopathy|not provided|Cardiovascular phenotype|ALPK3-related disorder,2
+15-84840716-CA-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1438del (p.Arg480fs),"not provided|Cardiovascular phenotype|Cardiomyopathy, familial hypertrophic 27",2
+15-84840826-C-CCCCA,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1550_1553dup (p.Gln519fs),not provided,1
+15-84840901-AG-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1626del (p.Gln543fs),"not provided|Cardiovascular phenotype|Cardiomyopathy, familial hypertrophic 27",2
+15-84840933-G-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1653+1G>T,not provided,1
+15-84856390-A-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1654-2A>C,not provided,1
+15-84856587-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1849C>T (p.Gln617Ter),not provided,1
+15-84856656-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1918C>T (p.Gln640Ter),not provided,1
+15-84856674-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1936C>T (p.Gln646Ter),Cardiovascular phenotype,1
+15-84856692-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1954C>T (p.Gln652Ter),"Cardiomyopathy, familial hypertrophic 27",1
+15-84856696-C-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1958C>G (p.Ser653Ter),not provided,2
+15-84856746-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2008C>T (p.Gln670Ter),not provided,1
+15-84856782-G-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2044G>T (p.Glu682Ter),"Cardiomyopathy, familial hypertrophic 27",1
+15-84856833-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2095C>T (p.Gln699Ter),not provided,1
+15-84856861-AG-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2127del (p.Thr710fs),not provided,1
+15-84856869-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2131C>T (p.Gln711Ter),not provided|Cardiovascular phenotype,2
+15-84856972-CG-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2237del (p.Gly746fs),"not provided|Cardiomyopathy, familial hypertrophic 27|Cardiovascular phenotype",2
+15-84856981-G-GA,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2244dup (p.Ala749fs),not provided|Cardiovascular phenotype,2
+15-84857010-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2272C>T (p.Gln758Ter),ALPK3-related disorder,1
+15-84857145-C-CA,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2408dup (p.Pro804fs),not provided,1
+15-84857145-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2407C>T (p.Gln803Ter),not provided,2
+15-84857173-A-AG,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2437dup (p.Val813fs),not provided,1
+15-84857193-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2455C>T (p.Arg819Ter),"Cardiovascular phenotype|not provided|Cardiomyopathy, familial hypertrophic 27|ALPK3-related disorder",2
+15-84857202-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2464C>T (p.Gln822Ter),Cardiovascular phenotype,1
+15-84857207-A-AT,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2470dup (p.Ser824fs),"Cardiomyopathy, familial hypertrophic 27",1
+15-84857247-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2509C>T (p.Gln837Ter),not provided,1
+15-84857274-G-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2536G>T (p.Gly846Ter),not provided,1
+15-84857346-CTTCCT-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2609_2613del (p.Leu870fs),"Cardiomyopathy, familial hypertrophic 27",1
+15-84857365-CAGCT-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2631_2634del (p.Ser878fs),"not provided|Cardiovascular phenotype|Cardiomyopathy, familial hypertrophic 27",2
+15-84857381-GGGGCCGTGTAGCACCCCGACTTCTCA-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2645_2670del (p.Gly882fs),Hypertrophic cardiomyopathy|Cardiovascular phenotype,2
+15-84857463-GC-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2729del (p.Pro910fs),not provided,1
+15-84857490-A-AC,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2757dup (p.Thr920fs),not provided,1
+15-84857497-C-CT,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2760dup (p.Gln921fs),not provided,1
+15-84857550-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2812C>T (p.Gln938Ter),ALPK3-related disorder,1
+15-84857672-AG-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2939del (p.Gly980fs),"Cardiomyopathy, familial hypertrophic 27",1
+15-84857676-G-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2938G>T (p.Gly980Ter),not provided,1
+15-84857913-C-T,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.3175C>T (p.Arg1059Ter),"not provided|Cardiomyopathy, familial hypertrophic 27|Neurodevelopmental disorder|Cardiovascular phenotype|ALPK3-related disorder",2
+15-84857924-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3186G>A (p.Trp1062Ter),"Cardiomyopathy, familial hypertrophic 27",1
+15-84857968-ACG-A,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.3231_3232del (p.Asp1077fs),not provided|Cardiovascular phenotype|ALPK3-related disorder,2
+15-84857974-AG-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3238del (p.Asp1080fs),not provided,1
+15-84857992-C-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3254C>A (p.Ser1085Ter),not provided,1
+15-84858021-GT-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3286del (p.Ser1096fs),not provided,1
+15-84858030-G-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3292G>T (p.Glu1098Ter),"not provided|Cardiomyopathy, familial hypertrophic 27",2
+15-84858046-TG-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3313del (p.Ala1105fs),Cardiovascular phenotype,1
+15-84858078-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3340C>T (p.Arg1114Ter),"not provided|Cardiomyopathy, familial hypertrophic 27|Cardiovascular phenotype|ALPK3-related disorder",2
+15-84858115-AG-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3381del (p.Ser1129fs),"Cardiomyopathy, familial hypertrophic 27",1
+15-84858145-AGCCCTCCCAAGAGGAGAAGTTCCCAGGG-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3409_3436del (p.Pro1137fs),"Cardiomyopathy, familial hypertrophic 27",1
+15-84858269-CG-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3535del (p.Glu1179fs),"not provided|Cardiovascular phenotype|Cardiomyopathy, familial hypertrophic 27",2
+15-84858279-AC-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3543del (p.Thr1182fs),Cardiovascular phenotype,1
+15-84858312-T-TC,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3580dup (p.Arg1194fs),"not provided|Cardiomyopathy, familial hypertrophic 27|Cardiovascular phenotype|ALPK3-related disorder",2
+15-84858368-GGA-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3635_3636del (p.Arg1212fs),"Cardiomyopathy, familial hypertrophic 27",1
+15-84858376-G-GCTCC,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3640_3643dup (p.Pro1215fs),not provided|ALPK3-related disorder,2
+15-84858387-CA-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3650del (p.Gln1217fs),Cardiovascular phenotype,1
+15-84858429-G-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3691G>T (p.Glu1231Ter),"Cardiomyopathy, familial hypertrophic 27",1
+15-84858451-TG-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3716del (p.Gly1239fs),not provided,1
+15-84858454-GC-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3720del (p.Ser1241fs),Cardiovascular phenotype,1
+15-84858460-GC-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3726del (p.Lys1243fs),"Hypertrophic cardiomyopathy|not provided|Cardiomyopathy, familial hypertrophic 27|Cardiomyopathy|ALPK3-related disorder",2
+15-84858510-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3772C>T (p.Gln1258Ter),"Cardiovascular phenotype|Cardiomyopathy, familial hypertrophic 27|not provided",2
+15-84858556-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3817+1G>A,not provided,1
+15-84859257-CG-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3834del (p.Lys1279fs),ALPK3-related disorder,1
+15-84859310-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3885G>A (p.Trp1295Ter),not provided|Cardiovascular phenotype,2
+15-84859360-ATC-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3936_3937del (p.Asp1312fs),"not provided|Cardiomyopathy, familial hypertrophic 27",2
+15-84859819-TC-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4014del (p.Pro1338_Val1339insTer),not provided,1
+15-84860036-G-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4094-1G>C,not provided,2
+15-84860045-G-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4102G>T (p.Gly1368Ter),not provided|Cardiovascular phenotype,2
+15-84862634-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4130-1G>A,"Cardiomyopathy, familial hypertrophic 27|not provided|Cardiovascular phenotype|Lung cancer",2
+15-84862655-AC-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4154del (p.Pro1385fs),"Neurodevelopmental disorder|not provided|Cardiovascular phenotype|Cardiomyopathy, familial hypertrophic 27",2
+15-84862697-TG-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4198del (p.Asp1400fs),ALPK3-related disorder,0
+15-84862698-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4193G>A (p.Trp1398Ter),not provided,1
+15-84862703-GA-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4199del (p.Asp1400fs),"Cardiomyopathy, familial hypertrophic 27",1
+15-84862718-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4213C>T (p.Arg1405Ter),"not provided|Cardiomyopathy|Cardiovascular phenotype|Cardiomyopathy, familial hypertrophic 27|ALPK3-related disorder",2
+15-84862739-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4234C>T (p.Arg1412Ter),"not provided|Cardiomyopathy, familial hypertrophic 27|Cardiovascular phenotype|ALPK3-related disorder",2
+15-84862795-C-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4290C>G (p.Tyr1430Ter),"not provided|Cardiovascular phenotype|Cardiomyopathy, familial hypertrophic 27",2
+15-84862893-GA-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4391del (p.Asn1464fs),"Hypertrophic cardiomyopathy|not provided|Cardiovascular phenotype|Cardiomyopathy, familial hypertrophic 27|Cardiomyopathy|ALPK3-related disorder",2
+15-84862910-AT-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4406del (p.Ile1469fs),not provided,1
+15-84862916-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4410+1G>A,not provided,1
+15-84863564-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4423C>T (p.Gln1475Ter),not provided,2
+15-84863579-G-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4438G>T (p.Glu1480Ter),not provided|Hypertrophic cardiomyopathy,2
+15-84863601-CA-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4461del (p.Glu1488fs),not provided,1
+15-84863645-G-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4499+5G>C,not provided,1
+15-84864440-A-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4500-2A>T,ALPK3-related disorder,1
+15-84864457-T-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4515T>G (p.Tyr1505Ter),not provided,1
+15-84864506-G-GT,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4564_4565insT (p.Asp1522fs),not provided|Cardiovascular phenotype,2
+15-84864524-G-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4582G>T (p.Glu1528Ter),Cardiovascular phenotype,1
+15-84867315-A-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4724-2A>G,not provided,1
+15-84867343-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4750C>T (p.Gln1584Ter),not provided,1
+19-55151856-C-A,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.611G>T (p.Arg204Leu),Cardiomyopathy,1
+19-55151856-C-T,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.611G>A (p.Arg204His),not provided|Hypertrophic cardiomyopathy|Cardiovascular phenotype|TNNI3-related disorder|Cardiomyopathy|Hypertrophic cardiomyopathy 7,2
+19-55151857-G-A,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.610C>T (p.Arg204Cys),"not specified|not provided|Hypertrophic cardiomyopathy|Cardiomyopathy|Cardiomyopathy, familial restrictive, 1|TNNI3-associated disorder|TNNI3-related disorder|Cardiovascular phenotype",2
+19-55151871-C-T,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.596G>A (p.Ser199Asn),Hypertrophic cardiomyopathy 7|not provided|Hypertrophic cardiomyopathy|Cardiovascular phenotype|Cardiomyopathy|TNNI3-related disorder,2
+19-55151875-G-C,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.592C>G (p.Leu198Val),not provided|Hypertrophic cardiomyopathy|Cardiovascular phenotype|Cardiomyopathy|Hypertrophic cardiomyopathy 7,2
+19-55151881-C-T,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.586G>A (p.Asp196Asn),"Hypertrophic cardiomyopathy 7|Primary familial hypertrophic cardiomyopathy|not provided|Hypertrophic cardiomyopathy|Cardiomyopathy|Cardiovascular phenotype|Hypertrophic cardiomyopathy 7;Cardiomyopathy, familial restrictive, 1;Dilated cardiomyopathy 1FF;Dilated cardiomyopathy 2A",2
+19-55151892-C-T,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.575G>A (p.Arg192His),"Cardiomyopathy, familial restrictive, 1|Restrictive cardiomyopathy;Hypertrophic cardiomyopathy|not provided|Cardiovascular phenotype|Hypertrophic cardiomyopathy|Restrictive cardiomyopathy|SUDDEN INFANT DEATH SYNDROME|Dilated cardiomyopathy 2A|TNNI3-related disorder",3
+19-55151910-C-T,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.557G>A (p.Arg186Gln),Hypertrophic cardiomyopathy|not provided|Cardiovascular phenotype|Cardiomyopathy|Hypertrophic cardiomyopathy 7|TNNI3-related disorder|Restrictive cardiomyopathy,2
+19-55154035-C-T,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.544G>A (p.Glu182Lys),Primary dilated cardiomyopathy|not provided|Cardiomyopathy|Dilated cardiomyopathy 1FF|Hypertrophic cardiomyopathy,2
+19-55154070-C-T,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.509G>A (p.Arg170Gln),Restrictive cardiomyopathy;Hypertrophic cardiomyopathy|not provided|Hypertrophic cardiomyopathy|Cardiovascular phenotype|Hypertrophic cardiomyopathy 7,2
+19-55154071-G-A,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.508C>T (p.Arg170Trp),"not provided|Restrictive cardiomyopathy|Hypertrophic cardiomyopathy|Cardiomyopathy, familial restrictive, 1|TNNI3-related disorder",2
+19-55154082-G-A,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.497C>T (p.Ser166Phe),not provided|Hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy 7|Cardiomyopathy|Cardiovascular phenotype|TNNI3-related disorder,2
+19-55154094-C-T,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.485G>A (p.Arg162Gln),"not provided|Primary familial hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy 7;Dilated cardiomyopathy 2A;Cardiomyopathy, familial restrictive, 1;Dilated cardiomyopathy 1FF|Cardiovascular phenotype|Dilated cardiomyopathy 1FF|Cardiomyopathy|Hypertrophic cardiomyopathy 7|TNNI3-related disorder",3
+19-55154109-G-A,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.470C>T (p.Ala157Val),not provided|Hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy 7|Cardiomyopathy|Primary familial hypertrophic cardiomyopathy|Cardiovascular phenotype|TNNI3-related disorder,2
+19-55154141-T-A,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.438A>T (p.Arg146Ser),Hypertrophic cardiomyopathy 1,1
+19-55154145-C-T,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.434G>A (p.Arg145Gln),"not provided|Hypertrophic cardiomyopathy|Cardiovascular phenotype|Dilated cardiomyopathy 2A;Cardiomyopathy, familial restrictive, 1;Dilated cardiomyopathy 1FF;Hypertrophic cardiomyopathy 7|Cardiomyopathy|Hypertrophic cardiomyopathy 7|TNNI3-related disorder",2
+19-55154146-G-A,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.433C>T (p.Arg145Trp),"Cardiomyopathy, familial restrictive, 1|not provided|Hypertrophic cardiomyopathy|Cardiomyopathy|Restrictive cardiomyopathy;Hypertrophic cardiomyopathy|SUDDEN INFANT DEATH SYNDROME|TNNI3-related disorder|Cardiomyopathy, familial restrictive, 1;Dilated cardiomyopathy 2A;Hypertrophic cardiomyopathy 7;Dilated cardiomyopathy 1FF|Hypertrophic cardiomyopathy 7",2
+19-55154146-G-C,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.433C>G (p.Arg145Gly),Hypertrophic cardiomyopathy 7|Cardiovascular phenotype|not provided|Hypertrophic cardiomyopathy|Cardiomyopathy,2
+19-55154157-C-T,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.422G>A (p.Arg141Gln),"not provided|Hypertrophic cardiomyopathy|Cardiomyopathy|Cardiovascular phenotype|Hypertrophic cardiomyopathy 7|Dilated cardiomyopathy 2A;Cardiomyopathy, familial restrictive, 1;Dilated cardiomyopathy 1FF;Hypertrophic cardiomyopathy 7|Primary familial hypertrophic cardiomyopathy|Cardiac arrest|TNNI3-related disorder",2
+19-55154207-C-A,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.373-1G>T,Hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy 7,2
+19-55154207-C-G,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.373-1G>C,Hypertrophic cardiomyopathy,1
+19-55156203-G-A,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.280C>T (p.Gln94Ter),Hypertrophic cardiomyopathy,1
+19-55156296-G-A,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.187C>T (p.Arg63Ter),Hypertrophic cardiomyopathy,1
+19-55156602-C-A,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.150+1G>T,Hypertrophic cardiomyopathy,1
+19-55157049-C-T,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.108+1G>A,Hypertrophic cardiomyopathy,1
+19-55157097-G-A,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.61C>T (p.Arg21Cys),Hypertrophic cardiomyopathy 7|Hypertrophic cardiomyopathy|Cardiovascular phenotype,2
+19-55157309-C-A,TNNI3,FALSE,FALSE,NM_000363.5(TNNI3):c.12-1G>T,Hypertrophic cardiomyopathy,1
+20-44115754-C-CA,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1920dup (p.Glu641Ter),"Cardiomyopathy, dilated, 2E",0
+20-44115838-CG-C,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1836del (p.Glu613fs),"Cardiomyopathy, dilated, 2E",1
+20-44160293-G-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.494C>T (p.Ser165Phe),Hypertrophic cardiomyopathy 17,0
+20-44160305-G-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.482C>A (p.Thr161Lys),Hypertrophic cardiomyopathy|Cardiovascular phenotype|JPH2-related disorder,2
+20-44186515-C-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.191G>A (p.Trp64Ter),Hypertrophic cardiomyopathy 17,0
