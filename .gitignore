@@ -11,3 +11,4 @@ data/processed/
 .DS_Store
 Thumbs.db
 *.Zone.Identifier
+scripts/homework_*.R
