@@ -1,9 +1,9 @@
 group,n,too_common,class,scenario,pct
-Dominant genes,2609,9,P/LP,Base,0.344959754695286
+Dominant genes,2609,12,P/LP,Base,0.459946339593714
 Mixed-MOI genes,394,13,P/LP,Base,3.2994923857868
-Dominant genes,2609,2,P/LP,Permissive (x4),0.076657723265619
-Mixed-MOI genes,394,2,P/LP,Permissive (x4),0.50761421319797
-Dominant genes,28170,833,VUS,Base,2.95704650337238
-Mixed-MOI genes,2396,236,VUS,Base,9.84974958263773
-Dominant genes,28170,198,VUS,Permissive (x4),0.702875399361022
-Mixed-MOI genes,2396,58,VUS,Permissive (x4),2.42070116861436
+Dominant genes,2609,3,P/LP,Permissive (x4),0.114986584898429
+Mixed-MOI genes,394,3,P/LP,Permissive (x4),0.761421319796954
+Dominant genes,28170,904,VUS,Base,3.20908768193113
+Mixed-MOI genes,2396,258,VUS,Base,10.7679465776294
+Dominant genes,28170,209,VUS,Permissive (x4),0.741924032658857
+Mixed-MOI genes,2396,68,VUS,Permissive (x4),2.83806343906511

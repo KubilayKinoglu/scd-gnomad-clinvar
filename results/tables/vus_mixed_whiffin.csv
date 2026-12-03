@@ -725,7 +725,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 15-84817550-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.98G>A (p.Ser33Asn),not provided|Cardiovascular phenotype,2
 15-84817551-C-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.99C>A (p.Ser33Arg),Cardiovascular phenotype,1
 15-84817559-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.107G>A (p.Ser36Asn),not provided,1
-15-84817561-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.109C>T (p.Arg37Trp),not provided|Cardiovascular phenotype,2
+15-84817561-C-T,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.109C>T (p.Arg37Trp),not provided|Cardiovascular phenotype,2
 15-84817562-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.110G>A (p.Arg37Gln),Cardiovascular phenotype|not provided,2
 15-84817568-A-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.116A>G (p.Tyr39Cys),not provided,1
 15-84817571-T-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.119T>C (p.Leu40Pro),not provided,1
@@ -742,7 +742,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 15-84817601-T-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.143+6T>C,not provided,1
 15-84823328-A-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.144-2A>G,Cardiovascular phenotype,1
 15-84823331-T-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.145T>C (p.Leu49=),Cardiovascular phenotype,1
-15-84823337-A-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.151A>G (p.Ser51Gly),not provided,1
+15-84823337-A-G,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.151A>G (p.Ser51Gly),not provided,1
 15-84823343-C-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.157C>G (p.Arg53Gly),not provided,1
 15-84823343-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.157C>T (p.Arg53Trp),Cardiovascular phenotype|not provided,2
 15-84823368-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.182G>A (p.Arg61Lys),not provided,1
@@ -895,7 +895,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 15-84840123-C-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.844C>G (p.Pro282Ala),not provided,1
 15-84840124-C-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.845C>A (p.Pro282His),Cardiovascular phenotype|not provided,2
 15-84840126-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.847G>A (p.Glu283Lys),not provided,1
-15-84840134-AGAGGACGGAGAGCATGGCTTGCTGACATACATCTGT-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.858_893del (p.Glu286_Cys297del),not provided,1
+15-84840134-AGAGGACGGAGAGCATGGCTTGCTGACATACATCTGT-A,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.858_893del (p.Glu286_Cys297del),not provided,1
 15-84840141-G-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.862G>C (p.Gly288Arg),not provided,1
 15-84840142-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.863G>A (p.Gly288Glu),not provided,1
 15-84840147-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.868C>T (p.His290Tyr),not provided,1
@@ -968,11 +968,11 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 15-84840532-T-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1253T>C (p.Met418Thr),not provided|Cardiovascular phenotype,2
 15-84840540-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1261G>A (p.Glu421Lys),not provided,1
 15-84840547-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1268C>T (p.Thr423Ile),Cardiovascular phenotype,1
-15-84840558-A-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1279A>T (p.Arg427Trp),Cardiovascular phenotype|not provided|ALPK3-related disorder,2
+15-84840558-A-T,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.1279A>T (p.Arg427Trp),Cardiovascular phenotype|not provided|ALPK3-related disorder,2
 15-84840564-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1285C>T (p.Leu429Phe),Cardiovascular phenotype|not provided,2
 15-84840567-G-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1288G>T (p.Gly430Trp),not provided|Cardiovascular phenotype,2
 15-84840568-G-C,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.1289G>C (p.Gly430Ala),Cardiovascular phenotype|not provided,2
-15-84840582-C-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1303C>A (p.Gln435Lys),Cardiovascular phenotype|not provided,2
+15-84840582-C-A,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.1303C>A (p.Gln435Lys),Cardiovascular phenotype|not provided,2
 15-84840586-C-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1307C>A (p.Thr436Asn),Cardiovascular phenotype,1
 15-84840597-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1318C>T (p.Arg440Trp),Cardiovascular phenotype|not provided,2
 15-84840621-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1342G>A (p.Gly448Arg),not provided|Cardiovascular phenotype,2
@@ -1029,7 +1029,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 15-84840868-G-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1589G>T (p.Arg530Leu),Cardiovascular phenotype|not provided,2
 15-84840870-C-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1591C>G (p.Arg531Gly),not provided|Cardiovascular phenotype,2
 15-84840871-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1592G>A (p.Arg531Gln),not provided,1
-15-84840873-A-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1594A>G (p.Arg532Gly),not provided|Cardiovascular phenotype,2
+15-84840873-A-G,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.1594A>G (p.Arg532Gly),not provided|Cardiovascular phenotype,2
 15-84840877-A-G,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.1598A>G (p.His533Arg),not provided|Cardiovascular phenotype,2
 15-84840877-A-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1598A>T (p.His533Leu),Cardiovascular phenotype|not provided,2
 15-84840878-T-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.1599T>G (p.His533Gln),not provided,1
@@ -1181,7 +1181,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 15-84857136-C-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2398C>A (p.Leu800Ile),not provided|Cardiovascular phenotype,2
 15-84857136-C-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2398C>G (p.Leu800Val),not provided,1
 15-84857136-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2398C>T (p.Leu800Phe),Cardiovascular phenotype,1
-15-84857139-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2401C>T (p.Pro801Ser),not provided|Cardiovascular phenotype,2
+15-84857139-C-T,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.2401C>T (p.Pro801Ser),not provided|Cardiovascular phenotype,2
 15-84857151-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2413C>T (p.Pro805Ser),Cardiovascular phenotype,1
 15-84857152-C-T,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.2414C>T (p.Pro805Leu),Cardiovascular phenotype|not provided|ALPK3-related disorder,2
 15-84857155-A-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2417A>G (p.His806Arg),not provided,1
@@ -1212,7 +1212,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 15-84857302-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2564G>A (p.Cys855Tyr),not provided|Cardiovascular phenotype,2
 15-84857308-TAGC-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2571_2573del (p.Ala858del),not provided,1
 15-84857313-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2575G>A (p.Gly859Ser),Cardiovascular phenotype|not provided,2
-15-84857320-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2582G>A (p.Ser861Asn),not provided|Cardiovascular phenotype,2
+15-84857320-G-A,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.2582G>A (p.Ser861Asn),not provided|Cardiovascular phenotype,2
 15-84857331-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2593C>T (p.Pro865Ser),not provided|Cardiovascular phenotype,2
 15-84857338-T-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2600T>A (p.Met867Lys),Left ventricular noncompaction cardiomyopathy|Cardiovascular phenotype|not provided,2
 15-84857340-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2602C>T (p.Pro868Ser),not provided,1
@@ -1253,7 +1253,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 15-84857559-G-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2821G>C (p.Asp941His),Cardiovascular phenotype|not provided,2
 15-84857560-A-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2822A>T (p.Asp941Val),Cardiovascular phenotype,1
 15-84857563-T-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2825T>A (p.Val942Glu),Cardiovascular phenotype,1
-15-84857567-G-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2829G>T (p.Glu943Asp),not provided|Cardiovascular phenotype,2
+15-84857567-G-T,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.2829G>T (p.Glu943Asp),not provided|Cardiovascular phenotype,2
 15-84857568-G-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2830G>C (p.Gly944Arg),not provided,1
 15-84857574-A-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2836A>G (p.Thr946Ala),Cardiovascular phenotype,1
 15-84857580-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.2842G>A (p.Gly948Ser),not provided|Cardiovascular phenotype,2
@@ -1367,7 +1367,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 15-84858133-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3395G>A (p.Ser1132Asn),not provided,1
 15-84858136-T-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3398T>C (p.Ile1133Thr),not provided|Cardiovascular phenotype,2
 15-84858138-G-A,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.3400G>A (p.Ala1134Thr),not provided|Cardiovascular phenotype,2
-15-84858144-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3406G>A (p.Glu1136Lys),Cardiovascular phenotype|not provided|not specified,2
+15-84858144-G-A,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.3406G>A (p.Glu1136Lys),Cardiovascular phenotype|not provided|not specified,2
 15-84858144-G-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3406G>C (p.Glu1136Gln),not provided,1
 15-84858145-A-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3407A>G (p.Glu1136Gly),not provided,1
 15-84858148-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3410C>T (p.Pro1137Leu),Cardiovascular phenotype|not provided,2
@@ -1472,7 +1472,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 15-84859249-A-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3824A>G (p.Gln1275Arg),not provided|Cardiovascular phenotype,2
 15-84859251-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3826G>A (p.Val1276Met),Cardiovascular phenotype|not provided,2
 15-84859256-CCGGAAGATT-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3835_3843del (p.Lys1279_Arg1281del),Cardiovascular phenotype|not provided,2
-15-84859258-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3833G>A (p.Arg1278Gln),not provided,1
+15-84859258-G-A,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.3833G>A (p.Arg1278Gln),not provided,1
 15-84859260-A-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3835A>C (p.Lys1279Gln),not provided,1
 15-84859261-A-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3836A>T (p.Lys1279Met),Cardiovascular phenotype|not provided,2
 15-84859262-G-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.3837G>C (p.Lys1279Asn),not provided,1
@@ -1569,7 +1569,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 15-84862796-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4291G>A (p.Gly1431Arg),"not provided|Cardiomyopathy, familial hypertrophic 27",2
 15-84862805-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4300C>T (p.Pro1434Ser),not provided,1
 15-84862812-T-A,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.4307T>A (p.Phe1436Tyr),not provided|Cardiovascular phenotype|ALPK3-related disorder,2
-15-84862818-C-G,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4313C>G (p.Ser1438Trp),Cardiovascular phenotype|not provided|not specified|ALPK3-related disorder,2
+15-84862818-C-G,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.4313C>G (p.Ser1438Trp),Cardiovascular phenotype|not provided|not specified|ALPK3-related disorder,2
 15-84862818-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4313C>T (p.Ser1438Leu),"Cardiovascular phenotype|not provided|Cardiomyopathy, familial hypertrophic 27",2
 15-84862823-C-T,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.4318C>T (p.Arg1440Cys),not provided|Cardiovascular phenotype|ALPK3-related disorder,2
 15-84862824-G-A,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.4319G>A (p.Arg1440His),not provided|Cardiovascular phenotype|ALPK3-related disorder,2
@@ -1712,7 +1712,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 15-84868352-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.5014C>T (p.Pro1672Ser),not provided|Cardiovascular phenotype,2
 15-84868362-A-C,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.5024A>C (p.Lys1675Thr),Cardiovascular phenotype,1
 15-84868362-A-G,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.5024A>G (p.Lys1675Arg),Cardiovascular phenotype|not provided|ALPK3-associated recessive cardiomyopathy,2
-15-84868365-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.5027C>T (p.Ala1676Val),not provided|Cardiovascular phenotype,2
+15-84868365-C-T,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.5027C>T (p.Ala1676Val),not provided|Cardiovascular phenotype,2
 15-84868373-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.5035C>T (p.Gln1679Ter),"not provided|Cardiomyopathy, familial hypertrophic 27",2
 15-84868374-A-G,ALPK3,TRUE,FALSE,NM_020778.5(ALPK3):c.5036A>G (p.Gln1679Arg),not provided|not specified,2
 15-84868380-C-T,ALPK3,FALSE,FALSE,NM_020778.5(ALPK3):c.5042C>T (p.Ser1681Leu),not provided|Cardiovascular phenotype,2
@@ -1925,7 +1925,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 20-44114815-AAG-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.2070_2071del (p.Phe691fs),"Cardiomyopathy, dilated, 2E",1
 20-44114821-A-G,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.2066T>C (p.Ile689Thr),Hypertrophic cardiomyopathy|not provided,2
 20-44114822-T-G,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.2065A>C (p.Ile689Leu),Hypertrophic cardiomyopathy,1
-20-44114825-C-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.2062G>A (p.Ala688Thr),Hypertrophic cardiomyopathy|not provided|Cardiovascular phenotype|JPH2-related disorder,2
+20-44114825-C-T,JPH2,TRUE,FALSE,NM_020433.5(JPH2):c.2062G>A (p.Ala688Thr),Hypertrophic cardiomyopathy|not provided|Cardiovascular phenotype|JPH2-related disorder,2
 20-44114831-C-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.2056G>A (p.Gly686Ser),Cardiovascular phenotype|Hypertrophic cardiomyopathy,2
 20-44114852-T-C,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.2035A>G (p.Met679Val),Hypertrophic cardiomyopathy,1
 20-44114854-C-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.2033G>T (p.Cys678Phe),Cardiovascular phenotype,1
@@ -1951,7 +1951,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 20-44115714-G-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1961C>T (p.Ala654Val),Hypertrophic cardiomyopathy,1
 20-44115715-CCTT-C,JPH2,TRUE,FALSE,NM_020433.5(JPH2):c.1951AAG[2] (p.Lys653del),"not provided|Cardiovascular phenotype|Cardiomyopathy, dilated, 2E;Hypertrophic cardiomyopathy 17|Hypertrophic cardiomyopathy|JPH2-related disorder",2
 20-44115717-T-G,JPH2,TRUE,FALSE,NM_020433.5(JPH2):c.1958A>C (p.Lys653Thr),Cardiovascular phenotype|Hypertrophic cardiomyopathy|not provided,2
-20-44115724-T-C,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1951A>G (p.Lys651Glu),not provided|not specified|Hypertrophic cardiomyopathy,2
+20-44115724-T-C,JPH2,TRUE,FALSE,NM_020433.5(JPH2):c.1951A>G (p.Lys651Glu),not provided|not specified|Hypertrophic cardiomyopathy,2
 20-44115726-G-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1949C>A (p.Ala650Asp),not provided,2
 20-44115730-C-A,JPH2,TRUE,FALSE,NM_020433.5(JPH2):c.1945G>T (p.Gly649Trp),JPH2-related disorder,1
 20-44115733-C-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1942G>A (p.Ala648Thr),Hypertrophic cardiomyopathy,1
@@ -1997,7 +1997,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 20-44115886-A-AGGGCGC,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1783_1788dup (p.Pro596_Ser597insAlaPro),not specified,1
 20-44115891-G-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1784C>T (p.Ala595Val),not provided,1
 20-44115894-G-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1781C>T (p.Ser594Phe),Hypertrophic cardiomyopathy|Cardiovascular phenotype,2
-20-44115895-A-ACTCGGACCCGGAGACCTCGGG,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1759_1779dup (p.Pro587_Glu593dup),Hypertrophic cardiomyopathy|Cardiovascular phenotype|JPH2-related disorder|not provided,2
+20-44115895-A-ACTCGGACCCGGAGACCTCGGG,JPH2,TRUE,FALSE,NM_020433.5(JPH2):c.1759_1779dup (p.Pro587_Glu593dup),Hypertrophic cardiomyopathy|Cardiovascular phenotype|JPH2-related disorder|not provided,2
 20-44115895-A-C,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1780T>G (p.Ser594Ala),Cardiovascular phenotype,1
 20-44115897-T-C,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1778A>G (p.Glu593Gly),Hypertrophic cardiomyopathy|Cardiovascular phenotype,2
 20-44115897-T-TCGGACC,JPH2,TRUE,FALSE,NM_020433.5(JPH2):c.1772_1777dup (p.Ser592_Glu593insGlySer),Cardiovascular phenotype|Hypertrophic cardiomyopathy,2
@@ -2015,7 +2015,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 20-44115957-G-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1718C>T (p.Thr573Ile),Hypertrophic cardiomyopathy,1
 20-44115960-C-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1715G>T (p.Arg572Leu),Cardiovascular phenotype,1
 20-44115960-C-T,JPH2,TRUE,FALSE,NM_020433.5(JPH2):c.1715G>A (p.Arg572His),Hypertrophic cardiomyopathy|Cardiovascular phenotype|not provided,2
-20-44115961-G-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1714C>T (p.Arg572Cys),"not provided|Hypertrophic cardiomyopathy|Cardiovascular phenotype|Cardiomyopathy, dilated, 2E;Hypertrophic cardiomyopathy 17|JPH2-related disorder",2
+20-44115961-G-A,JPH2,TRUE,FALSE,NM_020433.5(JPH2):c.1714C>T (p.Arg572Cys),"not provided|Hypertrophic cardiomyopathy|Cardiovascular phenotype|Cardiomyopathy, dilated, 2E;Hypertrophic cardiomyopathy 17|JPH2-related disorder",2
 20-44115961-G-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1714C>A (p.Arg572Ser),Hypertrophic cardiomyopathy,1
 20-44115963-A-G,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1712T>C (p.Val571Ala),Hypertrophic cardiomyopathy|Cardiovascular phenotype,2
 20-44115974-G-C,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1701C>G (p.His567Gln),Cardiovascular phenotype,1
@@ -2025,7 +2025,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 20-44115982-C-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1693G>A (p.Gly565Ser),Cardiovascular phenotype,1
 20-44115985-G-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1690C>T (p.Gln564Ter),not provided|Hypertrophic cardiomyopathy,2
 20-44115986-G-C,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1689C>G (p.Tyr563Ter),Cardiovascular phenotype|Hypertrophic cardiomyopathy,2
-20-44115993-G-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1682C>T (p.Ala561Val),Cardiovascular phenotype|Hypertrophic cardiomyopathy|JPH2-related disorder,2
+20-44115993-G-A,JPH2,TRUE,FALSE,NM_020433.5(JPH2):c.1682C>T (p.Ala561Val),Cardiovascular phenotype|Hypertrophic cardiomyopathy|JPH2-related disorder,2
 20-44115993-G-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1682C>A (p.Ala561Glu),Cardiovascular phenotype,1
 20-44116003-G-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1672C>T (p.Pro558Ser),not provided,1
 20-44116009-G-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1666C>T (p.Arg556Trp),Cardiovascular phenotype,1
@@ -2041,7 +2041,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 20-44116045-C-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1630G>A (p.Ala544Thr),Hypertrophic cardiomyopathy,1
 20-44116047-A-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1628T>A (p.Met543Lys),Hypertrophic cardiomyopathy,1
 20-44116050-C-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1625G>A (p.Arg542His),Cardiovascular phenotype,1
-20-44116051-G-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1624C>T (p.Arg542Cys),Cardiovascular phenotype|Hypertrophic cardiomyopathy,2
+20-44116051-G-A,JPH2,TRUE,FALSE,NM_020433.5(JPH2):c.1624C>T (p.Arg542Cys),Cardiovascular phenotype|Hypertrophic cardiomyopathy,2
 20-44116053-T-C,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1622A>G (p.Glu541Gly),Cardiovascular phenotype|not provided,2
 20-44116059-G-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1616C>T (p.Ala539Val),Cardiovascular phenotype,1
 20-44116059-G-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1616C>A (p.Ala539Asp),not provided,1
@@ -2168,7 +2168,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 20-44159679-C-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1108G>A (p.Val370Met),Cardiovascular phenotype,1
 20-44159684-T-C,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1103A>G (p.His368Arg),Cardiovascular phenotype,1
 20-44159697-G-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1090C>T (p.Gln364Ter),not provided,2
-20-44159699-C-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1088G>A (p.Arg363His),not provided|Cardiovascular phenotype,2
+20-44159699-C-T,JPH2,TRUE,FALSE,NM_020433.5(JPH2):c.1088G>A (p.Arg363His),not provided|Cardiovascular phenotype,2
 20-44159700-G-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1087C>T (p.Arg363Cys),Cardiovascular phenotype,1
 20-44159705-T-C,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1082A>G (p.Lys361Arg),Cardiovascular phenotype,1
 20-44159706-T-C,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1081A>G (p.Lys361Glu),Cardiovascular phenotype,1
@@ -2176,7 +2176,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 20-44159709-T-G,JPH2,TRUE,FALSE,NM_020433.5(JPH2):c.1078A>C (p.Asn360His),"not provided|Hypertrophic cardiomyopathy 17|Hypertrophic cardiomyopathy|Cardiomyopathy, dilated, 2E;Hypertrophic cardiomyopathy 17|Cardiovascular phenotype|JPH2-related disorder",2
 20-44159719-C-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1068G>T (p.Gln356His),Cardiovascular phenotype,1
 20-44159724-G-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1063C>A (p.Leu355Met),Cardiovascular phenotype,1
-20-44159725-C-G,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1062G>C (p.Met354Ile),Hypertrophic cardiomyopathy|Cardiovascular phenotype|not provided|JPH2-related disorder,2
+20-44159725-C-G,JPH2,TRUE,FALSE,NM_020433.5(JPH2):c.1062G>C (p.Met354Ile),Hypertrophic cardiomyopathy|Cardiovascular phenotype|not provided|JPH2-related disorder,2
 20-44159730-G-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1057C>T (p.Arg353Cys),Hypertrophic cardiomyopathy,1
 20-44159732-C-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1055G>A (p.Arg352His),JPH2-related disorder|Cardiovascular phenotype,1
 20-44159742-C-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.1045G>A (p.Asp349Asn),Hypertrophic cardiomyopathy,1
@@ -2384,7 +2384,7 @@ variant_id,gene,too_common_dom,too_common_rec,Name,PhenotypeList,stars
 20-44186644-C-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.62G>A (p.Gly21Glu),Hypertrophic cardiomyopathy,1
 20-44186648-C-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.58G>T (p.Gly20Trp),Cardiovascular phenotype,1
 20-44186648-C-G,JPH2,TRUE,FALSE,NM_020433.5(JPH2):c.58G>C (p.Gly20Arg),Cardiovascular phenotype,1
-20-44186649-C-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.57G>T (p.Glu19Asp),Cardiovascular phenotype|Hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy 17,2
+20-44186649-C-A,JPH2,TRUE,FALSE,NM_020433.5(JPH2):c.57G>T (p.Glu19Asp),Cardiovascular phenotype|Hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy 17,2
 20-44186654-A-T,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.52T>A (p.Trp18Arg),Cardiovascular phenotype,1
 20-44186656-C-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.50G>T (p.Gly17Val),Cardiovascular phenotype,1
 20-44186668-G-A,JPH2,FALSE,FALSE,NM_020433.5(JPH2):c.38C>T (p.Ala13Val),Hypertrophic cardiomyopathy,1

@@ -24,12 +24,14 @@ comb[, af:= ifelse(an>0, ac/an, NA)]
 main_pops <- c("afr","amr","eas","nfe","sas")
 popmax<- comb[pop %in% main_pops & !is.na(af), .(popmax_af=max(af)), by= .(variant_id,gene)]
 
-# --- 5. Disease parameters (Whiffin et al. 2017 framework) ---
-# Conservative choices: highest credible prevalence, penetrance 0.5
+# ---- 5. Disease parameters (Whiffin et al. 2017, Genet Med, doi:10.1038/gim.2017.26) ----
+# HCM, DCM, ARVC, LQTS, BrS: Table 1 (prevalence; HCM max allelic = upper 95% CI of MYBPC3 c.1504C>T)
+# CPVT: Table 2; other cardiac conditions: max allelic 0.1 (upper CI of PKP2 c.2146-1G>C, rounded up)
+# SQTS: not in Whiffin; prevalence set equal to CPVT (1/10,000), max allelic 0.1
 params <- data.table(
-  disease_group = c("HCM",   "DCM",   "ARVC",   "LQTS",   "BrS",    "CPVT",    "SQTS"),
-  prevalence    = c(1/500,   1/220,   1/1000,   1/2000,   1/2000,   1/10000,   1/10000),
-  max_allelic   = c(0.024,   0.10,    0.10,     0.10,     0.10,     0.10,      0.10),
+  disease_group = c("HCM", "DCM", "ARVC", "LQTS",  "BrS", "CPVT", "SQTS"),
+  prevalence    = c(1/500,   1/250,   1/1000,   1/2000,   1/1000,   1/10000,   1/10000),
+  max_allelic   = c(0.02,   0.10,    0.10,     0.10,     0.10,     0.10,      0.10),
   penetrance    = c(0.5,     0.5,     0.5,      0.5,      0.5,      0.5,       0.5)
 )
 params[, max_af:= 0.5 * prevalence * max_allelic/penetrance]
@@ -68,7 +70,7 @@ res <- merge(popmax, gene_thr, by ="gene")
 
 # ----9. Whiffin statistical test(Poisson upper 95% bound) ----
 stat <- merge(comb[pop %in% main_pops], gene_thr[, .(gene,max_af)], by="gene")
-stat[, max_ac:= qpois(0.95, an * max_af)]
+stat[, max_ac := pmax(qpois(0.95, an * max_af), 1)]
 stat[, exceeds := ac> max_ac]
 too_common <- stat[, .(too_common = any(exceeds)), by = variant_id]
 res <- merge(res, too_common, by ="variant_id")
@@ -80,6 +82,7 @@ fwrite(too_common_tab, "results/tables/too_common_variants.csv")
 #---- 11. Mixed-MOI genes: recessive thresholds ----
 # max AF = sqrt(prevalence * allelic * genetic/penetrance); deliberately permissive
 mixed_genes <- c("KCNQ1","CASQ2","TNNI3","JPH2","ALPK3")
+stopifnot(setequal(mixed_genes, intersect(genes[moi != "AR", gene], ar_genes)))
 rec_params <- data.table(
   gene = mixed_genes,
   rec_disease =c("JLNS","CPVT (AR)", "DCM (AR)", "DCM (AR)", "HCM (AR)"),
@@ -103,8 +106,8 @@ mixed_thr <- merge(mixed_thr, rec_params[, .(gene,rec_disease,rec_max_af)], by="
 #----13. Mixed-MOI genes: Dominant and recessive Poisson tests ----
 mixed_stat <- merge(comb[pop %in% main_pops & gene %in% mixed_genes],
                     mixed_thr[, .(gene, dom_max_af, rec_max_af)], by="gene")
-               mixed_stat[, ":=" (dom_exceeds = ac> qpois(0.95, an * dom_max_af),
-                                  rec_exceeds = ac>qpois(0.95, an * rec_max_af))]
+                    mixed_stat[, ":=" (dom_exceeds = ac > pmax(qpois(0.95, an * dom_max_af), 1),
+                                       rec_exceeds = ac > pmax(qpois(0.95, an * rec_max_af), 1))]
 mixed_res <- mixed_stat[, .(too_common_dom = any(dom_exceeds),
                             too_common_rec = any(rec_exceeds)),
                            by=.(variant_id,gene)]
@@ -120,20 +123,20 @@ run_whiffin <- function(gnomad_dt, scale = 1) {
 
   # Dominant-only genes
   st <- merge(cmb, gene_thr[, .(gene, max_af)], by = "gene")
-  st[, exceeds := ac > qpois(0.95, an * max_af * scale)]
+  st[, exceeds := ac > pmax(qpois(0.95, an * max_af * scale), 1)]
   dom <- st[, .(too_common = any(exceeds)), by = .(variant_id, gene)]
 
   # Mixed-MOI genes: dominant and recessive thresholds
   ms <- merge(cmb, mixed_thr[, .(gene, dom_max_af, rec_max_af)], by = "gene")
-  ms[, `:=`(dom_exceeds = ac > qpois(0.95, an * dom_max_af * scale),
-            rec_exceeds = ac > qpois(0.95, an * rec_max_af))]
+  ms[, `:=`(dom_exceeds = ac > pmax(qpois(0.95, an * dom_max_af * scale), 1),
+            rec_exceeds = ac > pmax(qpois(0.95, an * rec_max_af), 1))]
   mix <- ms[, .(too_common_dom = any(dom_exceeds),
                 too_common_rec = any(rec_exceeds)),
             by = .(variant_id, gene)]
 
   # AR-only genes: recessive threshold only
   ar <- merge(cmb, ar_params[, .(gene, rec_max_af)], by = "gene")
-  ar[, exceeds := ac > qpois(0.95, an * rec_max_af)]
+  ar[, exceeds := ac > pmax(qpois(0.95, an * rec_max_af), 1)]
   rec <- ar[, .(too_common_rec = any(exceeds)), by = .(variant_id, gene)]
 
   list(dominant = dom, mixed = mix, recessive = rec)

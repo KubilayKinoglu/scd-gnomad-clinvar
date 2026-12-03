@@ -377,9 +377,9 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 1-156138659-C-A,LMNA,FALSE,NM_170707.4(LMNA):c.1870C>A (p.Arg624Ser),Charcot-Marie-Tooth disease type 2,1
 1-156138659-C-T,LMNA,FALSE,NM_170707.4(LMNA):c.1870C>T (p.Arg624Cys),Charcot-Marie-Tooth disease|Charcot-Marie-Tooth disease type 2|not specified,2
 1-156138660-G-A,LMNA,FALSE,NM_170707.4(LMNA):c.1871G>A (p.Arg624His),not provided|Charcot-Marie-Tooth disease type 2|Cardiomyopathy|Cardiovascular phenotype|Primary dilated cardiomyopathy|Dilated cardiomyopathy 1A|11 conditions,2
-1-156138662-A-C,LMNA,FALSE,NM_170707.4(LMNA):c.1873A>C (p.Ser625Arg),not provided,2
+1-156138662-A-C,LMNA,TRUE,NM_170707.4(LMNA):c.1873A>C (p.Ser625Arg),not provided,2
 1-156138662-A-T,LMNA,FALSE,NM_170707.4(LMNA):c.1873A>T (p.Ser625Cys),Charcot-Marie-Tooth disease type 2|Cardiomyopathy|Primary dilated cardiomyopathy,2
-1-156138663-G-C,LMNA,FALSE,NM_170707.4(LMNA):c.1874G>C (p.Ser625Thr),not provided,2
+1-156138663-G-C,LMNA,TRUE,NM_170707.4(LMNA):c.1874G>C (p.Ser625Thr),not provided,2
 1-156138668-C-T,LMNA,FALSE,NM_170707.4(LMNA):c.1879C>T (p.Arg627Cys),Charcot-Marie-Tooth disease type 2|Cardiomyopathy|not provided|not specified|Cardiovascular phenotype|Primary dilated cardiomyopathy|11 conditions,2
 1-156138669-G-A,LMNA,FALSE,NM_170707.4(LMNA):c.1880G>A (p.Arg627His),not provided|Charcot-Marie-Tooth disease type 2|Cardiomyopathy|11 conditions|LMNA-related disorder,2
 1-156138671-A-G,LMNA,FALSE,NM_170707.4(LMNA):c.1882A>G (p.Ser628Gly),Charcot-Marie-Tooth disease type 2,1
@@ -742,7 +742,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 1-236735658-G-A,ACTN2,FALSE,NM_001103.4(ACTN2):c.721G>A (p.Asp241Asn),not provided|Dilated cardiomyopathy 1AA;Primary familial hypertrophic cardiomyopathy|Cardiovascular phenotype,2
 1-236735673-A-G,ACTN2,FALSE,NM_001103.4(ACTN2):c.736A>G (p.Met246Val),not specified,1
 1-236735700-G-A,ACTN2,FALSE,NM_001103.4(ACTN2):c.763G>A (p.Ala255Thr),Primary familial hypertrophic cardiomyopathy;Dilated cardiomyopathy 1AA|not provided|Cardiovascular phenotype|Dilated cardiomyopathy 1AA,2
-1-236735704-T-C,ACTN2,FALSE,NM_001103.4(ACTN2):c.767T>C (p.Phe256Ser),"Primary familial hypertrophic cardiomyopathy;Dilated cardiomyopathy 1AA|not provided|Cardiovascular phenotype|Dilated cardiomyopathy 1AA;Myopathy, congenital, with structured cores and z-line abnormalities;Myopathy, distal, 6, adult-onset, autosomal dominant",2
+1-236735704-T-C,ACTN2,TRUE,NM_001103.4(ACTN2):c.767T>C (p.Phe256Ser),"Primary familial hypertrophic cardiomyopathy;Dilated cardiomyopathy 1AA|not provided|Cardiovascular phenotype|Dilated cardiomyopathy 1AA;Myopathy, congenital, with structured cores and z-line abnormalities;Myopathy, distal, 6, adult-onset, autosomal dominant",2
 1-236735707-C-T,ACTN2,FALSE,NM_001103.4(ACTN2):c.770C>T (p.Ala257Val),not provided|Primary familial hypertrophic cardiomyopathy;Dilated cardiomyopathy 1AA|Cardiovascular phenotype,2
 1-236735710-G-T,ACTN2,FALSE,NM_001103.4(ACTN2):c.773G>T (p.Gly258Val),Primary familial hypertrophic cardiomyopathy;Dilated cardiomyopathy 1AA,1
 1-236735712-G-A,ACTN2,FALSE,NM_001103.4(ACTN2):c.775G>A (p.Ala259Thr),not provided|Cardiomyopathy|Primary familial hypertrophic cardiomyopathy;Dilated cardiomyopathy 1AA,2
@@ -780,7 +780,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 1-236739395-C-T,ACTN2,FALSE,NM_001103.4(ACTN2):c.970C>T (p.Arg324Trp),not provided|Dilated cardiomyopathy 1AA;Primary familial hypertrophic cardiomyopathy|Cardiovascular phenotype,2
 1-236739396-G-C,ACTN2,FALSE,NM_001103.4(ACTN2):c.971G>C (p.Arg324Pro),Primary familial hypertrophic cardiomyopathy;Dilated cardiomyopathy 1AA|Cardiovascular phenotype,2
 1-236739399-A-T,ACTN2,FALSE,NM_001103.4(ACTN2):c.974A>T (p.Asp325Val),not provided,1
-1-236739404-C-T,ACTN2,FALSE,NM_001103.4(ACTN2):c.979C>T (p.Arg327Cys),Cardiovascular phenotype|Dilated cardiomyopathy 1AA|Dilated cardiomyopathy 1AA;Primary familial hypertrophic cardiomyopathy|not specified|not provided,2
+1-236739404-C-T,ACTN2,TRUE,NM_001103.4(ACTN2):c.979C>T (p.Arg327Cys),Cardiovascular phenotype|Dilated cardiomyopathy 1AA|Dilated cardiomyopathy 1AA;Primary familial hypertrophic cardiomyopathy|not specified|not provided,2
 1-236739405-G-C,ACTN2,FALSE,NM_001103.4(ACTN2):c.980G>C (p.Arg327Pro),not provided,2
 1-236739426-A-G,ACTN2,FALSE,NM_001103.4(ACTN2):c.1001A>G (p.Lys334Arg),Cardiovascular phenotype,1
 1-236739427-G-C,ACTN2,FALSE,NM_001103.4(ACTN2):c.1002G>C (p.Lys334Asn),Dilated cardiomyopathy 1AA;Primary familial hypertrophic cardiomyopathy,1
@@ -843,7 +843,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 1-236744724-G-A,ACTN2,FALSE,NM_001103.4(ACTN2):c.1354G>A (p.Ala452Thr),Cardiovascular phenotype,1
 1-236744725-C-G,ACTN2,FALSE,NM_001103.4(ACTN2):c.1355C>G (p.Ala452Gly),Cardiomyopathy,1
 1-236744728-C-G,ACTN2,FALSE,NM_001103.4(ACTN2):c.1358C>G (p.Ala453Gly),Dilated cardiomyopathy 1AA;Primary familial hypertrophic cardiomyopathy|Cardiovascular phenotype|not provided,2
-1-236744740-G-A,ACTN2,FALSE,NM_001103.4(ACTN2):c.1370G>A (p.Arg457His),Dilated cardiomyopathy 1AA|Primary familial hypertrophic cardiomyopathy;Dilated cardiomyopathy 1AA,2
+1-236744740-G-A,ACTN2,TRUE,NM_001103.4(ACTN2):c.1370G>A (p.Arg457His),Dilated cardiomyopathy 1AA|Primary familial hypertrophic cardiomyopathy;Dilated cardiomyopathy 1AA,2
 1-236744740-G-T,ACTN2,FALSE,NM_001103.4(ACTN2):c.1370G>T (p.Arg457Leu),Primary familial hypertrophic cardiomyopathy;Dilated cardiomyopathy 1AA,1
 1-236744742-G-T,ACTN2,FALSE,NM_001103.4(ACTN2):c.1372G>T (p.Val458Leu),Cardiovascular phenotype,1
 1-236744749-A-G,ACTN2,FALSE,NM_001103.4(ACTN2):c.1379A>G (p.Gln460Arg),Primary familial hypertrophic cardiomyopathy;Dilated cardiomyopathy 1AA|Cardiovascular phenotype,2
@@ -987,7 +987,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 1-236757565-G-C,ACTN2,FALSE,NM_001103.4(ACTN2):c.2234G>C (p.Arg745Thr),Cardiovascular phenotype,1
 1-236757571-C-T,ACTN2,FALSE,NM_001103.4(ACTN2):c.2240C>T (p.Ala747Val),"Dilated cardiomyopathy 1AA;Primary familial hypertrophic cardiomyopathy|Myopathy, distal, 6, adult-onset, autosomal dominant|Dilated cardiomyopathy 1AA|Cardiovascular phenotype",2
 1-236757608-A-T,ACTN2,FALSE,NM_001103.4(ACTN2):c.2277A>T (p.Arg759Ser),Cardiovascular phenotype,1
-1-236757620-C-G,ACTN2,FALSE,NM_001103.4(ACTN2):c.2289C>G (p.Asn763Lys),not provided|Dilated cardiomyopathy 1AA;Primary familial hypertrophic cardiomyopathy|Cardiovascular phenotype,2
+1-236757620-C-G,ACTN2,TRUE,NM_001103.4(ACTN2):c.2289C>G (p.Asn763Lys),not provided|Dilated cardiomyopathy 1AA;Primary familial hypertrophic cardiomyopathy|Cardiovascular phenotype,2
 1-236757634-T-C,ACTN2,FALSE,NM_001103.4(ACTN2):c.2301+2T>C,Primary familial hypertrophic cardiomyopathy;Dilated cardiomyopathy 1AA,1
 1-236757637-C-T,ACTN2,TRUE,NM_001103.4(ACTN2):c.2301+5C>T,Dilated cardiomyopathy 1AA;Primary familial hypertrophic cardiomyopathy,1
 1-236759721-C-A,ACTN2,FALSE,NM_001103.4(ACTN2):c.2302-3C>A,not specified,1
@@ -1735,7 +1735,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 1-237566707-C-T,RYR2,FALSE,NM_001035.3(RYR2):c.3355C>T (p.Arg1119Cys),not provided|RYR2-related disorder|Cardiovascular phenotype|Catecholaminergic polymorphic ventricular tachycardia 1,2
 1-237566710-C-T,RYR2,TRUE,NM_001035.3(RYR2):c.3358C>T (p.Pro1120Ser),Catecholaminergic polymorphic ventricular tachycardia 1|Arrhythmogenic right ventricular dysplasia 2,1
 1-237566713-G-T,RYR2,FALSE,NM_001035.3(RYR2):c.3361G>T (p.Gly1121Cys),Catecholaminergic polymorphic ventricular tachycardia,1
-1-237566722-C-T,RYR2,TRUE,NM_001035.3(RYR2):c.3370C>T (p.Pro1124Ser),Catecholaminergic polymorphic ventricular tachycardia 1,1
+1-237566722-C-T,RYR2,FALSE,NM_001035.3(RYR2):c.3370C>T (p.Pro1124Ser),Catecholaminergic polymorphic ventricular tachycardia 1,1
 1-237566723-C-A,RYR2,FALSE,NM_001035.3(RYR2):c.3371C>A (p.Pro1124Gln),not provided|Catecholaminergic polymorphic ventricular tachycardia 1|Catecholaminergic polymorphic ventricular tachycardia,2
 1-237566749-C-G,RYR2,FALSE,NM_001035.3(RYR2):c.3397C>G (p.Arg1133Gly),Cardiomyopathy|Catecholaminergic polymorphic ventricular tachycardia 1,2
 1-237566750-G-T,RYR2,FALSE,NM_001035.3(RYR2):c.3398G>T (p.Arg1133Leu),Cardiomyopathy|Catecholaminergic polymorphic ventricular tachycardia,2
@@ -1958,7 +1958,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 1-237602058-T-C,RYR2,FALSE,NM_001035.3(RYR2):c.4630T>C (p.Phe1544Leu),Cardiomyopathy,1
 1-237602063-A-C,RYR2,FALSE,NM_001035.3(RYR2):c.4635A>C (p.Ala1545=),Cardiomyopathy,1
 1-237602070-A-G,RYR2,FALSE,NM_001035.3(RYR2):c.4642A>G (p.Thr1548Ala),Catecholaminergic polymorphic ventricular tachycardia 1,1
-1-237602076-C-T,RYR2,TRUE,NM_001035.3(RYR2):c.4648C>T (p.Pro1550Ser),Catecholaminergic polymorphic ventricular tachycardia 1,1
+1-237602076-C-T,RYR2,FALSE,NM_001035.3(RYR2):c.4648C>T (p.Pro1550Ser),Catecholaminergic polymorphic ventricular tachycardia 1,1
 1-237602094-G-A,RYR2,FALSE,NM_001035.3(RYR2):c.4666G>A (p.Glu1556Lys),Cardiomyopathy|Catecholaminergic polymorphic ventricular tachycardia 1,2
 1-237602096-G-T,RYR2,TRUE,NM_001035.3(RYR2):c.4668G>T (p.Glu1556Asp),Cardiomyopathy|Catecholaminergic polymorphic ventricular tachycardia 1|Cardiovascular phenotype,2
 1-237602100-G-A,RYR2,FALSE,NM_001035.3(RYR2):c.4672G>A (p.Gly1558Arg),Cardiovascular phenotype,1
@@ -3941,7 +3941,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 1-3412365-C-T,PRDM16,FALSE,NM_022114.4(PRDM16):c.2168C>T (p.Ser723Leu),Left ventricular noncompaction 8,1
 1-3412367-G-C,PRDM16,FALSE,NM_022114.4(PRDM16):c.2170G>C (p.Ala724Pro),Left ventricular noncompaction 8,1
 1-3412368-C-T,PRDM16,FALSE,NM_022114.4(PRDM16):c.2171C>T (p.Ala724Val),Left ventricular noncompaction 8,1
-1-3412376-T-G,PRDM16,FALSE,NM_022114.4(PRDM16):c.2179T>G (p.Phe727Val),Inborn genetic diseases,1
+1-3412376-T-G,PRDM16,TRUE,NM_022114.4(PRDM16):c.2179T>G (p.Phe727Val),Inborn genetic diseases,1
 1-3412388-C-T,PRDM16,FALSE,NM_022114.4(PRDM16):c.2191C>T (p.Pro731Ser),Left ventricular noncompaction 8|not provided,2
 1-3412389-C-G,PRDM16,FALSE,NM_022114.4(PRDM16):c.2192C>G (p.Pro731Arg),Inborn genetic diseases,1
 1-3412397-C-T,PRDM16,FALSE,NM_022114.4(PRDM16):c.2200C>T (p.Pro734Ser),Left ventricular noncompaction 8,1
@@ -4001,7 +4001,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 1-3412716-C-A,PRDM16,FALSE,NM_022114.4(PRDM16):c.2519C>A (p.Pro840His),Left ventricular noncompaction 8,1
 1-3412717-C-CCAGGTG,PRDM16,FALSE,NM_022114.4(PRDM16):c.2521_2526dup (p.Gln841_Val842dup),Left ventricular noncompaction 8|not provided,2
 1-3412721-G-C,PRDM16,FALSE,NM_022114.4(PRDM16):c.2524G>C (p.Val842Leu),Left ventricular noncompaction 8,1
-1-3412727-C-A,PRDM16,FALSE,NM_022114.4(PRDM16):c.2530C>A (p.Pro844Thr),Left ventricular noncompaction 8|Inborn genetic diseases,2
+1-3412727-C-A,PRDM16,TRUE,NM_022114.4(PRDM16):c.2530C>A (p.Pro844Thr),Left ventricular noncompaction 8|Inborn genetic diseases,2
 1-3412728-C-T,PRDM16,FALSE,NM_022114.4(PRDM16):c.2531C>T (p.Pro844Leu),Left ventricular noncompaction 8,1
 1-3412733-C-T,PRDM16,FALSE,NM_022114.4(PRDM16):c.2536C>T (p.Arg846Trp),Left ventricular noncompaction 8|not provided,2
 1-3412734-G-A,PRDM16,TRUE,NM_022114.4(PRDM16):c.2537G>A (p.Arg846Gln),Left ventricular noncompaction 8,1
@@ -4982,7 +4982,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 1-77936022-G-A,NEXN,FALSE,NM_144573.4(NEXN):c.1451G>A (p.Arg484Gln),Hypertrophic cardiomyopathy 20;Dilated cardiomyopathy 1CC|Cardiovascular phenotype|NEXN-related disorder,2
 1-77936028-C-G,NEXN,FALSE,NM_144573.4(NEXN):c.1457C>G (p.Ala486Gly),not specified|Dilated cardiomyopathy 1CC;Hypertrophic cardiomyopathy 20|not provided|Cardiovascular phenotype,2
 1-77936040-A-G,NEXN,FALSE,NM_144573.4(NEXN):c.1469A>G (p.His490Arg),not provided|Cardiovascular phenotype,2
-1-77936044-G-A,NEXN,FALSE,NM_144573.4(NEXN):c.1473G>A (p.Glu491=),Cardiovascular phenotype,1
+1-77936044-G-A,NEXN,TRUE,NM_144573.4(NEXN):c.1473G>A (p.Glu491=),Cardiovascular phenotype,1
 1-77936045-G-T,NEXN,FALSE,NM_144573.4(NEXN):c.1473+1G>T,Dilated cardiomyopathy 1CC;Hypertrophic cardiomyopathy 20|not provided,2
 1-77936049-A-G,NEXN,FALSE,NM_144573.4(NEXN):c.1473+5A>G,Cardiomyopathy,1
 1-77942025-AGAT-A,NEXN,FALSE,NM_144573.4(NEXN):c.1478ATG[1] (p.Asp494del),not provided|Cardiovascular phenotype,2
@@ -6162,7 +6162,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 10-74072853-G-A,VCL,FALSE,NM_014000.3(VCL):c.622+1G>A,Dilated cardiomyopathy 1W,1
 10-74072856-C-A,VCL,FALSE,NM_014000.3(VCL):c.622+4C>A,Dilated cardiomyopathy 1W|Cardiovascular phenotype,2
 10-74074745-A-G,VCL,FALSE,NM_014000.3(VCL):c.625A>G (p.Met209Val),Dilated cardiomyopathy 1W|Hypertrophic cardiomyopathy 15;Dilated cardiomyopathy 1W|not provided|Cardiovascular phenotype,2
-10-74074745-A-T,VCL,FALSE,NM_014000.3(VCL):c.625A>T (p.Met209Leu),Dilated cardiomyopathy 1W|Hypertrophic cardiomyopathy 15|Cardiomyopathy|not specified|not provided,2
+10-74074745-A-T,VCL,TRUE,NM_014000.3(VCL):c.625A>T (p.Met209Leu),Dilated cardiomyopathy 1W|Hypertrophic cardiomyopathy 15|Cardiomyopathy|not specified|not provided,2
 10-74074746-T-A,VCL,FALSE,NM_014000.3(VCL):c.626T>A (p.Met209Lys),Dilated cardiomyopathy 1W|Cardiomyopathy,2
 10-74074766-A-G,VCL,FALSE,NM_014000.3(VCL):c.646A>G (p.Lys216Glu),Dilated cardiomyopathy 1W|not provided,2
 10-74074788-T-C,VCL,FALSE,NM_014000.3(VCL):c.668T>C (p.Ile223Thr),Dilated cardiomyopathy 1W|not provided|Cardiovascular phenotype,2
@@ -6656,9 +6656,9 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-19186234-C-G,CSRP3,FALSE,NM_003476.5(CSRP3):c.396G>C (p.Lys132Asn),Dilated cardiomyopathy 1M;Hypertrophic cardiomyopathy 12,1
 11-19186244-G-A,CSRP3,FALSE,NM_003476.5(CSRP3):c.386C>T (p.Ala129Val),Cardiovascular phenotype,1
 11-19186244-G-C,CSRP3,FALSE,NM_003476.5(CSRP3):c.386C>G (p.Ala129Gly),Hypertrophic cardiomyopathy 12;Dilated cardiomyopathy 1M,1
-11-19186251-C-T,CSRP3,FALSE,NM_003476.5(CSRP3):c.379G>A (p.Val127Ile),not specified|Hypertrophic cardiomyopathy 12;Dilated cardiomyopathy 1M|not provided|Cardiovascular phenotype,2
+11-19186251-C-T,CSRP3,TRUE,NM_003476.5(CSRP3):c.379G>A (p.Val127Ile),not specified|Hypertrophic cardiomyopathy 12;Dilated cardiomyopathy 1M|not provided|Cardiovascular phenotype,2
 11-19186253-G-A,CSRP3,FALSE,NM_003476.5(CSRP3):c.377C>T (p.Ser126Leu),Dilated cardiomyopathy 1M;Hypertrophic cardiomyopathy 12,1
-11-19186263-A-G,CSRP3,FALSE,NM_003476.5(CSRP3):c.367T>C (p.Cys123Arg),Dilated cardiomyopathy 1M;Hypertrophic cardiomyopathy 12|Cardiovascular phenotype|CSRP3-related disorder,2
+11-19186263-A-G,CSRP3,TRUE,NM_003476.5(CSRP3):c.367T>C (p.Cys123Arg),Dilated cardiomyopathy 1M;Hypertrophic cardiomyopathy 12|Cardiovascular phenotype|CSRP3-related disorder,2
 11-19186271-C-A,CSRP3,FALSE,NM_003476.5(CSRP3):c.359G>T (p.Cys120Phe),Dilated cardiomyopathy 1M;Hypertrophic cardiomyopathy 12,1
 11-19186271-C-T,CSRP3,FALSE,NM_003476.5(CSRP3):c.359G>A (p.Cys120Tyr),not provided|Cardiovascular phenotype,2
 11-19186276-C-G,CSRP3,FALSE,NM_003476.5(CSRP3):c.354G>C (p.Glu118Asp),not specified|Hypertrophic cardiomyopathy 12;Dilated cardiomyopathy 1M|Cardiovascular phenotype,2
@@ -6841,7 +6841,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47332642-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3551C>T (p.Thr1184Ile),Cardiovascular phenotype,1
 11-47332645-A-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3548T>G (p.Phe1183Cys),Hypertrophic cardiomyopathy|Cardiomyopathy|not provided|Hypertrophic cardiomyopathy 4,2
 11-47332649-T-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3544A>G (p.Ser1182Gly),Hypertrophic cardiomyopathy,1
-11-47332652-G-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3541C>G (p.Pro1181Ala),not provided,1
+11-47332652-G-C,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.3541C>G (p.Pro1181Ala),not provided,1
 11-47332661-A-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3532T>C (p.Ser1178Pro),Hypertrophic cardiomyopathy,1
 11-47332667-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3526G>A (p.Asp1176Asn),Hypertrophic cardiomyopathy,1
 11-47332675-T-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3518A>G (p.Lys1173Arg),Cardiomyopathy|Cardiovascular phenotype|Hypertrophic cardiomyopathy,2
@@ -6864,7 +6864,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47332847-T-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3457A>T (p.Thr1153Ser),Hypertrophic cardiomyopathy|Cardiovascular phenotype,2
 11-47332847-T-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3457A>G (p.Thr1153Ala),Cardiomyopathy,1
 11-47332849-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3455C>T (p.Ala1152Val),Hypertrophic cardiomyopathy,1
-11-47332852-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3452C>T (p.Ala1151Val),Hypertrophic cardiomyopathy|Cardiomyopathy|Cardiovascular phenotype|Hypertrophic cardiomyopathy 4;Left ventricular noncompaction 10|Hypertrophic cardiomyopathy 4,2
+11-47332852-G-A,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.3452C>T (p.Ala1151Val),Hypertrophic cardiomyopathy|Cardiomyopathy|Cardiovascular phenotype|Hypertrophic cardiomyopathy 4;Left ventricular noncompaction 10|Hypertrophic cardiomyopathy 4,2
 11-47332855-C-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3449G>C (p.Arg1150Thr),Hypertrophic cardiomyopathy,1
 11-47332855-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3449G>A (p.Arg1150Lys),Hypertrophic cardiomyopathy,1
 11-47332859-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3445G>A (p.Asp1149Asn),Cardiomyopathy|Hypertrophic cardiomyopathy,2
@@ -6933,7 +6933,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47333277-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3247G>A (p.Ala1083Thr),Hypertrophic cardiomyopathy|not provided,2
 11-47333297-T-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3227A>G (p.Asp1076Gly),not provided|Hypertrophic cardiomyopathy,2
 11-47333304-C-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3220G>T (p.Val1074Leu),Hypertrophic cardiomyopathy,1
-11-47333306-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3218G>A (p.Arg1073Gln),Cardiovascular phenotype|Hypertrophic cardiomyopathy|Cardiomyopathy,2
+11-47333306-C-T,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.3218G>A (p.Arg1073Gln),Cardiovascular phenotype|Hypertrophic cardiomyopathy|Cardiomyopathy,2
 11-47333307-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3217C>T (p.Arg1073Trp),Hypertrophic cardiomyopathy|Cardiomyopathy|Cardiovascular phenotype|Left ventricular noncompaction 10|Hypertrophic cardiomyopathy 4|not provided|not specified|MYBPC3-related disorder,2
 11-47333312-T-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3212A>T (p.Asp1071Val),Cardiomyopathy|Hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy 4|Cardiovascular phenotype,2
 11-47333312-T-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3212A>C (p.Asp1071Ala),Hypertrophic cardiomyopathy,1
@@ -6956,7 +6956,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47333585-G-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3162C>A (p.Asp1054Glu),Cardiovascular phenotype,1
 11-47333592-A-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3155T>C (p.Met1052Thr),Cardiovascular phenotype|Hypertrophic cardiomyopathy|not provided,2
 11-47333595-T-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3152A>G (p.Asn1051Ser),Hypertrophic cardiomyopathy,2
-11-47333604-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3143G>A (p.Arg1048His),Cardiomyopathy|Concentric hypertrophic cardiomyopathy;Left ventricular noncompaction cardiomyopathy|Hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy 4;Left ventricular noncompaction 10|not provided,2
+11-47333604-C-T,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.3143G>A (p.Arg1048His),Cardiomyopathy|Concentric hypertrophic cardiomyopathy;Left ventricular noncompaction cardiomyopathy|Hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy 4;Left ventricular noncompaction 10|not provided,2
 11-47333605-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3142C>T (p.Arg1048Cys),Cardiovascular phenotype|Hypertrophic cardiomyopathy|Cardiomyopathy,2
 11-47333605-G-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3142C>A (p.Arg1048Ser),not provided|Hypertrophic cardiomyopathy|Cardiomyopathy|not specified|Cardiovascular phenotype,2
 11-47333608-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.3139G>A (p.Val1047Met),Cardiovascular phenotype,1
@@ -7005,7 +7005,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47333961-C-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2955G>T (p.Lys985Asn),Hypertrophic cardiomyopathy,1
 11-47333969-T-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2947A>G (p.Ile983Val),MYBPC3-related disorder|Cardiomyopathy,1
 11-47333975-G-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2941C>G (p.Gln981Glu),Hypertrophic cardiomyopathy,2
-11-47333977-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2939G>A (p.Arg980His),not specified|Hypertrophic cardiomyopathy|Cardiomyopathy|Hypertrophic cardiomyopathy 4;Left ventricular noncompaction 10|MYBPC3-related disorder|Cardiovascular phenotype,2
+11-47333977-C-T,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.2939G>A (p.Arg980His),not specified|Hypertrophic cardiomyopathy|Cardiomyopathy|Hypertrophic cardiomyopathy 4;Left ventricular noncompaction 10|MYBPC3-related disorder|Cardiovascular phenotype,2
 11-47333978-G-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2938C>G (p.Arg980Gly),Hypertrophic cardiomyopathy|Cardiomyopathy|Cardiovascular phenotype,2
 11-47333980-A-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2936T>C (p.Leu979Pro),Hypertrophic cardiomyopathy,1
 11-47333984-G-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2932C>G (p.His978Asp),Cardiomyopathy,1
@@ -7033,7 +7033,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47335111-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2836G>A (p.Ala946Thr),Hypertrophic cardiomyopathy,2
 11-47335113-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2834G>A (p.Arg945Gln),Cardiomyopathy|Cardiovascular phenotype|Hypertrophic cardiomyopathy,2
 11-47335114-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2833C>T (p.Arg945Trp),not specified|Cardiomyopathy|Hypertrophic cardiomyopathy|not provided|Hypertrophic cardiomyopathy 4|Cardiovascular phenotype,2
-11-47335119-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2828G>A (p.Arg943Gln),not specified|Cardiomyopathy|Hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy 4;Left ventricular noncompaction 10|Cardiovascular phenotype|not provided,2
+11-47335119-C-T,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.2828G>A (p.Arg943Gln),not specified|Cardiomyopathy|Hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy 4;Left ventricular noncompaction 10|Cardiovascular phenotype|not provided,2
 11-47335121-G-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2826C>G (p.Phe942Leu),Cardiovascular phenotype|Cardiomyopathy,2
 11-47335131-C-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2816G>C (p.Arg939Pro),Hypertrophic cardiomyopathy|Cardiomyopathy|Hypertrophic cardiomyopathy 4;Left ventricular noncompaction 10,2
 11-47335131-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2816G>A (p.Arg939Gln),Hypertrophic cardiomyopathy|Cardiovascular phenotype|Cardiomyopathy|not provided,2
@@ -7115,7 +7115,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47337425-C-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2568G>T (p.Arg856Ser),Hypertrophic cardiomyopathy|Cardiomyopathy,2
 11-47337427-T-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2566A>G (p.Arg856Gly),Cardiovascular phenotype,1
 11-47337429-G-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2564C>A (p.Ser855Tyr),Hypertrophic cardiomyopathy,1
-11-47337431-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2562G>A (p.Met854Ile),not provided|Hypertrophic cardiomyopathy|Cardiomyopathy|Cardiovascular phenotype|MYBPC3-related disorder,2
+11-47337431-C-T,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.2562G>A (p.Met854Ile),not provided|Hypertrophic cardiomyopathy|Cardiomyopathy|Cardiovascular phenotype|MYBPC3-related disorder,2
 11-47337433-T-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2560A>T (p.Met854Leu),Cardiomyopathy|Hypertrophic cardiomyopathy|Cardiovascular phenotype,2
 11-47337433-T-C,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.2560A>G (p.Met854Val),not specified|Primary familial hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy|not provided|Cardiovascular phenotype|Hypertrophic cardiomyopathy 4;Left ventricular noncompaction 10|Cardiomyopathy,2
 11-47337434-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2559C>T (p.Gly853=),Hypertrophic cardiomyopathy,1
@@ -7159,7 +7159,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47337537-A-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2456T>C (p.Met819Thr),not specified|Cardiomyopathy|Hypertrophic cardiomyopathy,2
 11-47337543-C-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2450G>T (p.Arg817Leu),not provided|Cardiomyopathy|Hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy 4,2
 11-47337552-T-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2441A>G (p.Lys814Arg),Hypertrophic cardiomyopathy|Cardiomyopathy|Hypertrophic cardiomyopathy 4,2
-11-47337554-C-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2439G>C (p.Lys813Asn),not specified|not provided,2
+11-47337554-C-G,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.2439G>C (p.Lys813Asn),not specified|not provided,2
 11-47337558-T-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2435A>G (p.Lys812Arg),Hypertrophic cardiomyopathy|Cardiomyopathy|not provided,2
 11-47337559-T-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2434A>G (p.Lys812Glu),Cardiovascular phenotype,1
 11-47337565-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2428C>T (p.Arg810Cys),Hypertrophic cardiomyopathy|not provided|Cardiomyopathy,2
@@ -7211,7 +7211,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47338538-G-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2290C>G (p.Leu764Val),Cardiomyopathy,1
 11-47338540-T-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2288A>G (p.Asn763Ser),not provided|Hypertrophic cardiomyopathy,2
 11-47338544-C-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2284G>C (p.Val762Leu),Hypertrophic cardiomyopathy,1
-11-47338550-C-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2278G>C (p.Asp760His),Hypertrophic cardiomyopathy,1
+11-47338550-C-G,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.2278G>C (p.Asp760His),Hypertrophic cardiomyopathy,1
 11-47338551-C-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2277G>C (p.Glu759Asp),Hypertrophic cardiomyopathy|Cardiovascular phenotype,2
 11-47338553-C-T,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.2275G>A (p.Glu759Lys),Hypertrophic cardiomyopathy|not provided|Cardiomyopathy|Cardiovascular phenotype|not specified|MYBPC3-related disorder,2
 11-47338559-C-T,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.2269G>A (p.Val757Met),Primary familial hypertrophic cardiomyopathy|not specified|Hypertrophic cardiomyopathy|not provided|Cardiomyopathy|Left ventricular noncompaction 10;Hypertrophic cardiomyopathy 4|Cardiovascular phenotype,2
@@ -7229,7 +7229,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47338620-G-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2208C>A (p.Phe736Leu),Hypertrophic cardiomyopathy,1
 11-47338628-T-C,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.2200A>G (p.Ser734Gly),Hypertrophic cardiomyopathy|Cardiomyopathy,2
 11-47338630-C-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2198G>T (p.Arg733Leu),Cardiomyopathy|Hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy 4;Left ventricular noncompaction 10|not provided|Cardiovascular phenotype,2
-11-47338630-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2198G>A (p.Arg733His),not provided|Hypertrophic cardiomyopathy 4|Cardiomyopathy|Hypertrophic cardiomyopathy|Cardiovascular phenotype|Hypertrophic cardiomyopathy 4;Left ventricular noncompaction 10|MYBPC3-related disorder,2
+11-47338630-C-T,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.2198G>A (p.Arg733His),not provided|Hypertrophic cardiomyopathy 4|Cardiomyopathy|Hypertrophic cardiomyopathy|Cardiovascular phenotype|Hypertrophic cardiomyopathy 4;Left ventricular noncompaction 10|MYBPC3-related disorder,2
 11-47338631-G-A,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.2197C>T (p.Arg733Cys),Hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy 4;Left ventricular noncompaction 10|not provided|Cardiovascular phenotype|Hypertrophic cardiomyopathy 4|MYBPC3-related disorder|Cardiomyopathy,2
 11-47338639-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2189C>T (p.Thr730Ile),Hypertrophic cardiomyopathy,1
 11-47338640-T-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2188A>C (p.Thr730Pro),Cardiovascular phenotype|Hypertrophic cardiomyopathy,2
@@ -7239,7 +7239,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47338654-A-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2174T>C (p.Val725Ala),Hypertrophic cardiomyopathy,1
 11-47338657-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2171G>A (p.Arg724Gln),Cardiomyopathy|Hypertrophic cardiomyopathy|MYBPC3-related disorder|Cardiovascular phenotype,2
 11-47338658-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2170C>T (p.Arg724Trp),not specified|Hypertrophic cardiomyopathy|Cardiomyopathy|not provided|Cardiovascular phenotype,2
-11-47338664-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2164G>A (p.Glu722Lys),not provided|Cardiomyopathy|Hypertrophic cardiomyopathy|Cardiovascular phenotype|MYBPC3-related disorder,2
+11-47338664-C-T,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.2164G>A (p.Glu722Lys),not provided|Cardiomyopathy|Hypertrophic cardiomyopathy|Cardiovascular phenotype|MYBPC3-related disorder,2
 11-47338666-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2162C>T (p.Thr721Ile),Hypertrophic cardiomyopathy|See cases|not provided|Cardiomyopathy,2
 11-47338673-A-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2155T>C (p.Cys719Arg),not provided|Hypertrophic cardiomyopathy,2
 11-47338682-G-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2149-3C>A,Cardiovascular phenotype|Hypertrophic cardiomyopathy,2
@@ -7249,7 +7249,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47339340-C-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2132G>T (p.Trp711Leu),Cardiovascular phenotype,1
 11-47339346-T-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2126A>T (p.Asp709Val),Cardiomyopathy|Hypertrophic cardiomyopathy,2
 11-47339347-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2125G>A (p.Asp709Asn),Cardiovascular phenotype|Primary familial hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy,2
-11-47339353-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2119G>A (p.Asp707Asn),Cardiomyopathy,1
+11-47339353-C-T,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.2119G>A (p.Asp707Asn),Cardiomyopathy,1
 11-47339355-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2117G>A (p.Gly706Asp),Hypertrophic cardiomyopathy|Cardiomyopathy,2
 11-47339359-T-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2113A>G (p.Thr705Ala),Hypertrophic cardiomyopathy|Cardiomyopathy,2
 11-47339367-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2105C>T (p.Pro702Leu),Hypertrophic cardiomyopathy,1
@@ -7268,7 +7268,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47339646-A-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2067+5T>G,Cardiomyopathy,1
 11-47339646-A-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2067+5T>C,Cardiovascular phenotype,1
 11-47339651-C-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2067G>T (p.Gln689His),Cardiovascular phenotype|Hypertrophic cardiomyopathy,2
-11-47339655-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2063C>T (p.Thr688Met),Hypertrophic cardiomyopathy|Cardiomyopathy|Left ventricular noncompaction 10;Hypertrophic cardiomyopathy 4|Cardiovascular phenotype|MYBPC3-related disorder,2
+11-47339655-G-A,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.2063C>T (p.Thr688Met),Hypertrophic cardiomyopathy|Cardiomyopathy|Left ventricular noncompaction 10;Hypertrophic cardiomyopathy 4|Cardiovascular phenotype|MYBPC3-related disorder,2
 11-47339655-G-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2063C>A (p.Thr688Lys),not provided|Cardiomyopathy|Cardiovascular phenotype|Hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy 4;Left ventricular noncompaction 10,2
 11-47339662-C-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2056G>T (p.Ala686Ser),Cardiovascular phenotype,1
 11-47339662-C-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.2056G>C (p.Ala686Pro),Hypertrophic cardiomyopathy|Cardiomyopathy|Cardiovascular phenotype|not provided,2
@@ -7299,7 +7299,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47339785-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.1933C>T (p.Pro645Ser),Cardiomyopathy,1
 11-47339789-T-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.1929A>T (p.Glu643Asp),not provided,1
 11-47339793-G-A,MYBPC3,FALSE,NC_000011.10:g.47339793G>A,Cardiomyopathy|Hypertrophic cardiomyopathy,2
-11-47339803-CAATGTAGTTCAGAG-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.1928-27_1928-14del,Hypertrophic cardiomyopathy,1
+11-47339803-CAATGTAGTTCAGAG-C,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.1928-27_1928-14del,Hypertrophic cardiomyopathy,1
 11-47341000-T-G,MYBPC3,FALSE,NC_000011.10:g.47341000T>G,not provided|Cardiomyopathy|Hypertrophic cardiomyopathy|MYBPC3-related disorder|Hypertrophic cardiomyopathy 4|Cardiovascular phenotype,2
 11-47341003-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.1927G>A (p.Glu643Lys),Hypertrophic cardiomyopathy,1
 11-47341008-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.1922G>A (p.Arg641Lys),Cardiomyopathy,1
@@ -7373,7 +7373,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47342586-A-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.1616T>C (p.Ile539Thr),Hypertrophic cardiomyopathy|not provided|Cardiovascular phenotype,2
 11-47342587-T-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.1615A>G (p.Ile539Val),Cardiomyopathy|Cardiovascular phenotype|not provided|Hypertrophic cardiomyopathy,2
 11-47342595-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.1607C>T (p.Ala536Val),not provided,1
-11-47342598-A-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.1604T>C (p.Leu535Pro),not provided|Cardiovascular phenotype|Hypertrophic cardiomyopathy|MYBPC3-related disorder,2
+11-47342598-A-G,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.1604T>C (p.Leu535Pro),not provided|Cardiovascular phenotype|Hypertrophic cardiomyopathy|MYBPC3-related disorder,2
 11-47342601-G-A,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.1601C>T (p.Ala534Val),Cardiomyopathy|Hypertrophic cardiomyopathy|not provided|Cardiovascular phenotype|Left ventricular noncompaction 10;Hypertrophic cardiomyopathy 4|MYBPC3-related disorder,2
 11-47342601-G-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.1601C>G (p.Ala534Gly),Hypertrophic cardiomyopathy,1
 11-47342604-T-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.1598A>T (p.Gln533Leu),not provided,1
@@ -7448,7 +7448,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47343073-GGCT-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.1296_1298del (p.Ala433del),Hypertrophic cardiomyopathy,1
 11-47343074-G-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.1298C>G (p.Ala433Gly),Hypertrophic cardiomyopathy,1
 11-47343075-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.1297G>A (p.Ala433Thr),See cases|Hypertrophic cardiomyopathy,2
-11-47343078-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.1294G>A (p.Ala432Thr),not specified|Hypertrophic cardiomyopathy|Cardiovascular phenotype|Cardiomyopathy|MYBPC3-related disorder|not provided,2
+11-47343078-C-T,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.1294G>A (p.Ala432Thr),not specified|Hypertrophic cardiomyopathy|Cardiovascular phenotype|Cardiomyopathy|MYBPC3-related disorder|not provided,2
 11-47343081-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.1291G>A (p.Asp431Asn),not provided|Cardiomyopathy|Hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy 4|Cardiovascular phenotype|MYBPC3-related disorder,2
 11-47343095-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.1277G>A (p.Cys426Tyr),Hypertrophic cardiomyopathy|Cardiovascular phenotype,2
 11-47343101-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.1271G>A (p.Ser424Asn),Hypertrophic cardiomyopathy,1
@@ -7581,7 +7581,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47347848-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.821+9C>T,Cardiomyopathy,1
 11-47347852-C-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.821+5G>C,Hypertrophic cardiomyopathy,1
 11-47347854-C-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.821+3G>C,not specified|Cardiovascular phenotype|not provided,2
-11-47347854-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.821+3G>A,Hypertrophic cardiomyopathy|not specified,2
+11-47347854-C-T,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.821+3G>A,Hypertrophic cardiomyopathy|not specified,2
 11-47347857-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.821C>T (p.Thr274Met),Hypertrophic cardiomyopathy|Cardiomyopathy|Left ventricular noncompaction 10;Hypertrophic cardiomyopathy 4,2
 11-47347860-C-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.818G>T (p.Arg273Leu),Hypertrophic cardiomyopathy,1
 11-47347860-C-T,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.818G>A (p.Arg273His),Primary familial hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy 1|Hypertrophic cardiomyopathy|not provided|Left ventricular noncompaction 10|Hypertrophic cardiomyopathy 4|Cardiomyopathy|Cardiovascular phenotype|Hypertrophic cardiomyopathy 4;Left ventricular noncompaction 10|MYBPC3-related disorder,2
@@ -7780,7 +7780,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47351381-G-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.150C>A (p.Ser50Arg),Hypertrophic cardiomyopathy|Cardiovascular phenotype|Cardiomyopathy,2
 11-47351382-CTGA-C,MYBPC3,FALSE,NC_000011.10:g.47351385_47351387del,not provided|Hypertrophic cardiomyopathy|Cardiomyopathy,2
 11-47351383-T-G,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.148A>C (p.Ser50Arg),not provided|Hypertrophic cardiomyopathy,2
-11-47351386-T-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.145A>T (p.Ile49Phe),Cardiomyopathy|Hypertrophic cardiomyopathy,2
+11-47351386-T-A,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.145A>T (p.Ile49Phe),Cardiomyopathy|Hypertrophic cardiomyopathy,2
 11-47351386-T-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.145A>G (p.Ile49Val),Cardiovascular phenotype|Hypertrophic cardiomyopathy,2
 11-47351388-T-C,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.143A>G (p.Asp48Gly),Cardiomyopathy,1
 11-47351391-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.140G>A (p.Ser47Asn),Hypertrophic cardiomyopathy|Cardiovascular phenotype,2
@@ -7795,7 +7795,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 11-47351413-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.118G>A (p.Val40Met),Hypertrophic cardiomyopathy|Cardiovascular phenotype|not provided|MYBPC3-related disorder,2
 11-47351419-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.112G>A (p.Val38Met),Hypertrophic cardiomyopathy|not provided|Cardiomyopathy|not specified|Cardiovascular phenotype|MYBPC3-related disorder,2
 11-47351422-C-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.109G>A (p.Gly37Arg),Cardiomyopathy,1
-11-47351424-G-T,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.107C>A (p.Ala36Glu),Cardiomyopathy|Hypertrophic cardiomyopathy|Cardiovascular phenotype,2
+11-47351424-G-T,MYBPC3,TRUE,NM_000256.3(MYBPC3):c.107C>A (p.Ala36Glu),Cardiomyopathy|Hypertrophic cardiomyopathy|Cardiovascular phenotype,2
 11-47351427-C-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.104G>T (p.Arg35Leu),Cardiovascular phenotype,1
 11-47351428-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.103C>T (p.Arg35Trp),Cardiomyopathy|Hypertrophic cardiomyopathy|Cardiovascular phenotype|Hypertrophic cardiomyopathy 4;Left ventricular noncompaction 10|not provided,2
 11-47351433-G-A,MYBPC3,FALSE,NM_000256.3(MYBPC3):c.98C>T (p.Thr33Ile),Hypertrophic cardiomyopathy|Cardiomyopathy,2
@@ -7836,7 +7836,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 12-110911109-G-A,MYL2,TRUE,NM_000432.4(MYL2):c.469C>T (p.His157Tyr),Hypertrophic cardiomyopathy 10|Cardiovascular phenotype|not provided|not specified|Cardiomyopathy,2
 12-110911111-A-G,MYL2,FALSE,NM_000432.4(MYL2):c.467T>C (p.Val156Ala),not provided,1
 12-110911116-G-C,MYL2,FALSE,NM_000432.4(MYL2):c.462C>G (p.Asn154Lys),Hypertrophic cardiomyopathy 10,1
-12-110911119-C-G,MYL2,FALSE,NM_000432.4(MYL2):c.459G>C (p.Lys153Asn),not specified|Hypertrophic cardiomyopathy 10|Cardiomyopathy|not provided|Cardiovascular phenotype|Hypertrophic cardiomyopathy,2
+12-110911119-C-G,MYL2,TRUE,NM_000432.4(MYL2):c.459G>C (p.Lys153Asn),not specified|Hypertrophic cardiomyopathy 10|Cardiomyopathy|not provided|Cardiovascular phenotype|Hypertrophic cardiomyopathy,2
 12-110911121-T-C,MYL2,FALSE,NM_000432.4(MYL2):c.457A>G (p.Lys153Glu),Hypertrophic cardiomyopathy,1
 12-110911124-A-G,MYL2,FALSE,NM_000432.4(MYL2):c.454T>C (p.Tyr152His),not provided,1
 12-110911129-A-G,MYL2,FALSE,NM_000432.4(MYL2):c.449T>C (p.Leu150Ser),Cardiomyopathy,1
@@ -7970,7 +7970,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 12-110920537-A-G,MYL2,FALSE,NM_000432.4(MYL2):c.-8T>C,not specified,1
 12-110920541-C-G,MYL2,FALSE,NM_000432.4(MYL2):c.-12G>C,Hypertrophic cardiomyopathy 10,1
 12-110920591-G-T,MYL2,TRUE,NM_000432.3(MYL2):c.-62C>A,Hypertrophic cardiomyopathy 10,1
-12-110920601-A-G,MYL2,FALSE,NM_000432.3(MYL2):c.-72T>C,Hypertrophic cardiomyopathy 10,1
+12-110920601-A-G,MYL2,TRUE,NM_000432.3(MYL2):c.-72T>C,Hypertrophic cardiomyopathy 10,1
 12-1971106-C-T,CACNA1C,FALSE,NC_000012.12:g.1971106C>T,not provided,1
 12-2053561-C-T,CACNA1C,FALSE,NM_000719.7(CACNA1C):c.-2C>T,Cardiovascular phenotype|not provided,2
 12-2053563-A-C,CACNA1C,FALSE,NM_000719.7(CACNA1C):c.1A>C (p.Met1Leu),Intellectual disability,1
@@ -10451,7 +10451,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 14-90404412-C-T,CALM1,FALSE,NM_006888.6(CALM1):c.319C>T (p.Arg107Cys),not provided,1
 14-90404485-T-C,CALM1,FALSE,NM_006888.6(CALM1):c.392T>C (p.Ile131Thr),Cardiovascular phenotype,1
 14-90404694-G-A,CALM1,FALSE,NM_006888.6(CALM1):c.427G>A (p.Val143Ile),Long QT syndrome 14;Catecholaminergic polymorphic ventricular tachycardia 4,1
-15-34790372-C-T,ACTC1,FALSE,NM_005159.5(ACTC1):c.*40G>A,Hypertrophic cardiomyopathy 11|Dilated cardiomyopathy 1R,1
+15-34790372-C-T,ACTC1,TRUE,NM_005159.5(ACTC1):c.*40G>A,Hypertrophic cardiomyopathy 11|Dilated cardiomyopathy 1R,1
 15-34790373-G-A,ACTC1,FALSE,NM_005159.5(ACTC1):c.*39C>T,Dilated cardiomyopathy 1R|Hypertrophic cardiomyopathy 11|Atrial septal defect 5;Hypertrophic cardiomyopathy 11;Dilated cardiomyopathy 1R,2
 15-34790392-A-T,ACTC1,TRUE,NM_005159.5(ACTC1):c.*20T>A,Hypertrophic cardiomyopathy 11|Dilated cardiomyopathy 1R,1
 15-34790407-G-A,ACTC1,FALSE,NM_005159.5(ACTC1):c.*5C>T,Hypertrophic cardiomyopathy,1
@@ -10897,7 +10897,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 16-46730690-G-T,MYLK3,FALSE,NM_182493.3(MYLK3):c.1471C>A (p.Pro491Thr),not provided|not specified,2
 16-46730699-C-T,MYLK3,FALSE,NM_182493.3(MYLK3):c.1463-1G>A,not provided,1
 16-46732210-A-G,MYLK3,FALSE,NM_182493.3(MYLK3):c.1460T>C (p.Leu487Pro),not provided,1
-16-46732217-C-T,MYLK3,FALSE,NM_182493.3(MYLK3):c.1453G>A (p.Val485Met),not provided|not specified,2
+16-46732217-C-T,MYLK3,TRUE,NM_182493.3(MYLK3):c.1453G>A (p.Val485Met),not provided|not specified,2
 16-46732232-C-T,MYLK3,FALSE,NM_182493.3(MYLK3):c.1438G>A (p.Ala480Thr),not provided|not specified,2
 16-46732235-C-G,MYLK3,FALSE,NM_182493.3(MYLK3):c.1435G>C (p.Gly479Arg),not provided,1
 16-46732241-G-A,MYLK3,FALSE,NM_182493.3(MYLK3):c.1429C>T (p.Pro477Ser),not provided,1
@@ -11135,7 +11135,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 16-46747934-T-G,MYLK3,FALSE,NM_182493.3(MYLK3):c.260A>C (p.Gln87Pro),not provided,1
 16-46747943-A-G,MYLK3,FALSE,NM_182493.3(MYLK3):c.251T>C (p.Ile84Thr),not provided|not specified,2
 16-46747956-C-A,MYLK3,FALSE,NM_182493.3(MYLK3):c.238G>T (p.Gly80Trp),not provided,1
-16-46747965-C-T,MYLK3,FALSE,NM_182493.3(MYLK3):c.229G>A (p.Gly77Arg),not provided|not specified,2
+16-46747965-C-T,MYLK3,TRUE,NM_182493.3(MYLK3):c.229G>A (p.Gly77Arg),not provided|not specified,2
 16-46747965-CGCCCGGGCCCGGT-C,MYLK3,FALSE,NM_182493.3(MYLK3):c.216_228del (p.Pro73fs),not provided,1
 16-46747983-G-A,MYLK3,FALSE,NM_182493.3(MYLK3):c.211C>T (p.Arg71Trp),not provided|not specified,2
 16-46747985-G-T,MYLK3,FALSE,NM_182493.3(MYLK3):c.209C>A (p.Ser70Tyr),not provided,1
@@ -12512,7 +12512,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 18-31591910-CTCA-C,TTR,FALSE,NM_000371.4(TTR):c.11_13del (p.His4del),"Amyloidosis, hereditary systemic 1|Carpal tunnel syndrome 1;Hyperthyroxinemia, dystransthyretinemic;Amyloidosis, hereditary systemic 1|Cardiovascular phenotype",2
 18-31591913-A-T,TTR,FALSE,NM_000371.4(TTR):c.11A>T (p.His4Leu),"Amyloidosis, hereditary systemic 1|Charcot-Marie-Tooth disease|Cardiovascular phenotype",2
 18-31591915-C-G,TTR,FALSE,NM_000371.4(TTR):c.13C>G (p.Arg5Gly),"not provided|Amyloidosis, hereditary systemic 1|Cardiovascular phenotype",2
-18-31591915-C-T,TTR,FALSE,NM_000371.4(TTR):c.13C>T (p.Arg5Cys),"Amyloidosis, hereditary systemic 1|Cardiovascular phenotype|Hyperthyroxinemia, dystransthyretinemic;Carpal tunnel syndrome 1;Amyloidosis, hereditary systemic 1",2
+18-31591915-C-T,TTR,TRUE,NM_000371.4(TTR):c.13C>T (p.Arg5Cys),"Amyloidosis, hereditary systemic 1|Cardiovascular phenotype|Hyperthyroxinemia, dystransthyretinemic;Carpal tunnel syndrome 1;Amyloidosis, hereditary systemic 1",2
 18-31591927-C-T,TTR,FALSE,NM_000371.4(TTR):c.25C>T (p.Leu9Phe),"not provided|Amyloidosis, hereditary systemic 1|Cardiovascular phenotype",2
 18-31591939-G-A,TTR,FALSE,NM_000371.4(TTR):c.37G>A (p.Gly13Arg),"Amyloidosis, hereditary systemic 1|Amyloidosis, hereditary systemic 1;Carpal tunnel syndrome 1;Hyperthyroxinemia, dystransthyretinemic|Cardiovascular phenotype",2
 18-31591952-T-C,TTR,FALSE,NM_000371.4(TTR):c.50T>C (p.Val17Ala),Cardiovascular phenotype|not provided,2
@@ -12558,7 +12558,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 18-31598570-G-A,TTR,FALSE,NM_000371.4(TTR):c.339G>A (p.Val113=),"Amyloidosis, hereditary systemic 1",1
 18-31598578-C-G,TTR,FALSE,NM_000371.4(TTR):c.347C>G (p.Thr116Arg),"Amyloidosis, hereditary systemic 1|Cardiovascular phenotype",2
 18-31598587-A-C,TTR,FALSE,NM_000371.4(TTR):c.356A>C (p.Asp119Ala),Cardiomyopathy,1
-18-31598592-G-A,TTR,FALSE,NM_000371.4(TTR):c.361G>A (p.Gly121Ser),"Amyloidosis, hereditary systemic 1|Cardiovascular phenotype|Amyloidosis, hereditary systemic 1;Carpal tunnel syndrome 1;Hyperthyroxinemia, dystransthyretinemic|not specified",2
+18-31598592-G-A,TTR,TRUE,NM_000371.4(TTR):c.361G>A (p.Gly121Ser),"Amyloidosis, hereditary systemic 1|Cardiovascular phenotype|Amyloidosis, hereditary systemic 1;Carpal tunnel syndrome 1;Hyperthyroxinemia, dystransthyretinemic|not specified",2
 18-31598592-G-C,TTR,FALSE,NM_000371.4(TTR):c.361G>C (p.Gly121Arg),"Cardiovascular phenotype|Amyloidosis, hereditary systemic 1|not provided",2
 18-31598598-C-G,TTR,FALSE,NM_000371.4(TTR):c.367C>G (p.Arg123Gly),"Cardiovascular phenotype|Amyloidosis, hereditary systemic 1",2
 18-31598598-C-T,TTR,FALSE,NM_000371.4(TTR):c.367C>T (p.Arg123Cys),"Cardiomyopathy|Amyloidosis, hereditary systemic 1",2
@@ -12601,7 +12601,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 18-36576455-G-C,FHOD3,TRUE,NM_001281740.3(FHOD3):c.516G>C (p.Leu172Phe),Cardiovascular phenotype,1
 18-36576485-G-T,FHOD3,FALSE,NM_001281740.3(FHOD3):c.546G>T (p.Met182Ile),Inborn genetic diseases,1
 18-36576502-G-T,FHOD3,FALSE,NM_001281740.3(FHOD3):c.563G>T (p.Arg188Leu),Inborn genetic diseases,1
-18-36576505-A-G,FHOD3,FALSE,NM_001281740.3(FHOD3):c.566A>G (p.Asn189Ser),not provided,1
+18-36576505-A-G,FHOD3,TRUE,NM_001281740.3(FHOD3):c.566A>G (p.Asn189Ser),not provided,1
 18-36576508-A-G,FHOD3,FALSE,NM_001281740.3(FHOD3):c.569A>G (p.Glu190Gly),not provided,1
 18-36594791-G-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.611G>A (p.Arg204His),not provided,1
 18-36594874-G-A,FHOD3,TRUE,NM_001281740.3(FHOD3):c.694G>A (p.Val232Ile),FHOD3-related disorder,1
@@ -12637,7 +12637,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 18-36625601-G-T,FHOD3,FALSE,NM_001281740.3(FHOD3):c.1048G>T (p.Gly350Cys),Inborn genetic diseases,1
 18-36625604-G-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.1051G>A (p.Gly351Arg),Cardiovascular phenotype,1
 18-36625616-C-T,FHOD3,FALSE,NM_001281740.3(FHOD3):c.1063C>T (p.Arg355Trp),Cardiovascular phenotype,1
-18-36625620-G-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.1067G>A (p.Gly356Asp),Inborn genetic diseases,1
+18-36625620-G-A,FHOD3,TRUE,NM_001281740.3(FHOD3):c.1067G>A (p.Gly356Asp),Inborn genetic diseases,1
 18-36625628-C-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.1075C>A (p.Arg359Ser),not provided,1
 18-36625641-G-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.1088G>A (p.Arg363His),Cardiovascular phenotype|FHOD3-related disorder,2
 18-36625650-C-T,FHOD3,TRUE,NM_001281740.3(FHOD3):c.1097C>T (p.Ser366Leu),"Cardiomyopathy, familial hypertrophic, 28|FHOD3-related disorder",2
@@ -12717,7 +12717,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 18-36717907-T-C,FHOD3,FALSE,NM_001281740.3(FHOD3):c.2609T>C (p.Met870Thr),Inborn genetic diseases,1
 18-36717915-A-T,FHOD3,FALSE,NM_001281740.3(FHOD3):c.2617A>T (p.Met873Leu),Inborn genetic diseases,1
 18-36717927-C-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.2629C>A (p.His877Asn),Inborn genetic diseases,1
-18-36717951-G-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.2653G>A (p.Glu885Lys),Inborn genetic diseases,1
+18-36717951-G-A,FHOD3,TRUE,NM_001281740.3(FHOD3):c.2653G>A (p.Glu885Lys),Inborn genetic diseases,1
 18-36717960-G-C,FHOD3,FALSE,NM_001281740.3(FHOD3):c.2662G>C (p.Gly888Arg),not provided,1
 18-36718006-C-T,FHOD3,FALSE,NM_001281740.3(FHOD3):c.2708C>T (p.Ala903Val),Inborn genetic diseases,1
 18-36718030-C-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.2732C>A (p.Thr911Asn),not provided,1
@@ -12725,8 +12725,8 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 18-36718042-A-G,FHOD3,FALSE,NM_001281740.3(FHOD3):c.2744A>G (p.Asn915Ser),Inborn genetic diseases|FHOD3-related disorder,2
 18-36718047-C-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.2749C>A (p.Gln917Lys),Inborn genetic diseases,1
 18-36718086-T-C,FHOD3,FALSE,NM_001281740.3(FHOD3):c.2788T>C (p.Cys930Arg),Inborn genetic diseases,1
-18-36718098-C-G,FHOD3,FALSE,NM_001281740.3(FHOD3):c.2800C>G (p.Arg934Gly),FHOD3-related disorder|Inborn genetic diseases|not provided,2
-18-36718099-G-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.2801G>A (p.Arg934Gln),Inborn genetic diseases,1
+18-36718098-C-G,FHOD3,TRUE,NM_001281740.3(FHOD3):c.2800C>G (p.Arg934Gly),FHOD3-related disorder|Inborn genetic diseases|not provided,2
+18-36718099-G-A,FHOD3,TRUE,NM_001281740.3(FHOD3):c.2801G>A (p.Arg934Gln),Inborn genetic diseases,1
 18-36718135-G-C,FHOD3,FALSE,NM_001281740.3(FHOD3):c.2837G>C (p.Ser946Thr),Inborn genetic diseases,1
 18-36718138-G-A,FHOD3,TRUE,NM_001281740.3(FHOD3):c.2840G>A (p.Gly947Glu),FHOD3-related disorder,1
 18-36718143-C-G,FHOD3,TRUE,NM_001281740.3(FHOD3):c.2845C>G (p.Leu949Val),Inborn genetic diseases,1
@@ -12748,7 +12748,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 18-36718457-A-C,FHOD3,FALSE,NM_001281740.3(FHOD3):c.3159A>C (p.Leu1053Phe),not provided,1
 18-36718461-G-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.3163G>A (p.Val1055Ile),Inborn genetic diseases,1
 18-36718470-C-T,FHOD3,FALSE,NM_001281740.3(FHOD3):c.3172C>T (p.Pro1058Ser),Inborn genetic diseases,1
-18-36718485-G-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.3187G>A (p.Ala1063Thr),not provided|Cardiovascular phenotype,2
+18-36718485-G-A,FHOD3,TRUE,NM_001281740.3(FHOD3):c.3187G>A (p.Ala1063Thr),not provided|Cardiovascular phenotype,2
 18-36718486-C-T,FHOD3,FALSE,NM_001281740.3(FHOD3):c.3188C>T (p.Ala1063Val),Inborn genetic diseases|not provided,2
 18-36718491-C-G,FHOD3,TRUE,NM_001281740.3(FHOD3):c.3193C>G (p.Gln1065Glu),Inborn genetic diseases|FHOD3-related disorder,2
 18-36718500-G-C,FHOD3,FALSE,NM_001281740.3(FHOD3):c.3202G>C (p.Gly1068Arg),Inborn genetic diseases,1
@@ -12769,7 +12769,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 18-36730760-A-G,FHOD3,FALSE,NM_001281740.3(FHOD3):c.3532A>G (p.Ile1178Val),not provided,1
 18-36730799-A-G,FHOD3,TRUE,NM_001281740.3(FHOD3):c.3571A>G (p.Ile1191Val),Inborn genetic diseases,1
 18-36740666-C-T,FHOD3,FALSE,NM_001281740.3(FHOD3):c.3587C>T (p.Thr1196Met),Inborn genetic diseases,1
-18-36740716-G-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.3637G>A (p.Ala1213Thr),Cardiovascular phenotype|FHOD3-related disorder,1
+18-36740716-G-A,FHOD3,TRUE,NM_001281740.3(FHOD3):c.3637G>A (p.Ala1213Thr),Cardiovascular phenotype|FHOD3-related disorder,1
 18-36740732-C-T,FHOD3,FALSE,NM_001281740.3(FHOD3):c.3653C>T (p.Pro1218Leu),Inborn genetic diseases,1
 18-36740779-G-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.3700G>A (p.Glu1234Lys),Inborn genetic diseases,1
 18-36740791-C-T,FHOD3,FALSE,NM_001281740.3(FHOD3):c.3712C>T (p.Arg1238Ter),not provided,1
@@ -12783,7 +12783,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 18-36742835-G-T,FHOD3,TRUE,NM_001281740.3(FHOD3):c.3858G>T (p.Gly1286=),FHOD3-related disorder,1
 18-36744059-G-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.3907G>A (p.Glu1303Lys),Inborn genetic diseases|FHOD3-related disorder,2
 18-36744065-G-T,FHOD3,FALSE,NM_001281740.3(FHOD3):c.3913G>T (p.Val1305Phe),FHOD3-related disorder,1
-18-36744093-A-G,FHOD3,FALSE,NM_001281740.3(FHOD3):c.3941A>G (p.Lys1314Arg),Inborn genetic diseases,1
+18-36744093-A-G,FHOD3,TRUE,NM_001281740.3(FHOD3):c.3941A>G (p.Lys1314Arg),Inborn genetic diseases,1
 18-36744152-G-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.4000G>A (p.Asp1334Asn),Inborn genetic diseases,1
 18-36744162-C-T,FHOD3,FALSE,NM_001281740.3(FHOD3):c.4010C>T (p.Ser1337Leu),Inborn genetic diseases|FHOD3-related disorder,2
 18-36744170-G-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.4018G>A (p.Gly1340Arg),Inborn genetic diseases|FHOD3-related disorder,2
@@ -12795,7 +12795,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 18-36747060-G-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.4157G>A (p.Arg1386Gln),FHOD3-related disorder,1
 18-36747092-C-T,FHOD3,FALSE,NM_001281740.3(FHOD3):c.4189C>T (p.Arg1397Ter),not provided,1
 18-36747093-G-T,FHOD3,TRUE,NM_001281740.3(FHOD3):c.4190G>T (p.Arg1397Leu),Inborn genetic diseases,1
-18-36755154-C-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.4268C>A (p.Pro1423His),Inborn genetic diseases,1
+18-36755154-C-A,FHOD3,TRUE,NM_001281740.3(FHOD3):c.4268C>A (p.Pro1423His),Inborn genetic diseases,1
 18-36755162-A-G,FHOD3,FALSE,NM_001281740.3(FHOD3):c.4276A>G (p.Ile1426Val),Colon adenocarcinoma|not provided,1
 18-36755166-G-A,FHOD3,FALSE,NM_001281740.3(FHOD3):c.4280G>A (p.Arg1427Gln),not provided,1
 18-36755177-A-G,FHOD3,FALSE,NM_001281740.3(FHOD3):c.4291A>G (p.Ile1431Val),Inborn genetic diseases,1
@@ -13558,7 +13558,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178533021-CCTT-C,TTN,FALSE,NM_001267550.2(TTN):c.103588AAG[1] (p.Lys34531del),Cardiovascular phenotype,1
 2-178533024-T-C,TTN,FALSE,NM_001267550.2(TTN):c.103591A>G (p.Lys34531Glu),Cardiovascular phenotype|not provided|TTN-related disorder,2
 2-178533029-T-C,TTN,FALSE,NM_001267550.2(TTN):c.103586A>G (p.Glu34529Gly),Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J,1
-2-178533032-T-C,TTN,FALSE,NM_001267550.2(TTN):c.103583A>G (p.Glu34528Gly),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G|not provided,2
+2-178533032-T-C,TTN,TRUE,NM_001267550.2(TTN):c.103583A>G (p.Glu34528Gly),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G|not provided,2
 2-178533033-C-T,TTN,FALSE,NM_001267550.2(TTN):c.103582G>A (p.Glu34528Lys),Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J,1
 2-178533051-C-T,TTN,FALSE,NM_001267550.2(TTN):c.103564G>A (p.Glu34522Lys),Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J,1
 2-178533066-T-G,TTN,FALSE,NM_001267550.2(TTN):c.103549A>C (p.Lys34517Gln),Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J,1
@@ -14058,7 +14058,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178537543-C-T,TTN,FALSE,NM_001267550.2(TTN):c.99664G>A (p.Gly33222Ser),not provided|not specified|TTN-related disorder,2
 2-178537545-A-G,TTN,FALSE,NM_001267550.2(TTN):c.99662T>C (p.Ile33221Thr),not provided,1
 2-178537549-A-G,TTN,FALSE,NM_001267550.2(TTN):c.99658T>C (p.Tyr33220His),not specified,1
-2-178537551-A-G,TTN,FALSE,NM_001267550.2(TTN):c.99656T>C (p.Met33219Thr),not provided,1
+2-178537551-A-G,TTN,TRUE,NM_001267550.2(TTN):c.99656T>C (p.Met33219Thr),not provided,1
 2-178537576-C-T,TTN,FALSE,NM_001267550.2(TTN):c.99631G>A (p.Gly33211Ser),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G,1
 2-178537579-C-T,TTN,FALSE,NM_001267550.2(TTN):c.99628G>A (p.Val33210Met),not provided,1
 2-178537602-A-G,TTN,FALSE,NM_001267550.2(TTN):c.99605T>C (p.Leu33202Pro),not provided,2
@@ -14279,7 +14279,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178542907-A-G,TTN,FALSE,NM_001267550.2(TTN):c.96947T>C (p.Ile32316Thr),not provided,2
 2-178542920-G-A,TTN,FALSE,NM_001267550.2(TTN):c.96934C>T (p.Pro32312Ser),not provided|6 conditions|Cardiovascular phenotype,2
 2-178542923-T-C,TTN,FALSE,NM_001267550.2(TTN):c.96931A>G (p.Met32311Val),"not specified|Autosomal recessive limb-girdle muscular dystrophy type 2J|Tibial muscular dystrophy|Early-onset myopathy with fatal cardiomyopathy|Myopathy, myofibrillar, 9, with early respiratory failure|Dilated cardiomyopathy 1G|TTN-related disorder",2
-2-178542926-T-G,TTN,FALSE,NM_001267550.2(TTN):c.96928A>C (p.Thr32310Pro),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G|not provided|Cardiovascular phenotype|6 conditions|TTN-related disorder,2
+2-178542926-T-G,TTN,TRUE,NM_001267550.2(TTN):c.96928A>C (p.Thr32310Pro),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G|not provided|Cardiovascular phenotype|6 conditions|TTN-related disorder,2
 2-178542934-T-C,TTN,FALSE,NM_001267550.2(TTN):c.96920A>G (p.Asp32307Gly),not provided,1
 2-178542944-G-A,TTN,FALSE,NM_001267550.2(TTN):c.96910C>T (p.Pro32304Ser),TTN-related disorder,1
 2-178543069-C-T,TTN,FALSE,NM_001267550.2(TTN):c.96904G>A (p.Val32302Met),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G|Dilated cardiomyopathy 1A,2
@@ -15366,7 +15366,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178563634-C-T,TTN,FALSE,NM_001267550.2(TTN):c.82498G>A (p.Glu27500Lys),not provided,2
 2-178563640-C-T,TTN,FALSE,NM_001267550.2(TTN):c.82492G>A (p.Gly27498Ser),not specified,1
 2-178563658-G-A,TTN,FALSE,NM_001267550.2(TTN):c.82474C>T (p.Arg27492Cys),Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J|Cardiovascular phenotype|not provided|TTN-related disorder,2
-2-178563675-A-G,TTN,FALSE,NM_001267550.2(TTN):c.82457T>C (p.Met27486Thr),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G|not provided,2
+2-178563675-A-G,TTN,TRUE,NM_001267550.2(TTN):c.82457T>C (p.Met27486Thr),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G|not provided,2
 2-178563708-G-T,TTN,FALSE,NM_001267550.2(TTN):c.82424C>A (p.Thr27475Lys),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G|Cardiovascular phenotype|not provided,2
 2-178563710-T-C,TTN,FALSE,NM_001267550.2(TTN):c.82422A>G (p.Ser27474=),not provided,1
 2-178563721-C-T,TTN,FALSE,NM_001267550.2(TTN):c.82411G>A (p.Gly27471Ser),not provided|TTN-related disorder,2
@@ -16280,7 +16280,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178577004-T-C,TTN,FALSE,NM_001267550.2(TTN):c.69331A>G (p.Ile23111Val),Tibial muscular dystrophy;Autosomal recessive limb-girdle muscular dystrophy type 2J,1
 2-178577010-C-T,TTN,FALSE,NM_001267550.2(TTN):c.69325G>A (p.Glu23109Lys),not specified,1
 2-178577046-A-C,TTN,FALSE,NM_001267550.2(TTN):c.69289T>G (p.Cys23097Gly),not provided,1
-2-178577048-G-A,TTN,FALSE,NM_001267550.2(TTN):c.69287C>T (p.Ser23096Phe),Cardiomyopathy|not provided,2
+2-178577048-G-A,TTN,TRUE,NM_001267550.2(TTN):c.69287C>T (p.Ser23096Phe),Cardiomyopathy|not provided,2
 2-178577067-C-A,TTN,FALSE,NM_001267550.2(TTN):c.69268G>T (p.Val23090Phe),Cardiomyopathy,1
 2-178577106-G-A,TTN,FALSE,NM_001267550.2(TTN):c.69229C>T (p.Leu23077Phe),TTN-related disorder,1
 2-178577119-A-C,TTN,FALSE,NM_001267550.2(TTN):c.69216T>G (p.Ile23072Met),not provided,1
@@ -17296,7 +17296,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178601004-A-G,TTN,FALSE,NM_001267550.2(TTN):c.55900T>C (p.Cys18634Arg),not provided,1
 2-178601024-T-G,TTN,FALSE,NM_001267550.2(TTN):c.55880A>C (p.Lys18627Thr),"not specified|Dilated cardiomyopathy 1G|Myopathy, myofibrillar, 9, with early respiratory failure|Tibial muscular dystrophy|Autosomal recessive limb-girdle muscular dystrophy type 2J|Early-onset myopathy with fatal cardiomyopathy|6 conditions",2
 2-178601028-T-G,TTN,FALSE,NM_001267550.2(TTN):c.55876A>C (p.Thr18626Pro),not provided,1
-2-178601052-A-G,TTN,FALSE,NM_001267550.2(TTN):c.55852T>C (p.Cys18618Arg),Cardiovascular phenotype|6 conditions|not provided,2
+2-178601052-A-G,TTN,TRUE,NM_001267550.2(TTN):c.55852T>C (p.Cys18618Arg),Cardiovascular phenotype|6 conditions|not provided,2
 2-178601053-C-G,TTN,FALSE,NM_001267550.2(TTN):c.55851G>C (p.Glu18617Asp),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G,1
 2-178601057-A-G,TTN,FALSE,NM_001267550.2(TTN):c.55847T>C (p.Val18616Ala),not provided,1
 2-178601060-A-C,TTN,FALSE,NM_001267550.2(TTN):c.55844T>G (p.Ile18615Ser),TTN-related disorder,1
@@ -17569,7 +17569,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178609243-C-T,TTN,FALSE,NM_001267550.2(TTN):c.52067G>A (p.Gly17356Asp),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G|6 conditions,2
 2-178609248-G-T,TTN,FALSE,NM_001267550.2(TTN):c.52062C>A (p.Asp17354Glu),"Autosomal recessive limb-girdle muscular dystrophy type 2J|Tibial muscular dystrophy|Myopathy, myofibrillar, 9, with early respiratory failure|Dilated cardiomyopathy 1G|Early-onset myopathy with fatal cardiomyopathy",1
 2-178609263-G-C,TTN,FALSE,NM_001267550.2(TTN):c.52047C>G (p.Ile17349Met),not provided,1
-2-178609268-T-C,TTN,FALSE,NM_001267550.2(TTN):c.52042A>G (p.Met17348Val),not specified|not provided,2
+2-178609268-T-C,TTN,TRUE,NM_001267550.2(TTN):c.52042A>G (p.Met17348Val),not specified|not provided,2
 2-178609279-T-C,TTN,FALSE,NM_001267550.2(TTN):c.52031A>G (p.His17344Arg),Cardiovascular phenotype,1
 2-178609282-T-A,TTN,FALSE,NM_001267550.2(TTN):c.52028A>T (p.Asp17343Val),not provided|Cardiovascular phenotype,2
 2-178609300-C-T,TTN,FALSE,NM_001267550.2(TTN):c.52010G>A (p.Arg17337Gln),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G|not provided|not specified,2
@@ -18195,7 +18195,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178632315-C-T,TTN,FALSE,NM_001267550.2(TTN):c.43579G>A (p.Val14527Ile),not specified,1
 2-178632330-G-C,TTN,FALSE,NM_001267550.2(TTN):c.43564C>G (p.His14522Asp),Cardiovascular phenotype,1
 2-178632332-G-C,TTN,FALSE,NM_001267550.2(TTN):c.43562C>G (p.Ser14521Cys),not provided,1
-2-178632356-C-T,TTN,FALSE,NM_001267550.2(TTN):c.43538G>A (p.Ser14513Asn),not provided|6 conditions|TTN-related disorder,2
+2-178632356-C-T,TTN,TRUE,NM_001267550.2(TTN):c.43538G>A (p.Ser14513Asn),not provided|6 conditions|TTN-related disorder,2
 2-178632392-G-A,TTN,FALSE,NM_001267550.2(TTN):c.43502C>T (p.Thr14501Ile),Cardiovascular phenotype|TTN-related disorder,2
 2-178632392-G-T,TTN,FALSE,NM_001267550.2(TTN):c.43502C>A (p.Thr14501Asn),not provided,1
 2-178632393-T-C,TTN,FALSE,NM_001267550.2(TTN):c.43501A>G (p.Thr14501Ala),Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J|Cardiovascular phenotype|not provided|TTN-related disorder,2
@@ -18316,7 +18316,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178635253-T-C,TTN,FALSE,NM_001267550.2(TTN):c.41936A>G (p.Lys13979Arg),Cardiovascular phenotype,1
 2-178635257-C-T,TTN,FALSE,NM_001267550.2(TTN):c.41932G>A (p.Glu13978Lys),not provided|6 conditions|not specified,2
 2-178635265-G-A,TTN,FALSE,NM_001267550.2(TTN):c.41924C>T (p.Thr13975Ile),Cardiovascular phenotype|TTN-related disorder,2
-2-178635281-G-A,TTN,FALSE,NM_001267550.2(TTN):c.41908C>T (p.Pro13970Ser),Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J|not provided,2
+2-178635281-G-A,TTN,TRUE,NM_001267550.2(TTN):c.41908C>T (p.Pro13970Ser),Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J|not provided,2
 2-178635288-C-T,TTN,FALSE,NM_001267550.2(TTN):c.41901G>A (p.Leu13967=),not provided,1
 2-178635295-A-C,TTN,FALSE,NM_001267550.2(TTN):c.41894T>G (p.Val13965Gly),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G,1
 2-178635301-C-T,TTN,FALSE,NM_001267550.2(TTN):c.41888G>A (p.Arg13963His),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G|6 conditions|not provided,2
@@ -18441,7 +18441,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178642232-T-G,TTN,FALSE,NM_001267550.2(TTN):c.40558+5A>C,Cardiovascular phenotype|not provided,2
 2-178642233-A-G,TTN,FALSE,NM_001267550.2(TTN):c.40558+4T>C,not provided|Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J|Cardiovascular phenotype|6 conditions|not specified,2
 2-178642249-C-A,TTN,FALSE,NM_001267550.2(TTN):c.40546G>T (p.Val13516Phe),not provided,2
-2-178642252-C-T,TTN,FALSE,NM_001267550.2(TTN):c.40543G>A (p.Val13515Ile),"not specified|not provided|Autosomal recessive limb-girdle muscular dystrophy type 2J|Early-onset myopathy with fatal cardiomyopathy|Myopathy, myofibrillar, 9, with early respiratory failure|Tibial muscular dystrophy|Dilated cardiomyopathy 1G",2
+2-178642252-C-T,TTN,TRUE,NM_001267550.2(TTN):c.40543G>A (p.Val13515Ile),"not specified|not provided|Autosomal recessive limb-girdle muscular dystrophy type 2J|Early-onset myopathy with fatal cardiomyopathy|Myopathy, myofibrillar, 9, with early respiratory failure|Tibial muscular dystrophy|Dilated cardiomyopathy 1G",2
 2-178642270-G-T,TTN,FALSE,NM_001267550.2(TTN):c.40525C>A (p.Pro13509Thr),TTN-related disorder,1
 2-178642275-C-T,TTN,FALSE,NM_001267550.2(TTN):c.40520G>A (p.Arg13507His),Primary dilated cardiomyopathy|not provided|TTN-related disorder,2
 2-178642281-G-A,TTN,FALSE,NM_001267550.2(TTN):c.40514C>T (p.Pro13505Leu),not provided|6 conditions,2
@@ -18705,7 +18705,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178662163-G-A,TTN,FALSE,NM_001267550.2(TTN):c.37099C>T (p.Pro12367Ser),TTN-related disorder,1
 2-178662163-G-C,TTN,FALSE,NM_001267550.2(TTN):c.37099C>G (p.Pro12367Ala),Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J|not provided|TTN-related disorder,2
 2-178662196-C-G,TTN,FALSE,NM_001267550.2(TTN):c.37066G>C (p.Glu12356Gln),TTN-related disorder,1
-2-178662234-T-C,TTN,FALSE,NM_001267550.2(TTN):c.37040-12A>G,Cardiovascular phenotype,1
+2-178662234-T-C,TTN,TRUE,NM_001267550.2(TTN):c.37040-12A>G,Cardiovascular phenotype,1
 2-178662358-G-A,TTN,FALSE,NM_001267550.2(TTN):c.37019C>T (p.Pro12340Leu),Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J|TTN-related disorder,2
 2-178662535-G-A,TTN,FALSE,NM_001267550.2(TTN):c.36956C>T (p.Thr12319Ile),TTN-related disorder,1
 2-178662542-C-A,TTN,FALSE,NM_001267550.2(TTN):c.36949G>T (p.Ala12317Ser),TTN-related disorder,1
@@ -18877,7 +18877,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178675722-T-C,TTN,FALSE,NM_001267550.2(TTN):c.34486A>G (p.Lys11496Glu),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G,1
 2-178675939-C-G,TTN,FALSE,NM_001267550.2(TTN):c.34435G>C (p.Glu11479Gln),Cardiomyopathy|Early-onset myopathy with fatal cardiomyopathy|not provided|6 conditions|not specified,2
 2-178675957-CCACTTTCTTCTCTGT-C,TTN,TRUE,NM_001267550.2(TTN):c.34402_34416del (p.Thr11468_Val11472del),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G|not provided|Cardiomyopathy|6 conditions,2
-2-178675966-T-C,TTN,FALSE,NM_001267550.2(TTN):c.34408A>G (p.Lys11470Glu),not provided,1
+2-178675966-T-C,TTN,TRUE,NM_001267550.2(TTN):c.34408A>G (p.Lys11470Glu),not provided,1
 2-178675986-A-G,TTN,FALSE,NM_001267550.2(TTN):c.34388T>C (p.Ile11463Thr),not provided,1
 2-178675993-G-T,TTN,FALSE,NM_001267550.2(TTN):c.34381C>A (p.Pro11461Thr),not provided,1
 2-178676029-T-C,TTN,FALSE,NM_001267550.2(TTN):c.34379-34A>G,not provided,1
@@ -18960,7 +18960,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178680271-A-G,TTN,FALSE,NM_001267550.2(TTN):c.33401T>C (p.Val11134Ala),not provided,1
 2-178680290-G-C,TTN,FALSE,NM_001267550.2(TTN):c.33382C>G (p.Pro11128Ala),not provided|6 conditions,2
 2-178680292-A-C,TTN,FALSE,NM_001267550.2(TTN):c.33380T>G (p.Val11127Gly),not provided,1
-2-178680305-C-T,TTN,FALSE,NM_001267550.2(TTN):c.33367G>A (p.Ala11123Thr),not provided|Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J|TTN-related disorder,2
+2-178680305-C-T,TTN,TRUE,NM_001267550.2(TTN):c.33367G>A (p.Ala11123Thr),not provided|Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J|TTN-related disorder,2
 2-178680325-A-G,TTN,FALSE,NM_001267550.2(TTN):c.33347T>C (p.Met11116Thr),not provided,1
 2-178680328-G-A,TTN,FALSE,NM_001267550.2(TTN):c.33344C>T (p.Pro11115Leu),not provided,1
 2-178681077-A-AC,TTN,FALSE,NM_001267550.2(TTN):c.33340+1dup,not provided|Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J|TTN-related disorder,2
@@ -18974,7 +18974,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178681458-A-G,TTN,FALSE,NM_001267550.2(TTN):c.33173-8T>C,not provided,1
 2-178681658-T-C,TTN,FALSE,NM_001267550.2(TTN):c.33172+3A>G,not provided|Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G,2
 2-178681663-T-C,TTN,FALSE,NM_001267550.2(TTN):c.33170A>G (p.Lys11057Arg),not provided,1
-2-178681669-G-A,TTN,FALSE,NM_001267550.2(TTN):c.33164C>T (p.Pro11055Leu),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G|Primary dilated cardiomyopathy|not provided,2
+2-178681669-G-A,TTN,TRUE,NM_001267550.2(TTN):c.33164C>T (p.Pro11055Leu),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G|Primary dilated cardiomyopathy|not provided,2
 2-178681669-G-T,TTN,FALSE,NM_001267550.2(TTN):c.33164C>A (p.Pro11055Gln),not provided,1
 2-178681681-G-C,TTN,FALSE,NM_001267550.2(TTN):c.33152C>G (p.Pro11051Arg),not specified,1
 2-178681747-G-GTACAT,TTN,FALSE,NM_001267550.2(TTN):c.33095-14_33095-10dup,not provided,1
@@ -19016,7 +19016,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178684055-G-T,TTN,FALSE,NM_001267550.2(TTN):c.32750C>A (p.Pro10917Gln),not provided|6 conditions,2
 2-178684056-G-T,TTN,FALSE,NM_001267550.2(TTN):c.32749C>A (p.Pro10917Thr),not provided,1
 2-178684070-G-A,TTN,FALSE,NM_001267550.2(TTN):c.32735C>T (p.Pro10912Leu),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G|6 conditions|not provided,2
-2-178684082-A-T,TTN,FALSE,NM_001267550.2(TTN):c.32723T>A (p.Val10908Glu),TTN-related disorder,1
+2-178684082-A-T,TTN,TRUE,NM_001267550.2(TTN):c.32723T>A (p.Val10908Glu),TTN-related disorder,1
 2-178684327-T-C,TTN,FALSE,NM_001267550.2(TTN):c.32722+3A>G,Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G,1
 2-178684331-T-G,TTN,FALSE,NM_001267550.2(TTN):c.32721A>C (p.Arg10907Ser),not provided,1
 2-178684345-G-C,TTN,FALSE,NM_001267550.2(TTN):c.32707C>G (p.Pro10903Ala),not provided,1
@@ -19457,7 +19457,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178714040-T-C,TTN,FALSE,NM_001267550.2(TTN):c.26618A>G (p.Asp8873Gly),"Dilated cardiomyopathy 1G|Myopathy, myofibrillar, 9, with early respiratory failure|Tibial muscular dystrophy|Autosomal recessive limb-girdle muscular dystrophy type 2J|Early-onset myopathy with fatal cardiomyopathy",1
 2-178714047-T-C,TTN,FALSE,NM_001267550.2(TTN):c.26611A>G (p.Thr8871Ala),TTN-related disorder,0
 2-178714061-T-C,TTN,FALSE,NM_001267550.2(TTN):c.26597A>G (p.Asp8866Gly),"Early-onset myopathy with fatal cardiomyopathy|Dilated cardiomyopathy 1G|Tibial muscular dystrophy|Autosomal recessive limb-girdle muscular dystrophy type 2J|Myopathy, myofibrillar, 9, with early respiratory failure",1
-2-178714063-C-G,TTN,FALSE,NM_001267550.2(TTN):c.26595G>C (p.Lys8865Asn),not provided,1
+2-178714063-C-G,TTN,TRUE,NM_001267550.2(TTN):c.26595G>C (p.Lys8865Asn),not provided,1
 2-178714068-A-G,TTN,FALSE,NM_001267550.2(TTN):c.26590T>C (p.Phe8864Leu),not provided,1
 2-178714079-C-T,TTN,FALSE,NM_001267550.2(TTN):c.26579G>A (p.Ser8860Asn),Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G,1
 2-178714094-C-A,TTN,FALSE,NM_001267550.2(TTN):c.26564G>T (p.Gly8855Val),not provided|not specified|TTN-related disorder,2
@@ -19690,7 +19690,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178720391-A-G,TTN,FALSE,NM_001267550.2(TTN):c.23371T>C (p.Phe7791Leu),not specified,1
 2-178720405-G-T,TTN,FALSE,NM_001267550.2(TTN):c.23357C>A (p.Ser7786Tyr),not provided,1
 2-178720408-C-T,TTN,FALSE,NM_001267550.2(TTN):c.23354G>A (p.Cys7785Tyr),not specified,1
-2-178720409-A-G,TTN,FALSE,NM_001267550.2(TTN):c.23353T>C (p.Cys7785Arg),not provided|Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J|6 conditions|TTN-related disorder,2
+2-178720409-A-G,TTN,TRUE,NM_001267550.2(TTN):c.23353T>C (p.Cys7785Arg),not provided|Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J|6 conditions|TTN-related disorder,2
 2-178720433-T-C,TTN,FALSE,NM_001267550.2(TTN):c.23329A>G (p.Thr7777Ala),Dilated cardiomyopathy 1G;Hypertrophic cardiomyopathy 9,1
 2-178720439-T-G,TTN,FALSE,NM_001267550.2(TTN):c.23323A>C (p.Lys7775Gln),not provided,1
 2-178720445-G-A,TTN,FALSE,NM_001267550.2(TTN):c.23317C>T (p.His7773Tyr),Cardiomyopathy,1
@@ -20217,7 +20217,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178733343-T-G,TTN,FALSE,NM_001267550.2(TTN):c.15950A>C (p.Gln5317Pro),not specified,1
 2-178733344-G-C,TTN,FALSE,NM_001267550.2(TTN):c.15949C>G (p.Gln5317Glu),TTN-related disorder,1
 2-178733346-G-A,TTN,FALSE,NM_001267550.2(TTN):c.15947C>T (p.Ala5316Val),not provided|Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J|6 conditions|TTN-related disorder,2
-2-178733353-T-C,TTN,FALSE,NM_001267550.2(TTN):c.15940A>G (p.Asn5314Asp),Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J|not provided|6 conditions|TTN-related disorder,2
+2-178733353-T-C,TTN,TRUE,NM_001267550.2(TTN):c.15940A>G (p.Asn5314Asp),Dilated cardiomyopathy 1G;Autosomal recessive limb-girdle muscular dystrophy type 2J|not provided|6 conditions|TTN-related disorder,2
 2-178733409-T-C,TTN,FALSE,NM_001267550.2(TTN):c.15884A>G (p.Tyr5295Cys),not provided,1
 2-178733412-C-A,TTN,FALSE,NM_001267550.2(TTN):c.15881G>T (p.Trp5294Leu),not provided,0
 2-178733416-T-G,TTN,FALSE,NM_001267550.2(TTN):c.15877A>C (p.Lys5293Gln),not provided|6 conditions,2
@@ -21225,7 +21225,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-178776904-G-C,TTN,FALSE,NM_001267550.2(TTN):c.4960C>G (p.Pro1654Ala),not specified|not provided,2
 2-178776919-C-T,TTN,FALSE,NM_001267550.2(TTN):c.4945G>A (p.Val1649Ile),not provided|Cardiovascular phenotype|6 conditions,2
 2-178776948-T-C,TTN,FALSE,NM_001267550.2(TTN):c.4916A>G (p.Asp1639Gly),not provided,1
-2-178776990-G-C,TTN,FALSE,NM_001267550.2(TTN):c.4874C>G (p.Ser1625Cys),"not specified|Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G|Tibial muscular dystrophy|Early-onset myopathy with fatal cardiomyopathy|Myopathy, myofibrillar, 9, with early respiratory failure|Autosomal recessive limb-girdle muscular dystrophy type 2J|Dilated cardiomyopathy 1G",2
+2-178776990-G-C,TTN,TRUE,NM_001267550.2(TTN):c.4874C>G (p.Ser1625Cys),"not specified|Autosomal recessive limb-girdle muscular dystrophy type 2J;Dilated cardiomyopathy 1G|Tibial muscular dystrophy|Early-onset myopathy with fatal cardiomyopathy|Myopathy, myofibrillar, 9, with early respiratory failure|Autosomal recessive limb-girdle muscular dystrophy type 2J|Dilated cardiomyopathy 1G",2
 2-178777012-C-A,TTN,FALSE,NM_001267550.2(TTN):c.4852G>T (p.Asp1618Tyr),not provided|Cardiovascular phenotype,2
 2-178777021-G-A,TTN,FALSE,NM_001267550.2(TTN):c.4843C>T (p.Leu1615Phe),not provided,2
 2-178777027-C-T,TTN,FALSE,NM_001267550.2(TTN):c.4837G>A (p.Ala1613Thr),not provided,1
@@ -22207,7 +22207,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 2-219640535-C-T,SLC4A3,FALSE,NM_005070.4(SLC4A3):c.3383C>T (p.Ser1128Phe),Inborn genetic diseases,1
 2-219640540-C-T,SLC4A3,FALSE,NM_005070.4(SLC4A3):c.3388C>T (p.Arg1130Cys),Inborn genetic diseases,1
 2-219640541-G-A,SLC4A3,TRUE,NM_005070.4(SLC4A3):c.3389G>A (p.Arg1130His),Inborn genetic diseases,1
-2-219640558-A-C,SLC4A3,TRUE,NM_005070.4(SLC4A3):c.3406A>C (p.Met1136Leu),Inborn genetic diseases,1
+2-219640558-A-C,SLC4A3,FALSE,NM_005070.4(SLC4A3):c.3406A>C (p.Met1136Leu),Inborn genetic diseases,1
 2-219640562-C-T,SLC4A3,TRUE,NM_005070.4(SLC4A3):c.3410C>T (p.Pro1137Leu),Inborn genetic diseases,1
 2-219640589-A-G,SLC4A3,FALSE,NM_005070.4(SLC4A3):c.3437A>G (p.Tyr1146Cys),Inborn genetic diseases,1
 2-219640789-G-T,SLC4A3,FALSE,NM_005070.4(SLC4A3):c.3448G>T (p.Val1150Leu),Inborn genetic diseases,1
@@ -23765,7 +23765,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 3-46859476-C-T,MYL3,FALSE,NM_000258.3(MYL3):c.480G>A (p.Leu160=),Hypertrophic cardiomyopathy,1
 3-46859490-C-G,MYL3,FALSE,NM_000258.3(MYL3):c.466G>C (p.Val156Leu),Hypertrophic cardiomyopathy|Restrictive cardiomyopathy,2
 3-46859495-C-T,MYL3,FALSE,NM_000258.3(MYL3):c.461G>A (p.Arg154His),"Hypertrophic cardiomyopathy 8|Cardiovascular phenotype|Cardiomyopathy, familial restrictive, 1|Hypertrophic cardiomyopathy|not provided|Cardiomyopathy|MYL3-related disorder",3
-3-46859496-G-A,MYL3,FALSE,NM_000258.3(MYL3):c.460C>T (p.Arg154Cys),not specified|Primary familial hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy|Cardiovascular phenotype|Cardiomyopathy|Hypertrophic cardiomyopathy 8|not provided,3
+3-46859496-G-A,MYL3,TRUE,NM_000258.3(MYL3):c.460C>T (p.Arg154Cys),not specified|Primary familial hypertrophic cardiomyopathy|Hypertrophic cardiomyopathy|Cardiovascular phenotype|Cardiomyopathy|Hypertrophic cardiomyopathy 8|not provided,3
 3-46859500-C-A,MYL3,FALSE,NM_000258.3(MYL3):c.456G>T (p.Glu152Asp),not provided|Cardiovascular phenotype|Hypertrophic cardiomyopathy,2
 3-46859523-T-C,MYL3,FALSE,NM_000258.3(MYL3):c.433A>G (p.Asn145Asp),Hypertrophic cardiomyopathy|not provided|Cardiovascular phenotype,2
 3-46859529-C-T,MYL3,TRUE,NM_000258.3(MYL3):c.427G>A (p.Glu143Lys),Hypertrophic cardiomyopathy 8|Hypertrophic cardiomyopathy|Cardiovascular phenotype|not provided|Cardiomyopathy|Primary familial hypertrophic cardiomyopathy|MYL3-related disorder,3
@@ -25451,7 +25451,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 7-128837552-T-C,FLNC,FALSE,NM_001458.5(FLNC):c.850+4T>C,Myofibrillar myopathy 5;Distal myopathy with posterior leg and anterior hand involvement;not provided;Hypertrophic cardiomyopathy 26,1
 7-128837553-G-A,FLNC,FALSE,NM_001458.5(FLNC):c.850+5G>A,Cardiovascular phenotype|Myofibrillar myopathy 5;not provided;Distal myopathy with posterior leg and anterior hand involvement;Hypertrophic cardiomyopathy 26,2
 7-128837634-T-C,FLNC,FALSE,NM_001458.5(FLNC):c.851-3T>C,Hypertrophic cardiomyopathy 26;Myofibrillar myopathy 5;Distal myopathy with posterior leg and anterior hand involvement;not provided,1
-7-128837639-A-G,FLNC,FALSE,NM_001458.5(FLNC):c.853A>G (p.Ile285Val),Cardiovascular phenotype|Myofibrillar myopathy 5;not provided;Distal myopathy with posterior leg and anterior hand involvement;Hypertrophic cardiomyopathy 26,2
+7-128837639-A-G,FLNC,TRUE,NM_001458.5(FLNC):c.853A>G (p.Ile285Val),Cardiovascular phenotype|Myofibrillar myopathy 5;not provided;Distal myopathy with posterior leg and anterior hand involvement;Hypertrophic cardiomyopathy 26,2
 7-128837642-G-A,FLNC,FALSE,NM_001458.5(FLNC):c.856G>A (p.Glu286Lys),not provided;Distal myopathy with posterior leg and anterior hand involvement;Hypertrophic cardiomyopathy 26;Myofibrillar myopathy 5,1
 7-128837642-G-C,FLNC,FALSE,NM_001458.5(FLNC):c.856G>C (p.Glu286Gln),Cardiovascular phenotype|not provided|Hypertrophic cardiomyopathy 26;Myofibrillar myopathy 5;not provided;Distal myopathy with posterior leg and anterior hand involvement,2
 7-128837646-C-T,FLNC,FALSE,NM_001458.5(FLNC):c.860C>T (p.Pro287Leu),Distal myopathy with posterior leg and anterior hand involvement;not provided;Hypertrophic cardiomyopathy 26;Myofibrillar myopathy 5|not provided,2
@@ -26374,7 +26374,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 7-128852693-G-A,FLNC,FALSE,NM_001458.5(FLNC):c.5945G>A (p.Arg1982His),not provided|FLNC-related disorder|Cardiovascular phenotype|Myofibrillar myopathy 5;Distal myopathy with posterior leg and anterior hand involvement;Hypertrophic cardiomyopathy 26;not provided,2
 7-128852695-G-T,FLNC,FALSE,NM_001458.5(FLNC):c.5947G>T (p.Ala1983Ser),Cardiovascular phenotype,1
 7-128852710-G-A,FLNC,FALSE,NM_001458.5(FLNC):c.5962G>A (p.Glu1988Lys),Cardiovascular phenotype|not provided|Myofibrillar myopathy 5;Distal myopathy with posterior leg and anterior hand involvement;Hypertrophic cardiomyopathy 26;not provided,2
-7-128852716-C-T,FLNC,FALSE,NM_001458.5(FLNC):c.5968C>T (p.Pro1990Ser),not provided;Hypertrophic cardiomyopathy 26;Distal myopathy with posterior leg and anterior hand involvement;Myofibrillar myopathy 5,1
+7-128852716-C-T,FLNC,TRUE,NM_001458.5(FLNC):c.5968C>T (p.Pro1990Ser),not provided;Hypertrophic cardiomyopathy 26;Distal myopathy with posterior leg and anterior hand involvement;Myofibrillar myopathy 5,1
 7-128852738-C-T,FLNC,FALSE,NM_001458.5(FLNC):c.5990C>T (p.Pro1997Leu),Myofibrillar myopathy 5;Hypertrophic cardiomyopathy 26;not provided;Distal myopathy with posterior leg and anterior hand involvement,1
 7-128852741-A-G,FLNC,FALSE,NM_001458.5(FLNC):c.5993A>G (p.Asn1998Ser),Distal myopathy with posterior leg and anterior hand involvement;not provided;Hypertrophic cardiomyopathy 26;Myofibrillar myopathy 5|Cardiovascular phenotype,2
 7-128852744-G-A,FLNC,FALSE,NM_001458.5(FLNC):c.5996G>A (p.Arg1999Gln),Myofibrillar myopathy 5|Myofibrillar myopathy 5;Hypertrophic cardiomyopathy 26;Distal myopathy with posterior leg and anterior hand involvement|Cardiovascular phenotype|not provided;Myofibrillar myopathy 5;Hypertrophic cardiomyopathy 26;Distal myopathy with posterior leg and anterior hand involvement|not provided,2
@@ -27715,7 +27715,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 7-151595449-C-T,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.760G>A (p.Glu254Lys),Cardiovascular phenotype,1
 7-151595451-A-G,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.758T>C (p.Val253Ala),Lethal congenital glycogen storage disease of heart|Cardiomyopathy,2
 7-151595452-C-T,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.757G>A (p.Val253Ile),Cardiomyopathy|Lethal congenital glycogen storage disease of heart,2
-7-151595455-C-T,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.755-1G>A,Lethal congenital glycogen storage disease of heart|Cardiovascular phenotype|Hypertrophic cardiomyopathy|Cardiomyopathy,2
+7-151595455-C-T,PRKAG2,TRUE,NM_016203.4(PRKAG2):c.755-1G>A,Lethal congenital glycogen storage disease of heart|Cardiovascular phenotype|Hypertrophic cardiomyopathy|Cardiomyopathy,2
 7-151595456-T-C,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.755-2A>G,Hypertrophic cardiomyopathy,1
 7-151595461-GA-G,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.755-8del,Hypertrophic cardiomyopathy,1
 7-151632072-C-A,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.751G>T (p.Glu251Ter),Cardiomyopathy,1
@@ -27789,7 +27789,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 7-151675547-C-T,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.557G>A (p.Arg186Gln),Cardiomyopathy|not provided|Hypertrophic cardiomyopathy 6;Wolff-Parkinson-White pattern;Lethal congenital glycogen storage disease of heart|Cardiovascular phenotype|Lethal congenital glycogen storage disease of heart|Hypertrophic cardiomyopathy,2
 7-151675557-C-G,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.547G>C (p.Glu183Gln),Lethal congenital glycogen storage disease of heart|Cardiovascular phenotype,2
 7-151675557-C-T,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.547G>A (p.Glu183Lys),Wolff-Parkinson-White pattern|Cardiomyopathy|Hypertrophic cardiomyopathy|Cardiovascular phenotype|not provided,2
-7-151675563-T-G,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.541A>C (p.Lys181Gln),Lethal congenital glycogen storage disease of heart|Cardiomyopathy|Hypertrophic cardiomyopathy|Cardiovascular phenotype,2
+7-151675563-T-G,PRKAG2,TRUE,NM_016203.4(PRKAG2):c.541A>C (p.Lys181Gln),Lethal congenital glycogen storage disease of heart|Cardiomyopathy|Hypertrophic cardiomyopathy|Cardiovascular phenotype,2
 7-151675565-T-C,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.539A>G (p.Tyr180Cys),Hypertrophic cardiomyopathy|Cardiomyopathy,2
 7-151675568-G-C,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.536C>G (p.Ser179Cys),Lethal congenital glycogen storage disease of heart|Cardiovascular phenotype|Cardiomyopathy,2
 7-151675572-C-T,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.532G>A (p.Glu178Lys),not specified|Cardiomyopathy|Wolff-Parkinson-White pattern|Hypertrophic cardiomyopathy 6|Lethal congenital glycogen storage disease of heart|Hypertrophic cardiomyopathy|Cardiovascular phenotype,2
@@ -27807,7 +27807,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 7-151675631-C-T,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.473G>A (p.Gly158Asp),Lethal congenital glycogen storage disease of heart|Lethal congenital glycogen storage disease of heart;Hypertrophic cardiomyopathy 6;Wolff-Parkinson-White pattern,2
 7-151675632-C-G,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.472G>C (p.Gly158Arg),Cardiomyopathy,1
 7-151675637-G-A,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.467C>T (p.Thr156Ile),Cardiovascular phenotype,1
-7-151735914-G-A,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.466+45238C>T,PRKAG2-related disorder,1
+7-151735914-G-A,PRKAG2,TRUE,NM_016203.4(PRKAG2):c.466+45238C>T,PRKAG2-related disorder,1
 7-151735926-C-T,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.466+45226G>A,PRKAG2-related disorder,1
 7-151735927-G-A,PRKAG2,TRUE,NM_016203.4(PRKAG2):c.466+45225C>T,PRKAG2-related disorder,1
 7-151735927-G-T,PRKAG2,FALSE,NM_016203.4(PRKAG2):c.466+45225C>A,not provided,1
@@ -28073,7 +28073,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 7-35248673-G-A,TBX20,FALSE,NM_001077653.2(TBX20):c.545+4C>T,not provided|Cardiovascular phenotype,2
 7-35248689-G-A,TBX20,FALSE,NM_001077653.2(TBX20):c.533C>T (p.Pro178Leu),Aortic valve disease 1|Cardiovascular phenotype|Atrial septal defect 4,2
 7-35248693-G-A,TBX20,FALSE,NM_001077653.2(TBX20):c.529C>T (p.Pro177Ser),not provided,1
-7-35248695-T-G,TBX20,FALSE,NM_001077653.2(TBX20):c.527A>C (p.Asp176Ala),Aortic valve disease 1,0
+7-35248695-T-G,TBX20,TRUE,NM_001077653.2(TBX20):c.527A>C (p.Asp176Ala),Aortic valve disease 1,0
 7-35248708-C-A,TBX20,FALSE,NM_001077653.2(TBX20):c.514G>T (p.Ala172Ser),Cardiovascular phenotype|not provided,2
 7-35248713-A-T,TBX20,FALSE,NM_001077653.2(TBX20):c.509T>A (p.Leu170Gln),Cardiovascular phenotype,1
 7-35248719-G-A,TBX20,FALSE,NM_001077653.2(TBX20):c.503C>T (p.Ser168Phe),not provided|Cardiovascular phenotype,2
@@ -28103,7 +28103,7 @@ variant_id,gene,too_common,Name,PhenotypeList,stars
 7-35248825-T-G,TBX20,FALSE,NM_001077653.2(TBX20):c.397A>C (p.Ile133Leu),not provided,1
 7-35248827-G-A,TBX20,FALSE,NM_001077653.2(TBX20):c.395C>T (p.Thr132Ile),not provided|Atrial septal defect 4|Cardiovascular phenotype|Primary dilated cardiomyopathy,2
 7-35249956-C-T,TBX20,FALSE,NM_001077653.2(TBX20):c.375G>A (p.Ser125=),Cardiovascular phenotype,1
-7-35249957-G-A,TBX20,FALSE,NM_001077653.2(TBX20):c.374C>T (p.Ser125Leu),not provided,1
+7-35249957-G-A,TBX20,TRUE,NM_001077653.2(TBX20):c.374C>T (p.Ser125Leu),not provided,1
 7-35249961-T-G,TBX20,FALSE,NM_001077653.2(TBX20):c.370A>C (p.Lys124Gln),not provided,1
 7-35249967-T-C,TBX20,FALSE,NM_001077653.2(TBX20):c.364A>G (p.Ile122Val),not provided,1
 7-35249969-A-T,TBX20,FALSE,NM_001077653.2(TBX20):c.362T>A (p.Ile121Asn),not provided|Cardiovascular phenotype,2
