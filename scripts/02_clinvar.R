@@ -16,8 +16,8 @@ download.file(clinvar_url, destfile= clinvar_file, mode="wb" )
 }
 
 # ----2. Read selected columns from Clinvar ----
-clinvar_cols<- c("VariationID", "Type", "Name", "GeneSymbol",
-                  "ClinicalSignificance", "ReviewStatus", "NumberSubmitters",
+clinvar_cols <- c("VariationID", "Type", "Name", "GeneSymbol",
+                  "ClinicalSignificance", "ClinSigSimple", "ReviewStatus", "NumberSubmitters",
                   "PhenotypeList", "OriginSimple", "Assembly",
                   "Chromosome", "PositionVCF",
                   "ReferenceAlleleVCF", "AlternateAlleleVCF")
@@ -37,7 +37,9 @@ clinvar <- clinvar[OriginSimple %in% c("germline", "germline/somatic")]
 clinvar[, stars := fcase(ReviewStatus == "practice guideline", 4,
                          ReviewStatus == "reviewed by expert panel",3,
                          ReviewStatus == "criteria provided, multiple submitters, no conflicts",2, 
-                         ReviewStatus == "criteria provided, single submitter",1, default = 0)]
+                         ReviewStatus == "criteria provided, single submitter",1, 
+                         ReviewStatus == "criteria provided, conflicting classifications", 1,
+                         default = 0)]
 
 # ---- 7. Build gnomAD variant IDs (chrom-pos-ref-alt) ----
 clinvar[, gnomad_id := paste(Chromosome, PositionVCF, ReferenceAlleleVCF, AlternateAlleleVCF, sep ="-")]
@@ -50,3 +52,5 @@ vus <- clinvar [ClinicalSignificance == "Uncertain significance"]
 
 fwrite(plp, "data/processed/clinvar_scd_plp.csv")
 fwrite(vus, "data/processed/clinvar_scd_vus.csv")
+cip <- clinvar[ClinicalSignificance == "Conflicting classifications of pathogenicity"]
+fwrite(cip, "data/processed/clinvar_scd_cip.csv")

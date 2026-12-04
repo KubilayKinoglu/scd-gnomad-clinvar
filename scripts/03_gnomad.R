@@ -97,5 +97,22 @@ if (!file.exists(gnomad_vus_file)) {
 }
 gnomad_vus <- fread(gnomad_vus_file)
 
+# --- 3c. Query all SCD genes for ClinVar CIP (skip if already saved) ---
+cip_ids <- fread("data/processed/clinvar_scd_cip.csv")$gnomad_id
+gnomad_cip_file <- "data/raw/gnomad_scd_cip.csv"
+
+if (!file.exists(gnomad_cip_file)) {
+  if (!exists("results_cip")) results_cip <- list()
+  for (g in scd_genes) {
+    if (!is.null(results_cip[[g]])) next
+    message("Querying ", g, " (CIP) ...")
+    results_cip[[g]] <- get_gnomad_gene(g, cip_ids)
+    Sys.sleep(2)
+  }
+  gnomad_cip <- rbindlist(results_cip)
+  fwrite(gnomad_cip, gnomad_cip_file)
+}
+gnomad_cip <- fread(gnomad_cip_file)
+
 # ----4. Load saved gnomAD results ----
 gnomad <- fread(gnomad_file)

@@ -1,0 +1,13 @@
+model,scenario,plp_submitted,n,too_common,pct
+Dominant,Base,TRUE,1256,124,9.87
+Dominant,Base,FALSE,9136,2665,29.17
+Dominant,x4,TRUE,1256,58,4.62
+Dominant,x4,FALSE,9136,1191,13.04
+Mixed MOI (dominant thr.),Base,TRUE,105,15,14.29
+Mixed MOI (dominant thr.),Base,FALSE,425,236,55.53
+Mixed MOI (dominant thr.),x4,TRUE,105,8,7.62
+Mixed MOI (dominant thr.),x4,FALSE,425,140,32.94
+Mixed MOI (recessive thr.),Base,TRUE,105,0,0
+Mixed MOI (recessive thr.),Base,FALSE,425,11,2.59
+Recessive only,Base,TRUE,56,0,0
+Recessive only,Base,FALSE,263,5,1.9

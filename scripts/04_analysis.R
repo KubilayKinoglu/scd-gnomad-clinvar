@@ -232,10 +232,32 @@ vus_gene_summary<- merge(
 vus_gene_summary[, pct:=100*too_common/n]
 fwrite(vus_gene_summary[order(-too_common)], "results/tables/vus_gene_summary.csv")
 
-# --- 23. Supplementary tables S1 (all tested variants) and S2 (too common) ---
+# ---- 24. CIP arm: Whiffin test, split by whether any submitter called it P/LP ----
+gnomad_cip <- fread("data/raw/gnomad_scd_cip.csv")
+cip_info <- fread("data/processed/clinvar_scd_cip.csv")[, .(variant_id = gnomad_id, plp_submitted = ClinSigSimple == 1)]
+r_cip  <- run_whiffin(gnomad_cip)
+r_cip4 <- run_whiffin(gnomad_cip, scale = 4)
+cip_tab <- function(res, col) {
+  merge(res, cip_info, by = "variant_id")[, .(n = .N, too_common = sum(get(col)),
+                                               pct = round(100 * mean(get(col)), 2)), by = plp_submitted]
+}
+cip_summary <- rbindlist(list(
+  cbind(model = "Dominant",                   scenario = "Base", cip_tab(r_cip$dominant,  "too_common")),
+  cbind(model = "Dominant",                   scenario = "x4",   cip_tab(r_cip4$dominant, "too_common")),
+  cbind(model = "Mixed MOI (dominant thr.)",  scenario = "Base", cip_tab(r_cip$mixed,     "too_common_dom")),
+  cbind(model = "Mixed MOI (dominant thr.)",  scenario = "x4",   cip_tab(r_cip4$mixed,    "too_common_dom")),
+  cbind(model = "Mixed MOI (recessive thr.)", scenario = "Base", cip_tab(r_cip$mixed,     "too_common_rec")),
+  cbind(model = "Recessive only",             scenario = "Base", cip_tab(r_cip$recessive, "too_common_rec"))))
+setorder(cip_summary, model, scenario, -plp_submitted)
+fwrite(cip_summary, "results/tables/cip_summary.csv")
+mid_cip <- run_mid(gnomad_cip, r_cip$dominant)
+fwrite(mid_cip, "results/tables/mid_cip.csv")
+
+# --- 24. Supplementary tables S1 (all tested variants) and S2 (too common) ---
 build_supp <- function(r, r4, mid_tab, gnomad_dt, info_file, cls) {
   info <- fread(info_file)[, .(VariationID = paste(unique(VariationID), collapse = ";"),
-                               Name = first(Name), stars = max(stars)), by = .(variant_id = gnomad_id)]
+                               Name = first(Name), stars = max(stars),
+                               any_plp_submission = max(ClinSigSimple)), by = .(variant_id = gnomad_id)]
   gn <- gnomad_dt[pop == "all", .(gnomad_ac = sum(ac), gnomad_an = sum(an)), by = variant_id]
 
   dom <- r$dominant[, .(variant_id, gene, model = "Dominant", too_common_dominant = too_common)]
@@ -262,14 +284,18 @@ build_supp <- function(r, r4, mid_tab, gnomad_dt, info_file, cls) {
 supp_s1 <- rbind(
   build_supp(r_plp, r_plp4, mid_plp, gnomad, "data/processed/clinvar_scd_plp.csv", "P/LP"),
   build_supp(r_vus, r_vus4, mid_vus, fread("data/raw/gnomad_scd_vus.csv"),
-             "data/processed/clinvar_scd_vus.csv", "VUS"))
+             "data/processed/clinvar_scd_vus.csv", "VUS"),
+  build_supp(r_cip, r_cip4, mid_cip, gnomad_cip, "data/processed/clinvar_scd_cip.csv", "CIP"))
 
-# Readable labels instead of TRUE/FALSE (Excel localises logicals)
+# Readable labels instead of TRUE/FALSE or 0/1 (Excel localises logicals)
 for (col in c("too_common_dominant", "too_common_recessive", "robust_x4")) {
   set(supp_s1, j = col, value = fifelse(supp_s1[[col]], "Yes", "No", na = ""))
 }
-setcolorder(supp_s1, c("clinvar_class", "gene", "variant_id", "Name", "VariationID", "stars", "model",
-                       "gnomad_ac", "gnomad_an", "threshold_dominant", "too_common_dominant", "robust_x4",
+supp_s1[, any_plp_submission := fifelse(any_plp_submission == 1, "Yes", "No", na = "")]
+supp_s1[, clinvar_class := factor(clinvar_class, levels = c("P/LP", "VUS", "CIP"))]
+setcolorder(supp_s1, c("clinvar_class", "gene", "variant_id", "Name", "VariationID", "stars",
+                       "any_plp_submission", "model", "gnomad_ac", "gnomad_an",
+                       "threshold_dominant", "too_common_dominant", "robust_x4",
                        "threshold_recessive", "too_common_recessive", "mid_ac", "mid_an", "mid_flag"))
 setorder(supp_s1, clinvar_class, gene, variant_id)
 supp_s2 <- supp_s1[too_common_dominant == "Yes" | too_common_recessive == "Yes"]
