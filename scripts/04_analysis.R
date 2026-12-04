@@ -230,17 +230,6 @@ vus_gene_summary<- merge(
     gene_thr[, .(gene, max_af,groups)], by="gene")
 vus_gene_summary[, pct:=100*too_common/n]
 fwrite(vus_gene_summary[order(-too_common)], "results/tables/vus_gene_summary.csv")
-# Add CIP subgroups to the Figure 2 summary
-cip_yes <- cip_info[plp_submitted == TRUE, variant_id]
-cip_no  <- cip_info[plp_submitted == FALSE, variant_id]sub_run <- function(r, ids) lapply(r, function(x) x[variant_id %in% ids])
-summary_main <- rbind(summary_main,
-  summarise_run(sub_run(r_cip,  cip_yes), "CIP (any P/LP)", "Base"),
-  summarise_run(sub_run(r_cip4, cip_yes), "CIP (any P/LP)", "Permissive (x4)"),
-  summarise_run(sub_run(r_cip,  cip_no),  "CIP (no P/LP)",  "Base"),
-  summarise_run(sub_run(r_cip4, cip_no),  "CIP (no P/LP)",  "Permissive (x4)"),
-  fill = TRUE)
-summary_main[, pct := 100 * too_common / n]
-fwrite(summary_main, "results/tables/summary_main.csv")
 
 # ---- 23. CIP arm: Whiffin test, split by whether any submitter called it P/LP ----
 gnomad_cip <- fread("data/raw/gnomad_scd_cip.csv")
@@ -262,6 +251,18 @@ setorder(cip_summary, model, scenario, -plp_submitted)
 fwrite(cip_summary, "results/tables/cip_summary.csv")
 mid_cip <- run_mid(gnomad_cip, r_cip$dominant)
 fwrite(mid_cip, "results/tables/mid_cip.csv")
+# Add CIP subgroups to the Figure 2 summary
+cip_yes <- cip_info[plp_submitted == TRUE, variant_id]
+cip_no  <- cip_info[plp_submitted == FALSE, variant_id]
+sub_run <- function(r, ids) lapply(r, function(x) x[variant_id %in% ids])
+summary_main <- rbind(summary_main,
+  summarise_run(sub_run(r_cip,  cip_yes), "CIP (any P/LP)", "Base"),
+  summarise_run(sub_run(r_cip4, cip_yes), "CIP (any P/LP)", "Permissive (x4)"),
+  summarise_run(sub_run(r_cip,  cip_no),  "CIP (no P/LP)",  "Base"),
+  summarise_run(sub_run(r_cip4, cip_no),  "CIP (no P/LP)",  "Permissive (x4)"),
+  fill = TRUE)
+summary_main[, pct := 100 * too_common / n]
+fwrite(summary_main, "results/tables/summary_main.csv")
 # Gene-level summary of CIP with any P/LP submission (Figure 3B)
 cip_gene_summary <- merge(
   merge(r_cip$dominant, cip_info, by = "variant_id")[plp_submitted == TRUE,
