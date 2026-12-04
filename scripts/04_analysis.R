@@ -262,8 +262,15 @@ setorder(cip_summary, model, scenario, -plp_submitted)
 fwrite(cip_summary, "results/tables/cip_summary.csv")
 mid_cip <- run_mid(gnomad_cip, r_cip$dominant)
 fwrite(mid_cip, "results/tables/mid_cip.csv")
+# Gene-level summary of CIP with any P/LP submission (Figure 3B)
+cip_gene_summary <- merge(
+  merge(r_cip$dominant, cip_info, by = "variant_id")[plp_submitted == TRUE,
+                                                      .(n = .N, too_common = sum(too_common)), by = gene],
+  gene_thr[, .(gene, max_af, groups)], by = "gene")
+cip_gene_summary[, pct := 100 * too_common / n]
+fwrite(cip_gene_summary[order(-too_common)], "results/tables/cip_plp_gene_summary.csv")
 
-# --- 24. Supplementary tables S1 (all tested variants) and S2 (too common) ---
+# ---- 24. Supplementary tables S1 (all tested variants) and S2 (too common) ----
 build_supp <- function(r, r4, mid_tab, gnomad_dt, info_file, cls) {
   info <- fread(info_file)[, .(VariationID = paste(unique(VariationID), collapse = ";"),
                                Name = first(Name), stars = max(stars),
