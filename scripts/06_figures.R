@@ -7,25 +7,28 @@
 
 library(data.table)
 library(ggplot2)
-# ---- Figure 2: too-common rate, P/LP vs VUS, base vs permissive ----
+# ---- Figure 2: too-common rate by ClinVar class, base vs permissive ----
 s <- fread("results/tables/summary_main.csv")
+s[, class := factor(class, levels = c("P/LP", "VUS", "CIP (any P/LP)", "CIP (no P/LP)"),
+                    labels = c("P/LP", "VUS", "CIP\n(any P/LP)", "CIP\n(no P/LP)"))]
 s[, scenario := factor(scenario, levels = c("Base", "Permissive (x4)"),
                         labels = c("Base parameters", "Permissive parameters (thresholds \u00d74)"))]
 s[, label := paste0(scales::comma(too_common), "/", scales::comma(n))]
-fig2<- ggplot(s,aes(class, pct, fill= scenario)) +
-        geom_col(position = position_dodge(width=0.75), width=0.7) +
-        geom_text(aes(label=label), position = position_dodge(width=0.75), vjust=-0.4, size=2.5, colour="#666666")+
+fig2 <- ggplot(s, aes(class, pct, fill = scenario)) +
+        geom_col(position = position_dodge(width = 0.75), width = 0.7) +
+        geom_text(aes(label = label), position = position_dodge(width = 0.75),
+                  angle = 90, hjust = -0.1, size = 2.3, colour = "#666666") +
         facet_wrap(~group) +
-        scale_fill_manual(values=c("#84b9f3", "#1b64be"), name = NULL) +
-        scale_y_continuous(expand=expansion(mult=c(0,0.12)),
-                           labels=function(x) paste0(x,"%"))+
-labs(x=NULL, y="Variants too common for disease (%)")+
-theme_minimal(base_size=11)+
-theme(panel.grid.major.x=element_blank(),
-      panel.grid.minor=element_blank(),
-      legend.position ="top",
-      strip.text=element_text(face="bold"),
-      axis.text=element_text(colour="#666666"))
+        scale_fill_manual(values = c("#84b9f3", "#1b64be"), name = NULL) +
+        scale_y_continuous(expand = expansion(mult = c(0, 0.30)),
+                           labels = function(x) paste0(x, "%")) +
+        labs(x = NULL, y = "Variants too common for disease (%)") +
+        theme_minimal(base_size = 11) +
+        theme(panel.grid.major.x = element_blank(),
+              panel.grid.minor = element_blank(),
+              legend.position = "top",
+              strip.text = element_text(face = "bold"),
+              axis.text = element_text(colour = "#666666"))
 
 dir.create("results/figures", showWarnings = FALSE)
 ggsave("results/figures/fig2_main.png", fig2, width=7, height=4.2, dpi=300,bg="white")

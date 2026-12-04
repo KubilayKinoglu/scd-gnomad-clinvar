@@ -212,7 +212,6 @@ fwrite (cmp, "results/tables/faf_crosscheck_sample.csv")
 # --- 21. Summary table for Figure 2: too-common rate by class, gene group and scenario ---
 r_plp4 <-run_whiffin(gnomad, scale = 4)
 r_vus4<- run_whiffin(fread("data/raw/gnomad_scd_vus.csv"), scale = 4)
-
 summarise_run <- function(r, cls, scen) {
   rbind(r$dominant[, .(group = "Dominant genes",  n =.N, too_common = sum(too_common))],
         r$mixed[,    .(group = "Mixed-MOI genes", n = .N, too_common = sum(too_common_dom))]
@@ -231,6 +230,17 @@ vus_gene_summary<- merge(
     gene_thr[, .(gene, max_af,groups)], by="gene")
 vus_gene_summary[, pct:=100*too_common/n]
 fwrite(vus_gene_summary[order(-too_common)], "results/tables/vus_gene_summary.csv")
+# Add CIP subgroups to the Figure 2 summary
+cip_yes <- cip_info[plp_submitted == TRUE, variant_id]
+cip_no  <- cip_info[plp_submitted == FALSE, variant_id]sub_run <- function(r, ids) lapply(r, function(x) x[variant_id %in% ids])
+summary_main <- rbind(summary_main,
+  summarise_run(sub_run(r_cip,  cip_yes), "CIP (any P/LP)", "Base"),
+  summarise_run(sub_run(r_cip4, cip_yes), "CIP (any P/LP)", "Permissive (x4)"),
+  summarise_run(sub_run(r_cip,  cip_no),  "CIP (no P/LP)",  "Base"),
+  summarise_run(sub_run(r_cip4, cip_no),  "CIP (no P/LP)",  "Permissive (x4)"),
+  fill = TRUE)
+summary_main[, pct := 100 * too_common / n]
+fwrite(summary_main, "results/tables/summary_main.csv")
 
 # ---- 24. CIP arm: Whiffin test, split by whether any submitter called it P/LP ----
 gnomad_cip <- fread("data/raw/gnomad_scd_cip.csv")

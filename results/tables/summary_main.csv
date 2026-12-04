@@ -7,3 +7,11 @@ Dominant genes,28170,904,VUS,Base,3.20908768193113
 Mixed-MOI genes,2396,258,VUS,Base,10.7679465776294
 Dominant genes,28170,209,VUS,Permissive (x4),0.741924032658857
 Mixed-MOI genes,2396,68,VUS,Permissive (x4),2.83806343906511
+Dominant genes,1256,124,CIP (any P/LP),Base,9.87261146496815
+Mixed-MOI genes,105,15,CIP (any P/LP),Base,14.2857142857143
+Dominant genes,1256,58,CIP (any P/LP),Permissive (x4),4.61783439490446
+Mixed-MOI genes,105,8,CIP (any P/LP),Permissive (x4),7.61904761904762
+Dominant genes,9136,2665,CIP (no P/LP),Base,29.1703152364273
+Mixed-MOI genes,425,236,CIP (no P/LP),Base,55.5294117647059
+Dominant genes,9136,1191,CIP (no P/LP),Permissive (x4),13.0363397548161
+Mixed-MOI genes,425,140,CIP (no P/LP),Permissive (x4),32.9411764705882
