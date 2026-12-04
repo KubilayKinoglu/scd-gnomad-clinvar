@@ -242,7 +242,7 @@ summary_main <- rbind(summary_main,
 summary_main[, pct := 100 * too_common / n]
 fwrite(summary_main, "results/tables/summary_main.csv")
 
-# ---- 24. CIP arm: Whiffin test, split by whether any submitter called it P/LP ----
+# ---- 23. CIP arm: Whiffin test, split by whether any submitter called it P/LP ----
 gnomad_cip <- fread("data/raw/gnomad_scd_cip.csv")
 cip_info <- fread("data/processed/clinvar_scd_cip.csv")[, .(variant_id = gnomad_id, plp_submitted = ClinSigSimple == 1)]
 r_cip  <- run_whiffin(gnomad_cip)
@@ -316,8 +316,11 @@ setcolorder(supp_s1, c("clinvar_class", "gene", "variant_id", "Name", "Variation
                        "threshold_recessive", "too_common_recessive", "mid_ac", "mid_an", "mid_flag"))
 setorder(supp_s1, clinvar_class, gene, variant_id)
 supp_s2 <- supp_s1[too_common_dominant == "Yes" | too_common_recessive == "Yes"]
+supp_s3 <- supp_s1[clinvar_class == "CIP" & any_plp_submission == "Yes" & robust_x4 == "Yes"]
 
 fwrite(supp_s1, "results/tables/supplementary_table_S1.csv")
 fwrite(supp_s2, "results/tables/supplementary_table_S2.csv")
-writexl::write_xlsx(list(S1_all_tested = supp_s1, S2_too_common = supp_s2),
+fwrite(supp_s3, "results/tables/supplementary_table_S3.csv")
+writexl::write_xlsx(list(S1_all_tested = supp_s1, S2_too_common = supp_s2,
+                         S3_CIP_PLP_robust = supp_s3),
                     "results/tables/supplementary_tables.xlsx")
